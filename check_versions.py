@@ -2591,6 +2591,26 @@ PRODUCTS = [
         'date': '2026-11-27',
         'official_site': 'https://www.drivesnapshot.de/en/idown.htm',
     },
+    {
+        'name': 'Typora',
+        'name_cn': 'Typora',
+        'icon': 'TY',
+        'icon_color': 'linear-gradient(135deg, #2c3e50, #546e7a)',
+        'category': '办公工具',
+        # 固定直链永远指最新安装包，版本从包体 PE 读取，包一换（指纹变）即检出。
+        # ⚠️ 入库时（2026-11-30）typora.io / downloads.typora.io 整站拒绝连接
+        #    （沙盒/真浏览器/WebFetch 三路均 ERR_CONNECTION_CLOSED），PE 口径无法
+        #    本机验证——用配置版本兜底 + 防降级保护（不配 version_authority）：
+        #    PE 读出正常版本自动接管；读出占位/垃圾值（低于 1.11.8）被守卫拦下。
+        # strip_trailing_zero：PE 若写 1.11.8.0 补位口径自动去尾段（= About 框 1.11.8）。
+        'detect_type': 'fixed',
+        'download_url': 'https://downloads.typora.io/windows/typora-setup-x64.exe',
+        'pe_version': True,
+        'strip_trailing_zero': True,
+        'version': '1.11.8',
+        'date': '2026-11-30',
+        'official_site': 'https://typora.io/releases/all',
+    },
 ]
 
 MAX_INCREMENT = 30  # 最多递增检测30个版本
