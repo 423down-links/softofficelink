@@ -2598,16 +2598,16 @@ PRODUCTS = [
         'icon_color': 'linear-gradient(135deg, #2c3e50, #546e7a)',
         'category': '办公工具',
         # 固定直链永远指最新安装包，版本从包体 PE 读取，包一换（指纹变）即检出。
-        # ⚠️ 入库时（2026-11-30）typora.io / downloads.typora.io 整站拒绝连接
-        #    （沙盒/真浏览器/WebFetch 三路均 ERR_CONNECTION_CLOSED），PE 口径无法
-        #    本机验证——用配置版本兜底 + 防降级保护（不配 version_authority）：
-        #    PE 读出正常版本自动接管；读出占位/垃圾值（低于 1.11.8）被守卫拦下。
-        # strip_trailing_zero：PE 若写 1.11.8.0 补位口径自动去尾段（= About 框 1.11.8）。
+        # 口径实测（2026-11-30）：通用直链包体 = 1.14.18（1.14 稳定线，2026-07 起主线，
+        # 官方历史页 1.14.10+ 并行）。⚠️ 1.11.x 是「Windows 7/8 兼容线」的版本
+        # （历史页 win7 页签独立维护），与通用包不是一条线——展示口径与下载包一致。
+        # strip_trailing_zero：PE 若写补位 .0 自动去尾段。不配 version_authority：
+        # PE 读出占位/垃圾值（低于配置）被防降级拦下不会顶掉已知版本。
         'detect_type': 'fixed',
         'download_url': 'https://downloads.typora.io/windows/typora-setup-x64.exe',
         'pe_version': True,
         'strip_trailing_zero': True,
-        'version': '1.11.8',
+        'version': '1.14.18',
         'date': '2026-11-30',
         'official_site': 'https://typora.io/releases/all',
     },
