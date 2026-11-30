@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T05:51:46.459820+00:00",
+  "updated_at": "2026-11-30T06:06:50.547055+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.45",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796622663&P2=404&P3=2&P4=ECL1v6e16F1oTIypbBaJXiWSdnQ1qGupJ6Y%2b5QzfCgqFNL%2fFQebLaL%2bfBk9SB7Tub4RwTNHNXBzq7Fq0WA0x2A%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796622663&P2=404&P3=2&P4=ECL1v6e16F1oTIypbBaJXiWSdnQ1qGupJ6Y%2b5QzfCgqFNL%2fFQebLaL%2bfBk9SB7Tub4RwTNHNXBzq7Fq0WA0x2A%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796623581&P2=404&P3=2&P4=l2wD5AKmYQZN7Dwd1qvgKp7ZBgK%2bxlyHXXBPl1KDUJFS1wWJmKheV4GxnZCxcw0J4ySq5rQdKWUAC9GANmSm4g%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796623581&P2=404&P3=2&P4=l2wD5AKmYQZN7Dwd1qvgKp7ZBgK%2bxlyHXXBPl1KDUJFS1wWJmKheV4GxnZCxcw0J4ySq5rQdKWUAC9GANmSm4g%3d%3d",
       "downloads": [],
       "size": 286801232,
       "size_mb": 273.5,
@@ -2425,17 +2425,17 @@
       "icon": "PF",
       "icon_color": "linear-gradient(135deg, #7c4dff, #512da8)",
       "category": "影音播放",
-      "version": "7.0.6.7",
+      "version": "7.0.6.8",
       "download_url": "https://dvdfab.cn/mlink/download.php?g=PlayerFab_X64_OFFLINE",
       "download_url_with_params": "https://dvdfab.cn/mlink/download.php?g=PlayerFab_X64_OFFLINE",
       "downloads": [],
       "size": 361845064,
       "size_mb": 345.1,
-      "last_modified": "2026-11-18",
+      "last_modified": "2026-11-30",
       "md5": "",
       "official_site": "https://playerfab.dvdfab.cn/media-player-new.htm?v=7",
       "update_items": [],
-      "detected_at": "2026-11-18 21:50",
+      "detected_at": "2026-11-30 14:06",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -2790,8 +2790,8 @@
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
-      "size": 42868960,
-      "size_mb": 40.9,
+      "size": 42781900,
+      "size_mb": 40.8,
       "last_modified": "2026-11-27",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
