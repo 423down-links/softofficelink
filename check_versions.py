@@ -2203,13 +2203,21 @@ PRODUCTS = [
         # Last-Modified=10-27 只是上传日，用 prefer_scraped_date 让发布页优先。
         'detect_type': 'scrape',
         'check_url': 'https://hyperionics.com/hsdx/changelog.asp',
-        'version_regex': r'Version history for HyperSnap (\d+\.\d+\.\d+)',
-        'date_regex': r'<strong>(\d{4}\.\d{2}\.\d{2}) Hypersnap',
+        # 版本锚定「更新日志条目」（<strong>2026.11.28 HyperSnap 10.5.5</strong>，
+        # 首条=最新）——⚠️ 只抓页标题会停更：标题滞后于日志条目（实测标题还停
+        # 10.5.4、条目已发 10.5.5）。多候选：条目锚定优先，页标题兜底；段数放宽。
+        'version_regex': [
+            r'<strong>\s*\d{4}\.\d{2}\.\d{2}\s+HyperSnap\s+(\d+(?:\.\d+){1,3})',
+            r'Version history for HyperSnap (\d+(?:\.\d+){1,3})',
+        ],
+        'date_regex': r'<strong>\s*(\d{4}\.\d{2}\.\d{2})\s+HyperSnap',
         'prefer_scraped_version': True,
         'version_authority': 'page',
         'prefer_scraped_date': True,
-        'version': '10.5.0',
-        'date': '2026-10-26',
+        # changelog 条目日就是官方明示发布日，直通不被「检测日」抬高（清单#6）
+        'date_authority': 'detector',
+        'version': '10.5.5',
+        'date': '2026-11-28',
         'skip_md5': True,
         'download_url': 'https://www.hyperionics.com/downloads/HS10SetupCN.exe',
         'official_site': 'https://hyperionics.com/hsdx/downloads.asp',
