@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T12:22:13.378653+00:00",
+  "updated_at": "2026-11-30T12:38:26.113615+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -187,8 +187,8 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 2,
-      "fb_skip_until": 1796041411
+      "fb_streak": 0,
+      "fb_skip_until": 0
     },
     {
       "name": "WinHex",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.45",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796646084&P2=404&P3=2&P4=ka0dMWJQ4ZA5pKz9o2O%2fYrL9rXRzGcyNU%2f2Th1kRAmRbGwd8BokJ%2fe6nK35FHLr%2bBNuQJ5ZWB45l%2fQvAf6uKRQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796646084&P2=404&P3=2&P4=ka0dMWJQ4ZA5pKz9o2O%2fYrL9rXRzGcyNU%2f2Th1kRAmRbGwd8BokJ%2fe6nK35FHLr%2bBNuQJ5ZWB45l%2fQvAf6uKRQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796647066&P2=404&P3=2&P4=C0ORn7wJ529WUN8Sj6hElQnBZgSLgqZG2ngy%2bq%2bn8g%2bj9leYCg8pvkFm7mwHPqQXPPoSAyzNUyVTlkno6gvUsg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796647066&P2=404&P3=2&P4=C0ORn7wJ529WUN8Sj6hElQnBZgSLgqZG2ngy%2bq%2bn8g%2bj9leYCg8pvkFm7mwHPqQXPPoSAyzNUyVTlkno6gvUsg%3d%3d",
       "downloads": [],
       "size": 286801232,
       "size_mb": 273.5,
@@ -2790,8 +2790,8 @@
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
-      "size": 42781900,
-      "size_mb": 40.8,
+      "size": 42868960,
+      "size_mb": 40.9,
       "last_modified": "2026-11-27",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
@@ -2818,6 +2818,27 @@
       "official_site": "https://www.drivesnapshot.de/en/idown.htm",
       "update_items": [],
       "detected_at": "2026-11-27 20:55",
+      "fb_streak": 0,
+      "fb_skip_until": 0
+    },
+    {
+      "name": "Typora",
+      "name_cn": "Typora",
+      "alias": "",
+      "icon": "TY",
+      "icon_color": "linear-gradient(135deg, #2c3e50, #546e7a)",
+      "category": "办公工具",
+      "version": "1.14.18",
+      "download_url": "https://downloads.typora.io/windows/typora-setup-x64.exe",
+      "download_url_with_params": "https://downloads.typora.io/windows/typora-setup-x64.exe",
+      "downloads": [],
+      "size": 114274400,
+      "size_mb": 109.0,
+      "last_modified": "2026-11-27",
+      "md5": "",
+      "official_site": "https://typora.io/releases/all",
+      "update_items": [],
+      "detected_at": "2026-11-30 20:37",
       "fb_streak": 0,
       "fb_skip_until": 0
     }
