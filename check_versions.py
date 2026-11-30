@@ -709,7 +709,9 @@ PRODUCTS = [
         'cyberlink_full_installer': True,
         'cyberlink_full_installer_name': 'PowerDirector',
         'cyberlink_full_installer_version': '25.0',
-        # SR 取自下载器 info.ini 的 SR_No（实测参数不影响结果，服务端按 PRODUCTNAME 取最新构建）
+        # SR 取自下载器 info.ini 的 SR_No。⚠️ SR 参数决定返回哪条构建流（2026-11-30
+        # 实测：陈旧 SR 只拿回旧年代的包、无效 SR 报 error）——枚举覆盖最近多天多后缀，
+        # 见 _cyberlink_sr_candidates（只扫 -01 会漏后缀偏移的构建，1124 停更 23 天根因）。
         'cyberlink_full_installer_sr': ['VDE260910-01'],
         'cyberlink_full_installer_lang': 'Enu',
         'version_authority': 'official_installer',
@@ -4673,8 +4675,15 @@ def _cyberlink_sr_candidates(product):
 
     CyberLink 每个构建都分配全新 SR（PTD261027-01 / VDE261019-01），
     SR 一旦硬编码就永远只拿到那天的旧包 —— 线上停更的根因。
-    这里按「SR 前缀 + 最近 cyberlink_sr_lookback 天（默认 60）」枚举，
-    接口对无效 SR 返回 error（不给 link），对有效 SR 返回直链，取版本最大者。
+
+    ⚠️ SR 参数实测（2026-11-30 密集映射实验）决定返回哪条构建流：
+       陈旧 SR 会拿回它年代的旧包（VDE260910-01 → 1104 包），无效 SR 报 error；
+       同一天的 -01/-06 等后缀对应不同包（-01=Essential 版本包，-02..05=套件包，
+       无版本号会被丢弃；版本包后缀实测有 -06 的先例 VDE261103-06）。
+       只扫 -01 会漏掉后缀偏移的构建（1124 构建从未被检出、停更 23 天的根因）。
+    枚举策略：最近 cyberlink_sr_dense_days 天（默认 7）全后缀 -01..-span，
+    更早的日子只扫 -01（旧构建的 SR 会被服务端下线，扫了也无效）。
+    取所有命中里版本最大者。
     """
     srs = product.get('cyberlink_full_installer_sr') or []
     if isinstance(srs, str):
@@ -4682,12 +4691,20 @@ def _cyberlink_sr_candidates(product):
     srs = [x for x in srs if x]
     prefix = product.get('cyberlink_sr_prefix') or (srs[0][:3] if srs else '')
     days = int(product.get('cyberlink_sr_lookback', 60))
+    dense_days = int(product.get('cyberlink_sr_dense_days', 7))
+    suf_span = int(product.get('cyberlink_sr_suffix_span', 6))
     if not prefix:
         return srs
     now = datetime.now(timezone(timedelta(hours=8)))
-    gen = [f"{prefix}{(now - timedelta(days=i)).strftime('%y%m%d')}-01"
-           for i in range(days + 1)]
-    return srs + gen
+    gen = []
+    for i in range(days + 1):
+        day = (now - timedelta(days=i)).strftime('%y%m%d')
+        if i < dense_days:
+            gen.extend(f"{prefix}{day}-{s:02d}" for s in range(1, suf_span + 1))
+        else:
+            gen.append(f"{prefix}{day}-01")
+    seen = set(srs)
+    return srs + [x for x in gen if x not in seen]
 
 
 def _cyberlink_full_installer_link(product):
