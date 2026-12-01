@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T19:23:21.778679+00:00",
+  "updated_at": "2026-12-01T19:51:41.809950+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.48",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.48.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.48.exe?v=1796152861506&n=ldinst_9.5.48_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.48.exe?v=1796154678431&n=ldinst_9.5.48_ld_407594_ld.exe",
       "downloads": [],
       "size": 601159136,
       "size_mb": 573.3,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796152863155&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796154660823&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -145,7 +145,7 @@
       "official_site": "https://y.qq.com/download/download.html",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.45",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796757652&P2=404&P3=2&P4=fpS0wZ5eT%2b9wXjJ6M254CB2gE12mjNoZigdfIBUPNn3ylAew0Mn0MChejg8i%2foOL80keAkrSWSUYBiEHcGyHvQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796757652&P2=404&P3=2&P4=fpS0wZ5eT%2b9wXjJ6M254CB2gE12mjNoZigdfIBUPNn3ylAew0Mn0MChejg8i%2foOL80keAkrSWSUYBiEHcGyHvQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796759452&P2=404&P3=2&P4=TOZiawKAoT0yU%2bxXJ3vFuvSkUrAMn4hRSolpVWwkTy31Mh9h6qwn3vEGBZCYEEj6RVcH265hjihTJeNkIKaoNQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796759452&P2=404&P3=2&P4=TOZiawKAoT0yU%2bxXJ3vFuvSkUrAMn4hRSolpVWwkTy31Mh9h6qwn3vEGBZCYEEj6RVcH265hjihTJeNkIKaoNQ%3d%3d",
       "downloads": [],
       "size": 286801232,
       "size_mb": 273.5,
@@ -281,17 +281,17 @@
       "icon": "C",
       "icon_color": "linear-gradient(135deg, #4285f4, #34a853)",
       "category": "浏览器",
-      "version": "158.0.8127.89",
-      "download_url": "https://edgedl.me.gvt1.com/dl/release2/chrome/cegotz2vlsfimli3uv34l7ztzm_158.0.8127.89/158.0.8127.89_chrome_installer_uncompressed.exe",
-      "download_url_with_params": "https://edgedl.me.gvt1.com/dl/release2/chrome/cegotz2vlsfimli3uv34l7ztzm_158.0.8127.89/158.0.8127.89_chrome_installer_uncompressed.exe",
+      "version": "158.0.8127.108",
+      "download_url": "https://edgedl.me.gvt1.com/dl/release2/chrome/ix64egnrqwfhwh52e73wysmu5i_158.0.8127.108/158.0.8127.108_chrome_installer_uncompressed.exe",
+      "download_url_with_params": "https://edgedl.me.gvt1.com/dl/release2/chrome/ix64egnrqwfhwh52e73wysmu5i_158.0.8127.108/158.0.8127.108_chrome_installer_uncompressed.exe",
       "downloads": [],
-      "size": 536490408,
-      "size_mb": 511.6,
-      "last_modified": "2026-11-24",
+      "size": 537891240,
+      "size_mb": 513.0,
+      "last_modified": "2026-12-02",
       "md5": "",
       "official_site": "https://github.com/Bush2021/chrome_installer",
       "update_items": [],
-      "detected_at": "2026-11-24 04:50",
+      "detected_at": "2026-12-02 03:50",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -334,7 +334,7 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -914,7 +914,7 @@
       "official_site": "https://ep.wps.cn/download",
       "update_items": [],
       "detected_at": "2026-11-24 13:32",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
