@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T05:51:42.468107+00:00",
+  "updated_at": "2026-12-01T06:03:55.832872+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -2839,6 +2839,48 @@
       "official_site": "https://typora.io/releases/all",
       "update_items": [],
       "detected_at": "2026-11-30 20:37",
+      "fb_streak": 0,
+      "fb_skip_until": 0
+    },
+    {
+      "name": "CorelDRAW Graphics Suite 2026",
+      "name_cn": "CorelDRAW 2026",
+      "alias": "",
+      "icon": "CD",
+      "icon_color": "linear-gradient(135deg, #00b894, #00cec9)",
+      "category": "图像处理",
+      "version": "27.3.0.141",
+      "download_url": "https://www.corel.com/akdlm/6763/downloads/ELD/CDGS/2026/KJ67r3sf2C/CorelDRAWGraphicsSuite2026Installer_MF04.iso",
+      "download_url_with_params": "https://www.corel.com/akdlm/6763/downloads/ELD/CDGS/2026/KJ67r3sf2C/CorelDRAWGraphicsSuite2026Installer_MF04.iso",
+      "downloads": [],
+      "size": 1349013504,
+      "size_mb": 1286.5,
+      "last_modified": "2026-11-30",
+      "md5": "",
+      "official_site": "https://www.coreldraw.com/en/product/coreldraw/",
+      "update_items": [],
+      "detected_at": "2026-12-01 14:03",
+      "fb_streak": 0,
+      "fb_skip_until": 0
+    },
+    {
+      "name": "CorelDRAW Technical Suite 2026",
+      "name_cn": "CorelDRAW 技术版 2026",
+      "alias": "",
+      "icon": "CDT",
+      "icon_color": "linear-gradient(135deg, #0984e3, #6c5ce7)",
+      "category": "图像处理",
+      "version": "27.3.0.141",
+      "download_url": "https://www.corel.com/akdlm/6763/downloads/ELD/CDTS/2026/KJ67r3sf2C/CorelDRAWTechnicalSuite2026Installer_MF04.iso",
+      "download_url_with_params": "https://www.corel.com/akdlm/6763/downloads/ELD/CDTS/2026/KJ67r3sf2C/CorelDRAWTechnicalSuite2026Installer_MF04.iso",
+      "downloads": [],
+      "size": 3269398528,
+      "size_mb": 3117.9,
+      "last_modified": "2026-11-30",
+      "md5": "",
+      "official_site": "https://www.coreldraw.com/en/product/coreldraw/technical-suite/",
+      "update_items": [],
+      "detected_at": "2026-12-01 14:03",
       "fb_streak": 0,
       "fb_skip_until": 0
     }

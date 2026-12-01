@@ -2613,6 +2613,45 @@ PRODUCTS = [
         'date': '2026-11-30',
         'official_site': 'https://typora.io/releases/all',
     },
+    {
+        'name': 'CorelDRAW Graphics Suite 2026',
+        'name_cn': 'CorelDRAW 2026',
+        'icon': 'CD',
+        'icon_color': 'linear-gradient(135deg, #00b894, #00cec9)',
+        'category': '图像处理',
+        # 官方全量 ISO：文件名只有 MF 包序号（MF03→MF04 递增），真实版本
+        # 27.3.0.141 嵌在 ISO 头部（Range 2MB 提取）；官方 licensing/download
+        # 页只挂链接且滞后（实测 CDN 已发 MF04、页面还挂 MF03），不能当版本/直链源。
+        # 版本口径 = 包内产品版本（四段），日期 = 官方包服务器 Last-Modified。
+        'detect_type': 'corel_iso',
+        'url_pattern': 'https://www.corel.com/akdlm/6763/downloads/ELD/CDGS/2026/KJ67r3sf2C/CorelDRAWGraphicsSuite2026Installer_MF{n:02d}.iso',
+        'download_url': 'https://www.corel.com/akdlm/6763/downloads/ELD/CDGS/2026/KJ67r3sf2C/CorelDRAWGraphicsSuite2026Installer_MF04.iso',
+        'base_mf': 4,
+        'version_regex': r'27\.\d+\.\d+\.\d+',
+        'version': '27.3.0.141',
+        'date': '2026-11-30',
+        'detect_timeout': 90,
+        'skip_md5': True,
+        'official_site': 'https://www.coreldraw.com/en/product/coreldraw/',
+    },
+    {
+        'name': 'CorelDRAW Technical Suite 2026',
+        'name_cn': 'CorelDRAW 技术版 2026',
+        'icon': 'CDT',
+        'icon_color': 'linear-gradient(135deg, #0984e3, #6c5ce7)',
+        'category': '图像处理',
+        # 同 CDGS：MF 包序号递增 + ISO 头部取真实版本（27.3.0.141）
+        'detect_type': 'corel_iso',
+        'url_pattern': 'https://www.corel.com/akdlm/6763/downloads/ELD/CDTS/2026/KJ67r3sf2C/CorelDRAWTechnicalSuite2026Installer_MF{n:02d}.iso',
+        'download_url': 'https://www.corel.com/akdlm/6763/downloads/ELD/CDTS/2026/KJ67r3sf2C/CorelDRAWTechnicalSuite2026Installer_MF04.iso',
+        'base_mf': 4,
+        'version_regex': r'27\.\d+\.\d+\.\d+',
+        'version': '27.3.0.141',
+        'date': '2026-11-30',
+        'detect_timeout': 90,
+        'skip_md5': True,
+        'official_site': 'https://www.coreldraw.com/en/product/coreldraw/technical-suite/',
+    },
 ]
 
 MAX_INCREMENT = 30  # 最多递增检测30个版本
@@ -3181,6 +3220,9 @@ _LIVE_DATES = {}
 # 线上条目的体积：迅雷确认"CDN 上没有新版"时直接回传线上完整数据，
 # 避免返回 size=0 被判成探测失败、连轮进 fallback 退避账本
 _LIVE_SIZES = {}
+# 线上条目的下载直链：corel_iso 从里面的 _MF0N 序号取扫描锚点，
+# 配置里的 base_mf 只当最低基线，避免每轮从旧 MF 号重复扫一遍
+_LIVE_URLS = {}
 
 
 def detect_increment(product):
@@ -4053,6 +4095,107 @@ def detect_thunder_cdn(product):
 
     _VER_SOURCE[product['name']] = 'cdn'
     return latest, full_url, param_url, size, date, md5
+
+
+def _corel_iso_head(url, referer=None, nbytes=2 * 1024 * 1024):
+    """HTTP Range 只拉 ISO 头部（默认 2MB）：Corel 安装 ISO 是 GB 级大包，
+    真实产品版本（27.3.0.141）嵌在头部几百 KB 的元数据里（实测 2MB 内几十处命中），
+    没必要下全量。"""
+    headers = {'User-Agent': UA, 'Range': 'bytes=0-%d' % (nbytes - 1)}
+    if referer:
+        headers['Referer'] = referer
+    try:
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            return resp.read(nbytes)
+    except Exception:
+        return b''
+
+
+def detect_corel_iso(product):
+    """CorelDRAW 官方 ISO 专用检测模式（CDGS/CDTS 2026+）。
+
+    官方全量 ISO 直链形如 .../CorelDRAWGraphicsSuite2026Installer_MF04.iso：
+    文件名里只有 MF 包序号（MF03→MF04→… 逐次递增），真实产品版本
+    （27.3.0.141）既不在文件名、也不在任何官方网页上（coreldraw.com
+    licensing/download 页只挂链接、且滞后于 CDN 上的新包），只嵌在 ISO
+    头部的元数据里。
+
+    探测流程：
+      1. 以线上直链（_LIVE_URLS）/配置 base_mf 的 MF 号为锚点向上扫描
+         （HEAD，最多 corel_scan_span 个，连续 corel_scan_gap 个 404 即停）
+         → 发现更新包序号，直链随 MF 更新；
+      2. HEAD 取体积 + Last-Modified（官方包服务器的 LM = 更新包发布时间，
+         铁律 3 认可的日期源）；
+      3. 版本 = ISO 头部 Range 提取（version_regex 取出现次数最多的匹配），
+         按 URL 走 PE 缓存，包没换（LM/size 不变）不重复下载。
+    """
+    url_pattern = product['url_pattern']          # ..._MF{n:02d}.iso
+    ver_regex = product.get('version_regex', r'\d+\.\d+\.\d+\.\d+')
+    referer = product.get('referer')
+    scan_span = product.get('corel_scan_span', 6)
+    scan_gap = product.get('corel_scan_gap', 2)
+    # 真 ISO 都是 GB 级；不存在的 MF 号会 302 到 HTML 试用页（200 + 几十 KB），
+    # 光看状态码会假命中，按体积门槛甄别
+    min_size = product.get('corel_min_size', 100 * 1024 * 1024)
+
+    # MF 锚点：线上直链的序号优先（比写死在源码里的 base_mf 新）
+    m = re.search(r'_MF(\d+)\.iso', _LIVE_URLS.get(product['name'], '') or '')
+    if not m:
+        m = re.search(r'_MF(\d+)\.iso', product.get('download_url', '') or '')
+    anchor = int(m.group(1)) if m else int(product.get('base_mf', 0))
+    if not anchor:
+        print("  ⚠️ 缺 MF 锚点（url_pattern 需含 _MF{n:02d}.iso，或配 base_mf/download_url）")
+        return product.get('version', ''), '', '', 0, '', ''
+
+    # 1) MF 序号向上扫描，找最新安装包
+    cur_mf, cur_size, cur_lm = anchor, 0, ''
+    miss = 0
+    for n in range(anchor + 1, anchor + 1 + scan_span):
+        ok, size, lm = check_url(url_pattern.format(n=n), referer=referer,
+                                 get_fallback=False)
+        if ok and size >= min_size:
+            cur_mf, cur_size, cur_lm = n, size, lm
+            miss = 0
+            print(f"  ✓ 发现更新包 MF{n:02d} ({size / 1024 / 1024:.0f}MB)")
+        else:
+            miss += 1
+            if miss >= scan_gap:
+                break
+    url = url_pattern.format(n=cur_mf)
+    if not cur_size:
+        ok, cur_size, cur_lm = check_url(url, referer=referer, get_fallback=False)
+        if not ok or cur_size < min_size:
+            print(f"  ⚠️ MF{cur_mf:02d} 包不可达，保留旧数据")
+            return (product.get('version', '') or _LIVE_VERSIONS.get(product['name'], ''),
+                    url, url, 0, '', '')
+
+    # 2) 版本：ISO 头部提取（PE 缓存按 URL 复用，LM/size 没换不重复下载）
+    version = ''
+    cache = _pe_cache_load()
+    hit = cache.get(url)
+    if hit and hit.get('ver') and hit.get('lm') == cur_lm and (
+            not hit.get('size') or hit.get('size') == cur_size):
+        version = hit['ver']
+    else:
+        head = _corel_iso_head(url, referer)
+        found = re.findall(ver_regex.encode(), head)
+        if found:
+            version = max(set(found), key=found.count).decode()
+        if version:
+            with _pe_cache_lock:
+                _pe_cache[url] = {'ts': time.time(), 'lm': cur_lm,
+                                  'size': cur_size, 'ver': version}
+            _pe_cache_save()
+            print(f"  ISO 头部提取版本: {version}")
+    if not version:
+        version = product.get('version', '') or _LIVE_VERSIONS.get(product['name'], '')
+        print(f"  ⚠️ ISO 头部未提取到版本（正则 {ver_regex}），沿用 {version}")
+
+    date = parse_date(cur_lm) if cur_lm else ''
+    # GB 级 ISO，跳过 MD5
+    _VER_SOURCE[product['name']] = 'iso'
+    return version, url, url, cur_size, date, ''
 
 
 def detect_redirect(product):
@@ -8971,6 +9114,8 @@ def find_latest(product):
         version, full_url, param_url, size, date, md5 = detect_borisfx_hub(product)
     elif detect_type == 'thunder_cdn':
         version, full_url, param_url, size, date, md5 = detect_thunder_cdn(product)
+    elif detect_type == 'corel_iso':
+        version, full_url, param_url, size, date, md5 = detect_corel_iso(product)
     else:
         version, full_url, param_url, size, date, md5 = detect_increment(product)
 
@@ -9119,6 +9264,9 @@ def main():
         _s = _p.get('size') or 0
         if _s:
             _LIVE_SIZES[_n] = int(_s)
+        _u = str(_p.get('download_url') or '')
+        if _u:
+            _LIVE_URLS[_n] = _u
 
     # 筛选要检测的软件
     products_to_check = PRODUCTS

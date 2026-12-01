@@ -53,6 +53,7 @@ probe.py 会自动做：GitHub API 挑 x64 安装包资产、HEAD 判 302/fixed�
 | 官网只给三段版本、末段 build 号只在软件 About 框 | `scrape` | `version_build_suffix: 4`（官网 10.4.4 + 后缀 → 10.4.4.4） |
 | 安装器版本比软件版本旧（官方包滞后一版） | `fixed` | `version_strict_prefix: '8.11'` + 人工核实 `version`（同产品线才保留配置值） |
 | 安装包是 RAR SFX、版本在归档内 | `fixed` | `rar_sfx_version=True` + `rar_sfx_members:['xxx.exe']`（需 unrar，CI 已装） |
+| 官方 ISO 直链文件名只有包序号（Corel MF03→MF04 递增）、真实版本在包体里 | `corel_iso` | `url_pattern`(`_MF{n:02d}.iso`)、`base_mf`、`version_regex`（ISO 头 Range 2MB 提取出现最多的匹配）；不存在的序号会 302 到 HTML 页假 200，按 `corel_min_size`（默认 100MB）体积门槛甄别 |
 | 网盘/论坛/资源站 | `lanzou`/`189pan`/`cyberlink`/`discourse`/`yandex`/`monkrus`/`downtopc`/`nsane`/`startallback`/`bwcx` | 普通软件不碰 |
 
 ## 验证清单（判据全过才入库）
