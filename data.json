@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T04:51:39.307826+00:00",
+  "updated_at": "2026-12-01T05:08:12.826700+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-11-26 10:21",
-      "fb_streak": 41,
-      "fb_skip_until": 1796100813
+      "fb_streak": 42,
+      "fb_skip_until": 1796105292
     },
     {
       "name": "WeChat",
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.45",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796705446&P2=404&P3=2&P4=PJSur%2fdnn9pq5%2f09nhdpxVPT3dEzwegTfdcveSV4hKzIVZyNrbY9K3Xepd6Grk1KZyxASQZkCj1ZIeIjtxN%2bOw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796705446&P2=404&P3=2&P4=PJSur%2fdnn9pq5%2f09nhdpxVPT3dEzwegTfdcveSV4hKzIVZyNrbY9K3Xepd6Grk1KZyxASQZkCj1ZIeIjtxN%2bOw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796706344&P2=404&P3=2&P4=nLeZXG7iNw1GSoGkjzvGFwRFR26r9DdoRVIKVFgcqIWw3En25e1d6JRKR4t%2bU%2bOUbwVzN1fsRg7%2fbTkH5IykTw%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796706344&P2=404&P3=2&P4=nLeZXG7iNw1GSoGkjzvGFwRFR26r9DdoRVIKVFgcqIWw3En25e1d6JRKR4t%2bU%2bOUbwVzN1fsRg7%2fbTkH5IykTw%3d%3d",
       "downloads": [],
       "size": 286801232,
       "size_mb": 273.5,
@@ -1369,8 +1369,8 @@
       "download_url": "https://www.winxdvd.com/download/winxvideo-ai.exe",
       "download_url_with_params": "https://www.winxdvd.com/download/winxvideo-ai.exe",
       "downloads": [],
-      "size": 307118576,
-      "size_mb": 292.9,
+      "size": 307232768,
+      "size_mb": 293.0,
       "last_modified": "2026-09-20",
       "md5": "",
       "official_site": "https://www.winxdvd.com/winxvideo-ai/",
