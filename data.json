@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T13:51:35.538877+00:00",
+  "updated_at": "2026-12-01T14:08:12.584999+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-11-26 10:21",
-      "fb_streak": 48,
-      "fb_skip_until": 1796133194
+      "fb_streak": 49,
+      "fb_skip_until": 1796137692
     },
     {
       "name": "WeChat",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.45",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796737845&P2=404&P3=2&P4=h82F148m4e7KXCzaypKrXe2oWI7vDXEmgNMRo9pfYRvcfOaLrnj%2fBjDpdlKL9wZ30ss%2bQbQjufgF95wooc7yGw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796737845&P2=404&P3=2&P4=h82F148m4e7KXCzaypKrXe2oWI7vDXEmgNMRo9pfYRvcfOaLrnj%2fBjDpdlKL9wZ30ss%2bQbQjufgF95wooc7yGw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796738743&P2=404&P3=2&P4=IGWDmaPhm6Ij6tctVrIPlS4TKz2fjFvjfsd%2bECRWGE6riq%2bvbjb7LFRN9jbL67ofdkKcZvLKgPkyGnj5yQZefQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796738743&P2=404&P3=2&P4=IGWDmaPhm6Ij6tctVrIPlS4TKz2fjFvjfsd%2bECRWGE6riq%2bvbjb7LFRN9jbL67ofdkKcZvLKgPkyGnj5yQZefQ%3d%3d",
       "downloads": [],
       "size": 286801232,
       "size_mb": 273.5,
@@ -1785,17 +1785,17 @@
       "icon": "NV",
       "icon_color": "linear-gradient(135deg, #76b900, #5a9e00)",
       "category": "驱动程序",
-      "version": "621.40",
-      "download_url": "https://www.nvidia.com/en-us/drivers/details/288689/",
-      "download_url_with_params": "https://www.nvidia.com/en-us/drivers/details/288689/",
+      "version": "621.47",
+      "download_url": "https://www.nvidia.com/en-us/drivers/details/288950/",
+      "download_url_with_params": "https://www.nvidia.com/en-us/drivers/details/288950/",
       "downloads": [],
-      "size": 1035795016,
-      "size_mb": 987.8,
-      "last_modified": "2026-11-24",
+      "size": 1035605192,
+      "size_mb": 987.6,
+      "last_modified": "2026-12-01",
       "md5": "",
       "official_site": "https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/",
       "update_items": [],
-      "detected_at": "2026-11-24 22:21",
+      "detected_at": "2026-12-01 22:05",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
