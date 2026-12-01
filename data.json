@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T01:21:45.887257+00:00",
+  "updated_at": "2026-12-01T01:51:48.628414+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.48",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.48.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.48.exe?v=1796088053845&n=ldinst_9.5.48_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.48.exe?v=1796089855210&n=ldinst_9.5.48_ld_407594_ld.exe",
       "downloads": [],
       "size": 601159136,
       "size_mb": 573.3,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796088054169&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796089856221&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -145,7 +145,7 @@
       "official_site": "https://y.qq.com/download/download.html",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.45",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796692846&P2=404&P3=2&P4=er0sgFzM3Mb9fyCDiQ9MnbzsbCUcg%2fz3MI%2bS73F6dOVLcaa7%2frCKm7M%2bMIrCvzDDSdHe%2fVRWXYQjzaUa2EJUng%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796692846&P2=404&P3=2&P4=er0sgFzM3Mb9fyCDiQ9MnbzsbCUcg%2fz3MI%2bS73F6dOVLcaa7%2frCKm7M%2bMIrCvzDDSdHe%2fVRWXYQjzaUa2EJUng%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796694646&P2=404&P3=2&P4=Erbu3%2fpp%2f9vD%2bQ7k8DUvbbdvZI3LJEt1pb5mbauHFBxq2TMeFsxB3hUFp%2bSDawFh06w9zaBtKHSr1sJh7zvbBw%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796694646&P2=404&P3=2&P4=Erbu3%2fpp%2f9vD%2bQ7k8DUvbbdvZI3LJEt1pb5mbauHFBxq2TMeFsxB3hUFp%2bSDawFh06w9zaBtKHSr1sJh7zvbBw%3d%3d",
       "downloads": [],
       "size": 286801232,
       "size_mb": 273.5,
@@ -334,8 +334,8 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
-      "fb_skip_until": 0
+      "fb_streak": 2,
+      "fb_skip_until": 1796091708
     },
     {
       "name": "360 Safe Browser 17",
@@ -914,7 +914,7 @@
       "official_site": "https://ep.wps.cn/download",
       "update_items": [],
       "detected_at": "2026-11-24 13:32",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -1054,8 +1054,8 @@
       "download_url": "https://files.hamrick.com/vuex6498.exe",
       "download_url_with_params": "https://files.hamrick.com/vuex6498.exe",
       "downloads": [],
-      "size": 86989920,
-      "size_mb": 83.0,
+      "size": 87105616,
+      "size_mb": 83.1,
       "last_modified": "2026-11-19",
       "md5": "",
       "official_site": "https://www.hamrick.com/",
@@ -2664,8 +2664,8 @@
       "download_url": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "download_url_with_params": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "downloads": [],
-      "size": 284201112,
-      "size_mb": 271.0,
+      "size": 283336336,
+      "size_mb": 270.2,
       "last_modified": "2026-11-24",
       "md5": "",
       "official_site": "https://www.ludashi.com/",
