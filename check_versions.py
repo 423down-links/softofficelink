@@ -1628,7 +1628,10 @@ PRODUCTS = [
         'check_url': 'https://www.foxit.com/pdf-editor/version-history.html',
         'version_regex': r'(\d{4}\.\d+\.\d+\.\d+)',
         'date_regex': r'([A-Za-z]+ \d+, 20\d{2})',
-        'download_url': 'https://cdn01.foxitsoftware.com/product/Editor/desktop/win/2026.2.1/FoxitPDFEditor202621_L10N_Setup_Website_x64.exe',
+        # 直链按版本动态拼（目录=版本前三段、文件名=前三段去点，x64），
+        # 版本一更新链接自动跟上，不再停在旧版目录（2026.2.1 教训）
+        'url_pattern': 'https://cdn01.foxitsoftware.com/product/Editor/desktop/win/{major3}/FoxitPDFEditor{major3_nodot}_L10N_Setup_Website_x64.exe',
+        'download_url': 'https://cdn01.foxitsoftware.com/product/Editor/desktop/win/2026.2.2/FoxitPDFEditor202622_L10N_Setup_Website_x64.exe',
         'official_site': 'https://www.foxit.com/pdf-editor/version-history.html',
         'size': 700 * 1024 * 1024,
     },
@@ -1642,7 +1645,9 @@ PRODUCTS = [
         'check_url': 'https://www.foxit.com/pdf-editor/version-history.html',
         'version_regex': r'(14\.\d+\.\d+\.\d+)',
         'date_regex': r'([A-Za-z]+ \d+, 20\d{2})',
-        'download_url': 'https://cdn01.foxitsoftware.com/product/Editor/desktop/win/14.0.8/FoxitPDFEditor1408_L10N_Setup_Website_x86.exe',
+        # LTSC 线是 x86 包，同样按版本前三段动态拼直链
+        'url_pattern': 'https://cdn01.foxitsoftware.com/product/Editor/desktop/win/{major3}/FoxitPDFEditor{major3_nodot}_L10N_Setup_Website_x86.exe',
+        'download_url': 'https://cdn01.foxitsoftware.com/product/Editor/desktop/win/14.0.9/FoxitPDFEditor1409_L10N_Setup_Website_x86.exe',
         'official_site': 'https://www.foxit.com/pdf-editor/version-history.html',
         'size': 500 * 1024 * 1024,
     },
@@ -7237,6 +7242,8 @@ def detect_scrape(product):
     # {ver_us}：版本号点换下划线（如 9.9.3 -> 9_9_3），应对文件名用下划线、目录用点号的情况
     # {major}/{major_minor}/{major_minor_underscore}：取版本前1/2段（如 103.0.0 -> major=103, major_minor=103.0），
     # 应对下载路径只用大版本、而展示版本更完整（如 MKVToolNix releases/103.0/ 目录）
+    # {major3}/{major3_nodot}：取版本前3段带点/不带点（如 2026.2.2.39862 -> 2026.2.2 / 202622），
+    # 应对目录=前三段、文件名=前三段去点的结构（Foxit cdn01 .../win/2026.2.2/FoxitPDFEditor202622_...）
     if product.get('url_pattern'):
         _vp = version.split('.')
         # {year}：下载目录按发布年份分（FurMark 的 .../downloads/files/2026/fm2/...），
@@ -7246,7 +7253,8 @@ def detect_scrape(product):
             ver=_url_ver(version, product), ver_dot=version.replace('.', ''),
             ver_us=version.replace('.', '_'), year=_year,
             major=_vp[0], major_minor='.'.join(_vp[:2]),
-            major_minor_underscore='_'.join(_vp[:2]))
+            major_minor_underscore='_'.join(_vp[:2]),
+            major3='.'.join(_vp[:3]), major3_nodot=''.join(_vp[:3]))
         print(f"  动态构造URL: {url}")
     else:
         url = scraped_download_url or product['download_url']
@@ -7311,7 +7319,8 @@ def detect_scrape(product):
                             ver=_url_ver(base_ver, product), ver_dot=base_ver.replace('.', ''),
                             ver_us=base_ver.replace('.', '_'),
                             major=_fbp[0], major_minor='.'.join(_fbp[:2]),
-                            major_minor_underscore='_'.join(_fbp[:2]))
+                            major_minor_underscore='_'.join(_fbp[:2]),
+                            major3='.'.join(_fbp[:3]), major3_nodot=''.join(_fbp[:3]))
                     else:
                         break
                     f_exists, f_size, f_date = check_url_follow(fallback_url)
