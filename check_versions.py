@@ -510,10 +510,19 @@ PRODUCTS = [
         'detect_type': 'scrape',
         'check_url': 'https://www.aida64.com/downloads',
         'version_regex': r'version">(\d+\.\d+\.\d+)',
+        # 官网下载页是权威版本表：页面版本比配置新就自动采用（不配这个开关时
+        # 会"以配置为准"把新版本锁回旧值，链接也跟着拼成旧版目录——8.50.8600
+        # 检测不到就是这个坑）；只进不退，页面抽风出小版本不会顶掉线上。
+        'use_newer_scraped': True,
+        # 发布日期认官网表格的 date 列（Dec 01, 2026），不用 CDN Last-Modified
+        # （那是上传时间，+8 时区换算后会漂成 12-02）
+        'date_regex': r'class="date">([A-Za-z]+ \d{1,2}, 20\d{2})',
+        'prefer_scraped_date': True,
         'url_ver_format': 'short',
         'url_pattern': 'https://download.aida64.com/aida64extreme{ver}.zip',
-        'version': '8.40.5000',
-        'download_url': 'https://download.aida64.com/aida64extreme840.zip',
+        'version': '8.50.8600',
+        'date': '2026-12-01',
+        'download_url': 'https://download.aida64.com/aida64extreme850.zip',
         'skip_md5': True,
         'official_site': 'https://www.aida64.com/downloads',
     },

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T16:21:48.941173+00:00",
+  "updated_at": "2026-12-01T16:36:49.904598+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -588,17 +588,17 @@
       "icon": "A",
       "icon_color": "linear-gradient(135deg, #e74c3c, #c0392b)",
       "category": "系统工具",
-      "version": "8.40.5000",
-      "download_url": "https://download.aida64.com/aida64extreme840.zip",
-      "download_url_with_params": "https://download.aida64.com/aida64extreme840.zip",
+      "version": "8.50.8600",
+      "download_url": "https://download.aida64.com/aida64extreme850.zip",
+      "download_url_with_params": "https://download.aida64.com/aida64extreme850.zip",
       "downloads": [],
-      "size": 65129380,
+      "size": 65086376,
       "size_mb": 62.1,
-      "last_modified": "2026-09-15",
+      "last_modified": "2026-12-02",
       "md5": "",
       "official_site": "https://www.aida64.com/downloads",
       "update_items": [],
-      "detected_at": "2026-10-09 09:56",
+      "detected_at": "2026-12-02 00:36",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
