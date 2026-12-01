@@ -2657,6 +2657,25 @@ PRODUCTS = [
         'skip_md5': True,
         'official_site': 'https://www.coreldraw.com/en/product/coreldraw/technical-suite/',
     },
+    {
+        'name': 'Revo Uninstaller Pro',
+        'name_cn': 'Revo Uninstaller Pro',
+        'icon': 'RU',
+        'icon_color': 'linear-gradient(135deg, #e64a19, #ff7043)',
+        'category': '系统工具',
+        'detect_type': 'scrape',
+        'check_url': 'https://www.revouninstaller.com/revo-uninstaller-pro-full-version-history',
+        # 历史页最新在前：正则锚定 "Version x.x.x" 取首条（裸版本正则会先撞上
+        # 页首无关的 4.4.1 字样）；日期取条目 <time datetime="..."> 首条（=最新发布日）。
+        # 下载用官方固定别名（302 到 b-cdn 版本目录的 revouninproport.zip，永远指最新便携包）。
+        'version_regex': r'Version (\d+\.\d+\.\d+(?:\.\d+)?)',
+        'date_regex': r'datetime="(20\d{2}-\d{2}-\d{2})"',
+        'prefer_scraped_date': True,
+        'download_url': 'https://www.revouninstallerpro.com/download/revouninproport.zip',
+        'version': '5.5.6',
+        'date': '2026-12-01',
+        'official_site': 'https://www.revouninstaller.com/',
+    },
 ]
 
 MAX_INCREMENT = 30  # 最多递增检测30个版本
