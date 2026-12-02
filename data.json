@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T07:51:58.398798+00:00",
+  "updated_at": "2026-12-02T08:06:17.952792+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.45",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796802659&P2=404&P3=2&P4=DF7WxSHDk60Euehu%2fD%2fzklPRw%2fnjRRFDx4JqAq0NybAAMcZlNmPhs87u%2fXrl%2fR16ZyXqTa9e1YFhENeG7y9aYw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796802659&P2=404&P3=2&P4=DF7WxSHDk60Euehu%2fD%2fzklPRw%2fnjRRFDx4JqAq0NybAAMcZlNmPhs87u%2fXrl%2fR16ZyXqTa9e1YFhENeG7y9aYw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796803545&P2=404&P3=2&P4=XUWgaovft9l2nMe%2bbIW0IkHdtigXvagh2hDa0%2fryj3%2bxB50swstNFsZrKcua%2fjG4NDlJSiQOMJBneQpDkKSaZA%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796803545&P2=404&P3=2&P4=XUWgaovft9l2nMe%2bbIW0IkHdtigXvagh2hDa0%2fryj3%2bxB50swstNFsZrKcua%2fjG4NDlJSiQOMJBneQpDkKSaZA%3d%3d",
       "downloads": [],
       "size": 286801232,
       "size_mb": 273.5,
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 141,
-      "fb_skip_until": 1796197889
+      "fb_streak": 142,
+      "fb_skip_until": 1796202377
     },
     {
       "name": "AnyDesk",
@@ -2000,22 +2000,26 @@
       "icon": "M",
       "icon_color": "linear-gradient(135deg, #8e44ad, #6c3483)",
       "category": "资源站",
-      "version": "2026-11-30",
+      "version": "2026-12-02",
       "download_url": "https://w18.monkrus.ws/",
       "download_url_with_params": "https://w18.monkrus.ws/",
       "downloads": [],
       "size": 0,
       "size_mb": 0,
-      "last_modified": "2026-11-30",
+      "last_modified": "2026-12-02",
       "md5": "",
       "official_site": "https://w18.monkrus.ws/",
       "update_items": [
         {
-          "title": "Adobe Master Collection 2027 RUS-ENG",
-          "url": "https://w18.monkrus.ws/2026/11/adobe-master-collection-2027-rus-eng.html"
+          "title": "Adobe Acrobat 2026 (v26.3.22182) x64 Multilingual",
+          "url": "https://w18.monkrus.ws/2026/12/adobe-acrobat-2026-v26322182-x64.html"
+        },
+        {
+          "title": "Adobe Acrobat 2026 (v26.3.22182) x86 Multilingual",
+          "url": "https://w18.monkrus.ws/2026/12/adobe-acrobat-2026-v26322182-x86.html"
         }
       ],
-      "detected_at": "2026-11-30 22:06",
+      "detected_at": "2026-12-02 16:05",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -2499,8 +2503,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 95,
-      "fb_skip_until": 1796197889
+      "fb_streak": 96,
+      "fb_skip_until": 1796202377
     },
     {
       "name": "BitComet",
