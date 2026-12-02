@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T07:23:16.946135+00:00",
+  "updated_at": "2026-12-02T07:51:58.398798+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.48",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.48.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.48.exe?v=1796196057571&n=ldinst_9.5.48_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.48.exe?v=1796197867464&n=ldinst_9.5.48_ld_407594_ld.exe",
       "downloads": [],
       "size": 601159136,
       "size_mb": 573.3,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796196057632&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796197867802&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -82,7 +82,7 @@
       "official_site": "https://pc.weixin.qq.com/",
       "update_items": [],
       "detected_at": "2026-11-27 17:51",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.45",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796800847&P2=404&P3=2&P4=mn6xa3cHMZMV8OkW5oCZbjr3ZqZMcnbwQBn87MQ72g1s8yEghEgBkrnRDT%2bcOJmrvuYHV7mSNcxw00emPiYvVg%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796800847&P2=404&P3=2&P4=mn6xa3cHMZMV8OkW5oCZbjr3ZqZMcnbwQBn87MQ72g1s8yEghEgBkrnRDT%2bcOJmrvuYHV7mSNcxw00emPiYvVg%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796802659&P2=404&P3=2&P4=DF7WxSHDk60Euehu%2fD%2fzklPRw%2fnjRRFDx4JqAq0NybAAMcZlNmPhs87u%2fXrl%2fR16ZyXqTa9e1YFhENeG7y9aYw%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796802659&P2=404&P3=2&P4=DF7WxSHDk60Euehu%2fD%2fzklPRw%2fnjRRFDx4JqAq0NybAAMcZlNmPhs87u%2fXrl%2fR16ZyXqTa9e1YFhENeG7y9aYw%3d%3d",
       "downloads": [],
       "size": 286801232,
       "size_mb": 273.5,
@@ -1145,8 +1145,8 @@
       "official_site": "https://tracker-software.com/product/pdf-xchange-editor/history",
       "update_items": [],
       "detected_at": "2026-11-10 11:21",
-      "fb_streak": 124,
-      "fb_skip_until": 1796196116
+      "fb_streak": 125,
+      "fb_skip_until": 1796201518
     },
     {
       "name": "PDF-XChange Pro",
@@ -1937,17 +1937,17 @@
       "icon": "BW",
       "icon_color": "linear-gradient(135deg, #9c27b0, #6a1b9a)",
       "category": "操作系统",
-      "version": "v2026.11.25",
-      "download_url": "https://www.wycad.com/78.html",
-      "download_url_with_params": "https://www.wycad.com/78.html",
+      "version": "v2026.11.29",
+      "download_url": "https://www.wycad.com/4740.html",
+      "download_url_with_params": "https://www.wycad.com/4740.html",
       "downloads": [],
       "size": 0,
       "size_mb": 0,
-      "last_modified": "2026-11-29",
+      "last_modified": "2026-12-02",
       "md5": "",
       "official_site": "https://www.wycad.com/windows",
       "update_items": [],
-      "detected_at": "2026-11-29 13:51",
+      "detected_at": "2026-12-02 15:50",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
