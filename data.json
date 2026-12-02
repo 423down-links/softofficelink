@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T17:51:29.581501+00:00",
+  "updated_at": "2026-12-02T18:08:15.184370+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-11-26 10:21",
-      "fb_streak": 69,
-      "fb_skip_until": 1796233996
+      "fb_streak": 70,
+      "fb_skip_until": 1796238495
     },
     {
       "name": "WeChat",
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.45",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796838632&P2=404&P3=2&P4=Nf5GfnyqyymaWPaXAxRchc4GmNd%2f4%2b6xFV1i0rwpG1TRJ9XqXV74BC1Or7BiehpRPrQACuibeMKC1a1iQdLcWg%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796838632&P2=404&P3=2&P4=Nf5GfnyqyymaWPaXAxRchc4GmNd%2f4%2b6xFV1i0rwpG1TRJ9XqXV74BC1Or7BiehpRPrQACuibeMKC1a1iQdLcWg%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796839545&P2=404&P3=2&P4=Zp6s4w1anuwWLIScZUi1uV1uGHsXJQhWgPiwOkXrS%2fzpVfCqPnlSkRKc7TTJ%2b1Wa4bTox%2bBUzjrMV87i1izbpg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796839545&P2=404&P3=2&P4=Zp6s4w1anuwWLIScZUi1uV1uGHsXJQhWgPiwOkXrS%2fzpVfCqPnlSkRKc7TTJ%2b1Wa4bTox%2bBUzjrMV87i1izbpg%3d%3d",
       "downloads": [],
       "size": 286801232,
       "size_mb": 273.5,
@@ -1575,17 +1575,17 @@
       "icon": "LN",
       "icon_color": "linear-gradient(135deg, #8e44ad, #9b59b6)",
       "category": "图像处理",
-      "version": "1.29.1.18450",
-      "download_url": "https://downloads.skylum.com/luminarneo/win/1.29.1/mfn5cbty7krw/Win_Luminar_Neo_1_29_1_Release_18450.zip",
-      "download_url_with_params": "https://downloads.skylum.com/luminarneo/win/1.29.1/mfn5cbty7krw/Win_Luminar_Neo_1_29_1_Release_18450.zip",
+      "version": "1.29.2.18500",
+      "download_url": "https://downloads.skylum.com/luminarneo/win/1.29.2/kfr7qsxq5wpg/Win_Luminar_Neo_1_29_2_Release_18500.zip",
+      "download_url_with_params": "https://downloads.skylum.com/luminarneo/win/1.29.2/kfr7qsxq5wpg/Win_Luminar_Neo_1_29_2_Release_18500.zip",
       "downloads": [],
-      "size": 2538726438,
-      "size_mb": 2421.1,
-      "last_modified": "2026-11-26",
+      "size": 2538825080,
+      "size_mb": 2421.2,
+      "last_modified": "2026-12-03",
       "md5": "",
       "official_site": "https://skylum.com/hans/whats-new/luminar-neo",
       "update_items": [],
-      "detected_at": "2026-11-26 00:51",
+      "detected_at": "2026-12-03 02:05",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -2668,8 +2668,8 @@
       "download_url": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "download_url_with_params": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "downloads": [],
-      "size": 283336336,
-      "size_mb": 270.2,
+      "size": 284201112,
+      "size_mb": 271.0,
       "last_modified": "2026-11-24",
       "md5": "",
       "official_site": "https://www.ludashi.com/",
