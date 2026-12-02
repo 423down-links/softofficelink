@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T09:51:32.283961+00:00",
+  "updated_at": "2026-12-02T10:08:16.566238+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-11-26 10:21",
-      "fb_streak": 63,
-      "fb_skip_until": 1796205206
+      "fb_streak": 64,
+      "fb_skip_until": 1796209696
     },
     {
       "name": "WeChat",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.45",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796809850&P2=404&P3=2&P4=lwOIK%2fElynpjvQgHgiRjn06cjfHbrnNwTiaLTe8u4M%2bmnqx91SWvjI5cBmjdcG%2bBA5RBkzJmdD7%2bchT9vapPSg%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796809850&P2=404&P3=2&P4=lwOIK%2fElynpjvQgHgiRjn06cjfHbrnNwTiaLTe8u4M%2bmnqx91SWvjI5cBmjdcG%2bBA5RBkzJmdD7%2bchT9vapPSg%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796810747&P2=404&P3=2&P4=OEE908s9PpUQOi65wZ5rmGgbZQzeee6kLUDu4J5k5F6AGoM%2bHDQ5gyqOT%2fJZPR%2b6lQwO0xLMJf%2fGCervvEkXnQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796810747&P2=404&P3=2&P4=OEE908s9PpUQOi65wZ5rmGgbZQzeee6kLUDu4J5k5F6AGoM%2bHDQ5gyqOT%2fJZPR%2b6lQwO0xLMJf%2fGCervvEkXnQ%3d%3d",
       "downloads": [],
       "size": 286801232,
       "size_mb": 273.5,
@@ -2668,8 +2668,8 @@
       "download_url": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "download_url_with_params": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "downloads": [],
-      "size": 284201112,
-      "size_mb": 271.0,
+      "size": 283336336,
+      "size_mb": 270.2,
       "last_modified": "2026-11-24",
       "md5": "",
       "official_site": "https://www.ludashi.com/",
