@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T13:21:24.518478+00:00",
+  "updated_at": "2026-12-03T13:51:45.734866+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.48",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.48.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.48.exe?v=1796304061339&n=ldinst_9.5.48_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.48.exe?v=1796305849815&n=ldinst_9.5.48_ld_407594_ld.exe",
       "downloads": [],
       "size": 601159136,
       "size_mb": 573.3,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796304055104&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796305850542&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -82,7 +82,7 @@
       "official_site": "https://pc.weixin.qq.com/",
       "update_items": [],
       "detected_at": "2026-11-27 17:51",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.45",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796908847&P2=404&P3=2&P4=gpiF%2fn7lQmedUBVGunu34K43OfUlqQbiJOGqilDir7t667t7kc6f1VyASsp9MmV9AGlxiZ0XquYEFZ6L%2fvKo%2bQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796908847&P2=404&P3=2&P4=gpiF%2fn7lQmedUBVGunu34K43OfUlqQbiJOGqilDir7t667t7kc6f1VyASsp9MmV9AGlxiZ0XquYEFZ6L%2fvKo%2bQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796910638&P2=404&P3=2&P4=c1PokcKGcO8sy8cRK1JvybucXQ5zu6SLwbm9FDDy3KnBJT2EgcrOv1RgF62tFzBQbC0a6oEDyw0kBsZ4RMVmzQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3af439ee-e912-41b6-9af3-6378da419631?P1=1796910638&P2=404&P3=2&P4=c1PokcKGcO8sy8cRK1JvybucXQ5zu6SLwbm9FDDy3KnBJT2EgcrOv1RgF62tFzBQbC0a6oEDyw0kBsZ4RMVmzQ%3d%3d",
       "downloads": [],
       "size": 286801232,
       "size_mb": 273.5,
@@ -334,7 +334,7 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -376,7 +376,7 @@
       "official_site": "https://chromex.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-23 14:51",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -1145,8 +1145,8 @@
       "official_site": "https://tracker-software.com/product/pdf-xchange-editor/history",
       "update_items": [],
       "detected_at": "2026-11-10 11:21",
-      "fb_streak": 144,
-      "fb_skip_until": 1796304110
+      "fb_streak": 145,
+      "fb_skip_until": 1796309505
     },
     {
       "name": "PDF-XChange Pro",
@@ -1176,17 +1176,17 @@
       "icon": "AD",
       "icon_color": "linear-gradient(135deg, #ef5350, #d32f2f)",
       "category": "远程工具",
-      "version": "9.8.4",
+      "version": "9.8.5",
       "download_url": "https://download.anydesk.com/AnyDesk.exe",
       "download_url_with_params": "https://download.anydesk.com/AnyDesk.exe",
       "downloads": [],
-      "size": 8554424,
-      "size_mb": 8.2,
-      "last_modified": "2026-11-19",
+      "size": 8682424,
+      "size_mb": 8.3,
+      "last_modified": "2026-12-03",
       "md5": "",
       "official_site": "https://anydesk.com/zh/downloads/windows",
       "update_items": [],
-      "detected_at": "2026-11-19 16:20",
+      "detected_at": "2026-12-03 21:50",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -1292,7 +1292,7 @@
       "official_site": "https://www.poweriso.com/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -2794,8 +2794,8 @@
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
-      "size": 42875296,
-      "size_mb": 40.9,
+      "size": 42781900,
+      "size_mb": 40.8,
       "last_modified": "2026-11-27",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
