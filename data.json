@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T11:22:49.533722+00:00",
+  "updated_at": "2026-12-04T11:52:15.865465+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.49",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796383306083&n=ldinst_9.5.49_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796385106078&n=ldinst_9.5.49_ld_407594_ld.exe",
       "downloads": [],
       "size": 601183200,
       "size_mb": 573.3,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796383304767&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796385106777&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -124,7 +124,7 @@
       "official_site": "https://www.yy.com/web/pcyy_download/",
       "update_items": [],
       "detected_at": "2026-11-18 10:20",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1796988092&P2=404&P3=2&P4=RcOxDscKivN5LTkffSK5wHf%2bcrHS0vIpgLm5YuQD3LH2cTETuQlauHCyT7E6cozr3rmePwIUMGj7sKXsscKSXg%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1796988092&P2=404&P3=2&P4=RcOxDscKivN5LTkffSK5wHf%2bcrHS0vIpgLm5YuQD3LH2cTETuQlauHCyT7E6cozr3rmePwIUMGj7sKXsscKSXg%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1796989893&P2=404&P3=2&P4=MvFWoH5j%2f%2bJgTv6dMeIDmBnzV9Uzs4utF0J402ycPaQFLqqO2geX1owLJaj2N%2bO1O8AEewDnf83GFfbw%2fS6cUw%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1796989893&P2=404&P3=2&P4=MvFWoH5j%2f%2bJgTv6dMeIDmBnzV9Uzs4utF0J402ycPaQFLqqO2geX1owLJaj2N%2bO1O8AEewDnf83GFfbw%2fS6cUw%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -334,7 +334,7 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -1145,8 +1145,8 @@
       "official_site": "https://tracker-software.com/product/pdf-xchange-editor/history",
       "update_items": [],
       "detected_at": "2026-11-10 11:21",
-      "fb_streak": 159,
-      "fb_skip_until": 1796383331
+      "fb_streak": 160,
+      "fb_skip_until": 1796388735
     },
     {
       "name": "PDF-XChange Pro",
@@ -1323,17 +1323,17 @@
       "icon": "VT",
       "icon_color": "linear-gradient(135deg, #16a085, #2ecc71)",
       "category": "光盘工具",
-      "version": "1.1.18",
-      "download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-windows.zip",
-      "download_url_with_params": "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-windows.zip",
+      "version": "1.1.19",
+      "download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.19/ventoy-1.1.19-windows.zip",
+      "download_url_with_params": "https://github.com/ventoy/Ventoy/releases/download/v1.1.19/ventoy-1.1.19-windows.zip",
       "downloads": [],
-      "size": 16680699,
+      "size": 16644654,
       "size_mb": 15.9,
-      "last_modified": "2026-10-09",
+      "last_modified": "2026-12-04",
       "md5": "",
       "official_site": "https://www.ventoy.net/en/doc_news.html",
       "update_items": [],
-      "detected_at": "2026-10-09 14:18",
+      "detected_at": "2026-12-04 19:51",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -2717,7 +2717,7 @@
       "official_site": "https://sweetscape.com/download/",
       "update_items": [],
       "detected_at": "2026-11-24 01:21",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
