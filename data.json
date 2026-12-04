@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T13:06:55.725016+00:00",
+  "updated_at": "2026-12-04T13:22:11.165337+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.49",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796388715230&n=ldinst_9.5.49_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796390507725&n=ldinst_9.5.49_ld_407594_ld.exe",
       "downloads": [],
       "size": 601183200,
       "size_mb": 573.3,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796388718445&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796390509886&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1796994392&P2=404&P3=2&P4=O6laDTxbSxArfCY4fI%2brS2sx7s6i4jJBAP4%2flzrxhIUl0V5ddUpkcve6RpvsUhuSoxV0sQqleb0LimfhVbrPwg%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1796994392&P2=404&P3=2&P4=O6laDTxbSxArfCY4fI%2brS2sx7s6i4jJBAP4%2flzrxhIUl0V5ddUpkcve6RpvsUhuSoxV0sQqleb0LimfhVbrPwg%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1796995298&P2=404&P3=2&P4=CbVizz%2bqmX4XO2dPKiY3WAzk5FT9TOdmswbSUDLIepMSBwTT1L4iPL8QEAvo6PzZ41cb5V%2b%2b%2f4%2bTMQaKVimRig%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1796995298&P2=404&P3=2&P4=CbVizz%2bqmX4XO2dPKiY3WAzk5FT9TOdmswbSUDLIepMSBwTT1L4iPL8QEAvo6PzZ41cb5V%2b%2b%2f4%2bTMQaKVimRig%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -1103,7 +1103,7 @@
       "official_site": "https://goldwave.ca/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -1145,8 +1145,8 @@
       "official_site": "https://tracker-software.com/product/pdf-xchange-editor/history",
       "update_items": [],
       "detected_at": "2026-11-10 11:21",
-      "fb_streak": 160,
-      "fb_skip_until": 1796388735
+      "fb_streak": 161,
+      "fb_skip_until": 1796394131
     },
     {
       "name": "PDF-XChange Pro",
