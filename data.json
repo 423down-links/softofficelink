@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T23:51:26.154759+00:00",
+  "updated_at": "2026-12-04T00:06:39.049609+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1796946634&P2=404&P3=2&P4=R908%2bX7xGP8oEGG32iYBljrOgneZvgKVpt8H2TdfjtKJ1AmWrafhf4UH61uj%2bfzf6hk21dbsZTuFKsrOlzzvyw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1796946634&P2=404&P3=2&P4=R908%2bX7xGP8oEGG32iYBljrOgneZvgKVpt8H2TdfjtKJ1AmWrafhf4UH61uj%2bfzf6hk21dbsZTuFKsrOlzzvyw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1796947531&P2=404&P3=2&P4=hEnspKMupJ7FkY55q8Xs48LjOsIQryENTCTm9vuDKKu8V45AdkjdpnXysqlwUa7Vbatl5yyiKjA0ZUBBEdMINg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1796947531&P2=404&P3=2&P4=hEnspKMupJ7FkY55q8Xs48LjOsIQryENTCTm9vuDKKu8V45AdkjdpnXysqlwUa7Vbatl5yyiKjA0ZUBBEdMINg%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -2906,7 +2906,7 @@
       "official_site": "https://www.revouninstaller.com/",
       "update_items": [],
       "detected_at": "2026-12-01 17:28",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     }
   ]
