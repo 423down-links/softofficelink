@@ -856,6 +856,7 @@ PRODUCTS = [
         'check_url': 'https://www.cnblogs.com/asionwu',
         'version_regex': r'foobar2000\s+v(\d+\.\d+\.\d+)\s+汉化版',
         'date_regex': r'更新日期：(\d+\.\d+\.\d+)',
+        'date_authority': 'detector',
         'prefer_scraped_version': True,
         'skip_md5': True,
         'is_webpage': True,
@@ -9489,7 +9490,12 @@ def main():
                 if _same:
                     # 保留段数更多的写法（4.11.0.0 优于 4.11）
                     info['version'] = _ov if _ov.count('.') >= _nv.count('.') else _nv
-                    if old.get('last_modified'):
+                    # date_authority=detector：发布页日期为权威。版本没变但源侧
+                    # 日期前进（原地换包/发布页改期）时必须跟随新日期，否则日期
+                    # 会永远冻结在首次检出那天（Foobar2000 汉化版卡在 11-22 教训）。
+                    if product.get('date_authority') == 'detector' and info.get('last_modified'):
+                        pass
+                    elif old.get('last_modified'):
                         info['last_modified'] = old['last_modified']
                 elif _nv and _ov:
                     # 检测器自己给出了准确日期（如 CyberLink 完整包 SR 里的构建日）

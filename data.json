@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T03:21:12.608456+00:00",
+  "updated_at": "2026-12-04T03:32:50.319864+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -972,11 +972,11 @@
       "downloads": [],
       "size": 20971520,
       "size_mb": 20.0,
-      "last_modified": "2026-11-22",
+      "last_modified": "2026-12-03",
       "md5": "",
       "official_site": "https://www.cnblogs.com/asionwu",
       "update_items": [],
-      "detected_at": "2026-11-22 21:51",
+      "detected_at": "2026-12-04 11:32",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
