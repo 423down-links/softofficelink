@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T10:52:09.218050+00:00",
+  "updated_at": "2026-12-04T11:07:01.066908+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1796986290&P2=404&P3=2&P4=keAUKuHlnSmGo6HINYlGvxPFP1AvEPv02Hu6sRzfe6%2fPGEe6yJG1%2fG5S0tj53S030%2fJEkDbQe3KYkkxrFKjzTQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1796986290&P2=404&P3=2&P4=keAUKuHlnSmGo6HINYlGvxPFP1AvEPv02Hu6sRzfe6%2fPGEe6yJG1%2fG5S0tj53S030%2fJEkDbQe3KYkkxrFKjzTQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1796987191&P2=404&P3=2&P4=NUGrH0FGlsOwUDLwQ%2fb4da9sQduENeThCmBxO2mvX3EXVG%2foVlHfbPNVWjgRym3FEBDDBPYrXiVt%2bCLd2xlGeA%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1796987191&P2=404&P3=2&P4=NUGrH0FGlsOwUDLwQ%2fb4da9sQduENeThCmBxO2mvX3EXVG%2foVlHfbPNVWjgRym3FEBDDBPYrXiVt%2bCLd2xlGeA%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -2545,8 +2545,8 @@
       "official_site": "https://www.hexhub.cn/",
       "update_items": [],
       "detected_at": "2026-10-21 12:40",
-      "fb_streak": 2,
-      "fb_skip_until": 1796381531
+      "fb_streak": 0,
+      "fb_skip_until": 0
     },
     {
       "name": "Java JDK",
@@ -2794,8 +2794,8 @@
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
-      "size": 42781900,
-      "size_mb": 40.8,
+      "size": 43046360,
+      "size_mb": 41.1,
       "last_modified": "2026-12-04",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
