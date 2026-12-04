@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T21:22:17.069356+00:00",
+  "updated_at": "2026-12-04T21:52:28.485004+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.49",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796419298460&n=ldinst_9.5.49_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796421110126&n=ldinst_9.5.49_ld_407594_ld.exe",
       "downloads": [],
       "size": 601183200,
       "size_mb": 573.3,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796419298469&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796421110870&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -124,7 +124,7 @@
       "official_site": "https://www.yy.com/web/pcyy_download/",
       "update_items": [],
       "detected_at": "2026-11-18 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797024090&P2=404&P3=2&P4=c%2bJhzGHYov6GBMNrygIb2vqcB2GAR%2bTvTK2zaqtE%2fvNwVZY4TT3pX1n7T%2b5Tl4DuNQNbcgRMFiPNvhWD%2bg21kQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797024090&P2=404&P3=2&P4=c%2bJhzGHYov6GBMNrygIb2vqcB2GAR%2bTvTK2zaqtE%2fvNwVZY4TT3pX1n7T%2b5Tl4DuNQNbcgRMFiPNvhWD%2bg21kQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797025904&P2=404&P3=2&P4=TclNUG3cRfoZLhV5yQjgCq6gHEXnT7N7lJwxQHW8XY9E%2fk9XqR9Ya%2fDM27oKh1RaPcHZ3XBkXWigGowS7wDAgQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797025904&P2=404&P3=2&P4=TclNUG3cRfoZLhV5yQjgCq6gHEXnT7N7lJwxQHW8XY9E%2fk9XqR9Ya%2fDM27oKh1RaPcHZ3XBkXWigGowS7wDAgQ%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -1145,8 +1145,8 @@
       "official_site": "https://tracker-software.com/product/pdf-xchange-editor/history",
       "update_items": [],
       "detected_at": "2026-11-10 11:21",
-      "fb_streak": 166,
-      "fb_skip_until": 1796419351
+      "fb_streak": 167,
+      "fb_skip_until": 1796424748
     },
     {
       "name": "PDF-XChange Pro",
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 188,
-      "fb_skip_until": 1796419351
+      "fb_streak": 189,
+      "fb_skip_until": 1796424748
     },
     {
       "name": "AnyDesk",
@@ -1344,17 +1344,17 @@
       "icon": "PP",
       "icon_color": "linear-gradient(135deg, #e67e22, #e74c3c)",
       "category": "图像工具",
-      "version": "7.7.0",
-      "download_url": "https://download.picpick.net/7.7.0/picpick_inst_pro.exe",
-      "download_url_with_params": "https://download.picpick.net/7.7.0/picpick_inst_pro.exe",
+      "version": "7.7.1",
+      "download_url": "https://download.picpick.net/7.7.1/picpick_inst_pro.exe",
+      "download_url_with_params": "https://download.picpick.net/7.7.1/picpick_inst_pro.exe",
       "downloads": [],
-      "size": 105741456,
+      "size": 105693680,
       "size_mb": 100.8,
-      "last_modified": "2026-11-23",
+      "last_modified": "2026-12-05",
       "md5": "",
       "official_site": "https://picpick.app/en/changelog/",
       "update_items": [],
-      "detected_at": "2026-11-23 01:04",
+      "detected_at": "2026-12-05 05:51",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -2503,8 +2503,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 142,
-      "fb_skip_until": 1796419351
+      "fb_streak": 143,
+      "fb_skip_until": 1796424748
     },
     {
       "name": "BitComet",
