@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:07:17.201114+00:00",
+  "updated_at": "2026-12-05T11:22:24.915178+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.49",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796467898935&n=ldinst_9.5.49_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796469700046&n=ldinst_9.5.49_ld_407594_ld.exe",
       "downloads": [],
       "size": 601183200,
       "size_mb": 573.3,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796467898050&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796469697704&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797073587&P2=404&P3=2&P4=ad1ofbyih50PYr2bZKfPbKOP%2fVL4BPc0OTstw7u1gaiOl%2fp6SqLAVMfSyPDJwtNDs5H6MnpPEcawhbFJFPmeAA%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797073587&P2=404&P3=2&P4=ad1ofbyih50PYr2bZKfPbKOP%2fVL4BPc0OTstw7u1gaiOl%2fp6SqLAVMfSyPDJwtNDs5H6MnpPEcawhbFJFPmeAA%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797074485&P2=404&P3=2&P4=THdnXTDRq%2bqP4dlpobiMlFIKp95pdrTFKFOoj7Q%2f87PN9Y35bYwZEnOPoJ3QgGWcZGC%2fsei9fXz4xOzq31Nl6g%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797074485&P2=404&P3=2&P4=THdnXTDRq%2bqP4dlpobiMlFIKp95pdrTFKFOoj7Q%2f87PN9Y35bYwZEnOPoJ3QgGWcZGC%2fsei9fXz4xOzq31Nl6g%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -334,8 +334,8 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
-      "fb_skip_until": 0
+      "fb_streak": 2,
+      "fb_skip_until": 1796471544
     },
     {
       "name": "360 Safe Browser 17",
