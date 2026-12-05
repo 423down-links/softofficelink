@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T00:52:32.612579+00:00",
+  "updated_at": "2026-12-05T01:07:37.904497+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797036693&P2=404&P3=2&P4=Appg29%2fSQ0%2fnQDzGjKUOFTUQwkrZshxzWSoXZRa%2bgj%2fFlo38ouFyeJPCnFxZixPLUzgeNKaMVXpeFNlJh47Wkg%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797036693&P2=404&P3=2&P4=Appg29%2fSQ0%2fnQDzGjKUOFTUQwkrZshxzWSoXZRa%2bgj%2fFlo38ouFyeJPCnFxZixPLUzgeNKaMVXpeFNlJh47Wkg%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797037593&P2=404&P3=2&P4=fLNrQvKeOthslYMRC6KiG28okflHkfqMB7mxpxgaZoQEZITmNxpL9GMP%2bm2%2bLx%2bk8AnRlcnYjwmQ%2fwE5XbVQ2w%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797037593&P2=404&P3=2&P4=fLNrQvKeOthslYMRC6KiG28okflHkfqMB7mxpxgaZoQEZITmNxpL9GMP%2bm2%2bLx%2bk8AnRlcnYjwmQ%2fwE5XbVQ2w%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -2272,7 +2272,7 @@
       "official_site": "https://crystalmark.info/en/software/crystaldiskinfo/",
       "update_items": [],
       "detected_at": "2026-11-16 13:23",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
