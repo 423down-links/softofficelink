@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T23:22:12.903150+00:00",
+  "updated_at": "2026-12-05T23:51:39.269461+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.49",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796512876705&n=ldinst_9.5.49_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796514677264&n=ldinst_9.5.49_ld_407594_ld.exe",
       "downloads": [],
       "size": 601183200,
       "size_mb": 573.3,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796512885662&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796514677172&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797117661&P2=404&P3=2&P4=ELI7ggrJLZp9dMG4Id%2fQLbRAk7B9lQsaPzw3kA5l0B1M0Ca148cxA3g3cw0iNExGlHl9aqQ6wQPg2obdxjmGdQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797117661&P2=404&P3=2&P4=ELI7ggrJLZp9dMG4Id%2fQLbRAk7B9lQsaPzw3kA5l0B1M0Ca148cxA3g3cw0iNExGlHl9aqQ6wQPg2obdxjmGdQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797119469&P2=404&P3=2&P4=ielV9CpPxIRbxqw888zWDd%2bK9tw457nK2CU33dea99Ed%2biuUKcEO6I%2f5ss9nearYta1wiRQrOOmKN5PrMMcJRQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797119469&P2=404&P3=2&P4=ielV9CpPxIRbxqw888zWDd%2bK9tw457nK2CU33dea99Ed%2biuUKcEO6I%2f5ss9nearYta1wiRQrOOmKN5PrMMcJRQ%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -2268,7 +2268,7 @@
       "official_site": "https://crystalmark.info/en/software/crystaldiskinfo/",
       "update_items": [],
       "detected_at": "2026-11-16 13:23",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -2790,8 +2790,8 @@
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
-      "size": 43046360,
-      "size_mb": 41.1,
+      "size": 42781900,
+      "size_mb": 40.8,
       "last_modified": "2026-12-04",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
