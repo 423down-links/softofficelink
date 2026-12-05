@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T21:28:53.294800+00:00",
+  "updated_at": "2026-12-05T21:47:01.165727+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797110881&P2=404&P3=2&P4=JsOzTgVJnPSSGOvB3y2wvgvLzsED6kXEfUvF312JMepiDW%2ftC%2f8Kj2fvycZ3g6niZabg5vMltekhClNvvPdBVg%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797110881&P2=404&P3=2&P4=JsOzTgVJnPSSGOvB3y2wvgvLzsED6kXEfUvF312JMepiDW%2ftC%2f8Kj2fvycZ3g6niZabg5vMltekhClNvvPdBVg%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797111987&P2=404&P3=2&P4=iS1r9Llshp%2f14hAlUmuJPVgMAx35PH2QRPL7iIp%2fa4S7fBl7xk0pDskMKFe0rVxUJu%2fBxeONheND5ugyZwBk8g%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797111987&P2=404&P3=2&P4=iS1r9Llshp%2f14hAlUmuJPVgMAx35PH2QRPL7iIp%2fa4S7fBl7xk0pDskMKFe0rVxUJu%2fBxeONheND5ugyZwBk8g%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -2664,8 +2664,8 @@
       "download_url": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "download_url_with_params": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "downloads": [],
-      "size": 283336336,
-      "size_mb": 270.2,
+      "size": 284201112,
+      "size_mb": 271.0,
       "last_modified": "2026-11-24",
       "md5": "",
       "official_site": "https://www.ludashi.com/",
