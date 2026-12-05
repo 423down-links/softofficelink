@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T06:52:29.042008+00:00",
+  "updated_at": "2026-12-05T07:06:57.315208+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -145,7 +145,7 @@
       "official_site": "https://y.qq.com/download/download.html",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -187,8 +187,8 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 2,
-      "fb_skip_until": 1796453546
+      "fb_streak": 3,
+      "fb_skip_until": 1796457117
     },
     {
       "name": "WinHex",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797058285&P2=404&P3=2&P4=IQLrIRh4HTN9LOOEVB5LEUA1kyPTvCRDOJ%2fTdwVYRzfTCnqeyElPTfH6JJbIT4AREsebIbGmfNNbbS01E908zw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797058285&P2=404&P3=2&P4=IQLrIRh4HTN9LOOEVB5LEUA1kyPTvCRDOJ%2fTdwVYRzfTCnqeyElPTfH6JJbIT4AREsebIbGmfNNbbS01E908zw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797059188&P2=404&P3=2&P4=PLnN81yv5WOiPhzml02UJXWStTbrtgIsO7J9KnIez8VTVqN4%2fjZzIn0%2f6W8ebC9sy5dOrS0ccuwwvOTLQADvzg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797059188&P2=404&P3=2&P4=PLnN81yv5WOiPhzml02UJXWStTbrtgIsO7J9KnIez8VTVqN4%2fjZzIn0%2f6W8ebC9sy5dOrS0ccuwwvOTLQADvzg%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -914,7 +914,7 @@
       "official_site": "https://ep.wps.cn/download",
       "update_items": [],
       "detected_at": "2026-11-24 13:32",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 195,
-      "fb_skip_until": 1796453546
+      "fb_streak": 196,
+      "fb_skip_until": 1796458017
     },
     {
       "name": "AnyDesk",
@@ -2000,26 +2000,22 @@
       "icon": "M",
       "icon_color": "linear-gradient(135deg, #8e44ad, #6c3483)",
       "category": "资源站",
-      "version": "2026-12-02",
+      "version": "2026-12-05",
       "download_url": "https://w18.monkrus.ws/",
       "download_url_with_params": "https://w18.monkrus.ws/",
       "downloads": [],
       "size": 0,
       "size_mb": 0,
-      "last_modified": "2026-12-02",
+      "last_modified": "2026-12-05",
       "md5": "",
       "official_site": "https://w18.monkrus.ws/",
       "update_items": [
         {
-          "title": "Adobe Acrobat 2026 (v26.3.22182) x64 Multilingual",
-          "url": "https://w18.monkrus.ws/2026/12/adobe-acrobat-2026-v26322182-x64.html"
-        },
-        {
-          "title": "Adobe Acrobat 2026 (v26.3.22182) x86 Multilingual",
-          "url": "https://w18.monkrus.ws/2026/12/adobe-acrobat-2026-v26322182-x86.html"
+          "title": "Adobe Master Collection 2025 RUS-ENG v14",
+          "url": "https://w18.monkrus.ws/2026/12/adobe-master-collection-2025-rus-eng-v14.html"
         }
       ],
-      "detected_at": "2026-12-02 16:05",
+      "detected_at": "2026-12-05 15:06",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -2503,8 +2499,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 149,
-      "fb_skip_until": 1796453546
+      "fb_streak": 150,
+      "fb_skip_until": 1796458017
     },
     {
       "name": "BitComet",
@@ -2668,8 +2664,8 @@
       "download_url": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "download_url_with_params": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "downloads": [],
-      "size": 283336336,
-      "size_mb": 270.2,
+      "size": 284201112,
+      "size_mb": 271.0,
       "last_modified": "2026-11-24",
       "md5": "",
       "official_site": "https://www.ludashi.com/",
