@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:22:30.200921+00:00",
+  "updated_at": "2026-12-05T03:46:08.122004+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -2906,6 +2906,27 @@
       "official_site": "https://www.revouninstaller.com/",
       "update_items": [],
       "detected_at": "2026-12-01 17:28",
+      "fb_streak": 0,
+      "fb_skip_until": 0
+    },
+    {
+      "name": "Google Earth Pro",
+      "name_cn": "谷歌地球专业版",
+      "alias": "",
+      "icon": "GE",
+      "icon_color": "linear-gradient(135deg, #1a73e8, #34a853)",
+      "category": "网络工具",
+      "version": "7.3.7.1463",
+      "download_url": "https://edgedl.me.gvt1.com/earth/client/advanced/current/GoogleEarthProWin-x64.exe",
+      "download_url_with_params": "https://edgedl.me.gvt1.com/earth/client/advanced/current/GoogleEarthProWin-x64.exe",
+      "downloads": [],
+      "size": 101355160,
+      "size_mb": 96.7,
+      "last_modified": "2026-12-05",
+      "md5": "",
+      "official_site": "https://earth.google.com/",
+      "update_items": [],
+      "detected_at": "2026-12-05 11:45",
       "fb_streak": 0,
       "fb_skip_until": 0
     }

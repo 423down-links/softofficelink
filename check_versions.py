@@ -2686,6 +2686,28 @@ PRODUCTS = [
         'date': '2026-12-01',
         'official_site': 'https://www.revouninstaller.com/',
     },
+    {
+        'name': 'Google Earth Pro',
+        'name_cn': '谷歌地球专业版',
+        'icon': 'GE',
+        'icon_color': 'linear-gradient(135deg, #1a73e8, #34a853)',
+        'category': '网络工具',
+        # 版本源 = winget 官方索引（Google.EarthPro）：官方直链是 gvt1 的
+        # current 固定地址（原地换包），安装包没装 RT_VERSION 资源（PE 提不出
+        # 版本）、官方页面也不印版本号，winget 是唯一可机器读的版本源；
+        # 官方一发新包，winget 索引跟进后即自动更新版本。版本口径 7.x.x.x（四段）。
+        'detect_type': 'scrape',
+        'check_url': 'https://www.google.com/earth/download/gep/agree.html',
+        'version_regex': r'(7\.\d+\.\d+\.\d+)',
+        'winget_id': 'Google.EarthPro',
+        'prefer_scraped_version': True,
+        'use_newer_scraped': True,
+        'download_url': 'https://edgedl.me.gvt1.com/earth/client/advanced/current/GoogleEarthProWin-x64.exe',
+        'version': '7.3.7.1463',
+        'date': '2026-12-05',
+        'skip_md5': True,
+        'official_site': 'https://earth.google.com/',
+    },
 ]
 
 MAX_INCREMENT = 30  # 最多递增检测30个版本
