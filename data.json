@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T21:51:45.531024+00:00",
+  "updated_at": "2026-12-06T22:06:17.039648+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797198666&P2=404&P3=2&P4=hIqORGWPD%2b0OfPNlJRuJqtqm87XVYzCYGMqsNTWEA7OIeQGqNgNCLpmkJx5SXOs0RxsXnY4xuEoJ4eIq9VEjZw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797198666&P2=404&P3=2&P4=hIqORGWPD%2b0OfPNlJRuJqtqm87XVYzCYGMqsNTWEA7OIeQGqNgNCLpmkJx5SXOs0RxsXnY4xuEoJ4eIq9VEjZw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797199563&P2=404&P3=2&P4=LhbP2iJBEx34NCmm1gMAOqm4BCv9to2mcHyW5rcRECHcT7wf2FWS0G3Fn9qRZa7mwsRAP3y05NyiXsyGPFVudw%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797199563&P2=404&P3=2&P4=LhbP2iJBEx34NCmm1gMAOqm4BCv9to2mcHyW5rcRECHcT7wf2FWS0G3Fn9qRZa7mwsRAP3y05NyiXsyGPFVudw%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 225,
-      "fb_skip_until": 1796593892
+      "fb_streak": 226,
+      "fb_skip_until": 1796598377
     },
     {
       "name": "AnyDesk",
@@ -2499,8 +2499,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 179,
-      "fb_skip_until": 1796593892
+      "fb_streak": 180,
+      "fb_skip_until": 1796598377
     },
     {
       "name": "BitComet",
