@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T12:21:50.272410+00:00",
+  "updated_at": "2026-12-06T12:53:31.493874+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.49",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796559679092&n=ldinst_9.5.49_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796561477685&n=ldinst_9.5.49_ld_407594_ld.exe",
       "downloads": [],
       "size": 601183200,
       "size_mb": 573.3,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796559673329&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796561478738&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-03 03:20",
-      "fb_streak": 6,
-      "fb_skip_until": 1796559816
+      "fb_streak": 7,
+      "fb_skip_until": 1796565211
     },
     {
       "name": "WeChat",
@@ -124,8 +124,8 @@
       "official_site": "https://www.yy.com/web/pcyy_download/",
       "update_items": [],
       "detected_at": "2026-11-18 10:20",
-      "fb_streak": 1,
-      "fb_skip_until": 0
+      "fb_streak": 2,
+      "fb_skip_until": 1796563411
     },
     {
       "name": "QQMusic",
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797164463&P2=404&P3=2&P4=YlUgVy%2bkPcpUcPHhs60PVpl3zv9KSmq5b8HgI7pEDhue83fAe%2fgUlto%2fmQbQnHgpiNjR4G%2bALVlmopE2HsAX0g%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797164463&P2=404&P3=2&P4=YlUgVy%2bkPcpUcPHhs60PVpl3zv9KSmq5b8HgI7pEDhue83fAe%2fgUlto%2fmQbQnHgpiNjR4G%2bALVlmopE2HsAX0g%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797166262&P2=404&P3=2&P4=MrgdTPX9ajDlzpymEIrMbwxyulUo3sb4YW2DT%2fV%2fQiZ%2boMDQHnYs%2ftCIrT%2b1VsCBsEd4yUz4LRg9p0EFei2yyw%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797166262&P2=404&P3=2&P4=MrgdTPX9ajDlzpymEIrMbwxyulUo3sb4YW2DT%2fV%2fQiZ%2boMDQHnYs%2ftCIrT%2b1VsCBsEd4yUz4LRg9p0EFei2yyw%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 218,
-      "fb_skip_until": 1796561044
+      "fb_streak": 219,
+      "fb_skip_until": 1796565211
     },
     {
       "name": "AnyDesk",
@@ -2499,8 +2499,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 172,
-      "fb_skip_until": 1796561044
+      "fb_streak": 173,
+      "fb_skip_until": 1796565211
     },
     {
       "name": "BitComet",
