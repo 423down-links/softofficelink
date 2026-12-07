@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T00:51:59.164161+00:00",
+  "updated_at": "2026-12-07T01:06:38.954309+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -187,8 +187,8 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 2,
-      "fb_skip_until": 1796604805
+      "fb_streak": 3,
+      "fb_skip_until": 1796608298
     },
     {
       "name": "WinHex",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797209473&P2=404&P3=2&P4=j6EgyUZAMIKYKpXKpJEhoUTJd5P%2fR0Mx%2bzCVUV%2bkO53DY1mrt%2fjsSyq5nBJii9VKpJCY2faAH86%2flQK2ey4Xow%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797209473&P2=404&P3=2&P4=j6EgyUZAMIKYKpXKpJEhoUTJd5P%2fR0Mx%2bzCVUV%2bkO53DY1mrt%2fjsSyq5nBJii9VKpJCY2faAH86%2flQK2ey4Xow%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797210369&P2=404&P3=2&P4=D59pfxZpHg95MJeIh%2bhUQsj7Pi%2fDkTlue%2b%2feSxLCCiWE47qaSFcphoUU70APYbY2UEMmP6Wodjzfm9jmaUf3hw%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797210369&P2=404&P3=2&P4=D59pfxZpHg95MJeIh%2bhUQsj7Pi%2fDkTlue%2b%2feSxLCCiWE47qaSFcphoUU70APYbY2UEMmP6Wodjzfm9jmaUf3hw%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -2790,8 +2790,8 @@
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
-      "size": 42781900,
-      "size_mb": 40.8,
+      "size": 43046360,
+      "size_mb": 41.1,
       "last_modified": "2026-12-04",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
