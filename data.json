@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T00:07:20.331541+00:00",
+  "updated_at": "2026-12-07T00:23:25.024209+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.49",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796601081767&n=ldinst_9.5.49_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796602896344&n=ldinst_9.5.49_ld_407594_ld.exe",
       "downloads": [],
       "size": 601183200,
       "size_mb": 573.3,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796601083110&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796602896897&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -187,8 +187,8 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 1,
-      "fb_skip_until": 0
+      "fb_streak": 2,
+      "fb_skip_until": 1796604805
     },
     {
       "name": "WinHex",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797206772&P2=404&P3=2&P4=XnG7vxwpVjb36wQvs5Lai%2fE9xo5MX5GmbfqoQEOlptuBGf5f3dYNAiMLjsaUDo%2fYPJColKCCtZctOiHGcHC5Ww%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797206772&P2=404&P3=2&P4=XnG7vxwpVjb36wQvs5Lai%2fE9xo5MX5GmbfqoQEOlptuBGf5f3dYNAiMLjsaUDo%2fYPJColKCCtZctOiHGcHC5Ww%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797207688&P2=404&P3=2&P4=HbXB%2bL4nbaNh2K6TEz0JSebN9J%2fPFYhfijaIlzLKlKGP4W6zV%2fKC2IDwJwbDmtWnRpJXruq1kgf10bF8OJ55RQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797207688&P2=404&P3=2&P4=HbXB%2bL4nbaNh2K6TEz0JSebN9J%2fPFYhfijaIlzLKlKGP4W6zV%2fKC2IDwJwbDmtWnRpJXruq1kgf10bF8OJ55RQ%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -2902,7 +2902,7 @@
       "official_site": "https://www.revouninstaller.com/",
       "update_items": [],
       "detected_at": "2026-12-01 17:28",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
