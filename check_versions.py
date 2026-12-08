@@ -910,13 +910,14 @@ PRODUCTS = [
         'category': '图像工具',
         'detect_type': 'bundle_string',
         # 官网只公示三段（首页 9.8.59 / download.html 甚至停在 9.8.54），
-        # 主程序真实号写在包里：旧版是四段（9.8.59.12），9.8.60 起官方改回
-        # 三段（VueScan 9 x64 (9.8.60)）——正则必须 3/4 段都吃，否则永远停在旧版。
+        # 主程序真实号写在包里。⚠️ 包内会同时残留旧串和新串（tgz 里
+        # "(9.8.60)" 与 "(9.8.60.07)" 并存），_bundle_scan 已改成取全部匹配
+        # 的最大版本；正则 3/4 段都吃，官方段数口径变了也不停更。
         'bundle_url': 'https://files.hamrick.com/vuex6498.tgz',
         'bundle_regex': r'VueScan 9 x64 \((9\.\d+\.\d+(?:\.\d+)?)\)',
         'download_url': 'https://files.hamrick.com/vuex6498.exe',
         'default_size_mb': 82.9,
-        'version': '9.8.59.12',
+        'version': '9.8.60.07',
         'official_site': 'https://www.hamrick.com/',
     },
     {
@@ -2707,6 +2708,42 @@ PRODUCTS = [
         'date': '2026-12-05',
         'skip_md5': True,
         'official_site': 'https://earth.google.com/',
+    },
+    {
+        'name': 'Wise Registry Cleaner Pro',
+        'name_cn': 'Wise Registry Cleaner Pro',
+        'icon': 'WR',
+        'icon_color': 'linear-gradient(135deg, #26a65b, #7ac943)',
+        'category': '系统工具',
+        # 版本源 = 官方下载页 WRCFree_{ver}.zip 文件名（四段完整号 12.0.2.740），
+        # 页面 v12.0.2 三段号只有大版本、blog 页也只有三段，文件名才是全号；
+        # 直链随 regex 抓取自动跟版本走。日期认包体 Last-Modified（发布日上传）。
+        'detect_type': 'scrape',
+        'check_url': 'https://www.wisecleaner.com/download.html',
+        'version_regex': r'WRCFree_(\d+\.\d+\.\d+(?:\.\d+)?)\.zip',
+        'download_url_regex': r'(https://downloads\.wisecleaner\.com/soft/WRCFree_[\d.]+\.zip)',
+        'prefer_scraped_version': True,
+        'use_newer_scraped': True,
+        'version': '12.0.2.740',
+        'download_url': 'https://downloads.wisecleaner.com/soft/WRCFree_12.0.2.740.zip',
+        'official_site': 'http://wisecleaner.com/blog_sort_6.html',
+    },
+    {
+        'name': 'WonderFox HD Video Converter Factory Pro',
+        'name_cn': 'WonderFox HD Video Converter Factory Pro',
+        'icon': 'WF',
+        'icon_color': 'linear-gradient(135deg, #f39c12, #e74c3c)',
+        'category': '视频转换',
+        # 固定直链原地换包；版本口径 = PE ProductVersion（29.0），
+        # FileVersion 是 29.0.0.0 补位号别用（DxO 坑）。官网 change-logs 页
+        # 常滞后（实测 29.0 已发、页面还挂 28.9），只当官网链接用。
+        'detect_type': 'fixed',
+        'download_url': 'https://videoconverterfactory.com/download/hd-video-converter-pro.exe',
+        'pe_version': True,
+        'pe_version_source': 'product',
+        'version': '29.0',
+        'skip_md5': True,
+        'official_site': 'https://www.videoconverterfactory.com/hd-video-converter/change-logs.html',
     },
 ]
 
@@ -5446,19 +5483,25 @@ def _pe_lm_key(lm):
 
 
 def _bundle_scan(url, pattern, is_gzip=True, timeout=180):
-    """流式下载（可选 gunzip）并按正则在流里找版本号，命中即中断传输。
+    """流式下载（可选 gunzip）并按正则在流里找版本号，取全部匹配里的最大版本。
 
     VueScan 这类软件：Windows 安装包被 InstallShield 压过，里面主程序的真实
     四段版本号（如 "VueScan 9 x64 (9.8.59.12)"）看不到；而官方 Linux .tgz 里
     就是未压缩的 vuescan 主程序，同一版本号明文可读。所以扫 Linux 包即可，
     既拿到完整四段号，又不用解开 Windows 安装器。
     返回 (版本号, 文件大小, Last-Modified)，未命中返回 ('', 0, '')。
+
+    ⚠️ 取**全部匹配中版本号最大**的，不能抓首个匹配：包内常残留旧版本串
+    （实测 vuex6498.tgz 里 "VueScan 9 x64 (9.8.60)" 排在真版本
+    "9 x64 (9.8.60.07)" 前面，抓首个会永远停在旧 build）。
+    代价是不再命中即断流（缓存 TTL 6h + 指纹续期已覆盖大多数轮次）。
     """
     import zlib
-    # 版本串通常落在包内 30%-50% 处，只需前段；用 Range 少传，命中后再提前断开
+    # 版本串通常落在包内 30%-50% 处，只需前段；用 Range 少传
     req = urllib.request.Request(url, headers={'User-Agent': UA,
                                               'Range': 'bytes=0-41943039'})
     pat = pattern.encode() if isinstance(pattern, str) else pattern
+    best = ''
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         cr = resp.headers.get('Content-Range', '') or ''
         mcr = re.match(r'bytes \d+-\d+/(\d+)', cr)
@@ -5476,12 +5519,13 @@ def _bundle_scan(url, pattern, is_gzip=True, timeout=180):
                 break
             # 保留尾部 4MB 窗口，防止匹配串跨块被截断
             buf = (buf + out)[-4_000_000:]
-            m = re.search(pat, buf)
-            if m:
-                return m.group(1).decode(), size, lm
+            for m in re.finditer(pat, buf):
+                cand = (m.group(1) if m.groups() else m.group(0)).decode()
+                if not best or _ver_tuple(cand) > _ver_tuple(best):
+                    best = cand
             if dec is not None and dec.eof:
                 break
-    return '', 0, ''
+    return (best, size, lm) if best else ('', 0, '')
 
 
 def get_bundle_version(url, pattern, is_gzip=True):
