@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T06:51:50.385886+00:00",
+  "updated_at": "2026-12-08T07:05:58.527013+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -145,8 +145,8 @@
       "official_site": "https://y.qq.com/download/download.html",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 2,
-      "fb_skip_until": 1796712710
+      "fb_streak": 0,
+      "fb_skip_until": 0
     },
     {
       "name": "Xshell",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797317451&P2=404&P3=2&P4=EkznG6K2EIOqmpDnMMoDJ%2f812gNbzClpOd%2bmzv15PDk%2bOhCmvCuGoxL5FXWOTWcyzMzLawSe2v1mWdWRZ9OkVw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797317451&P2=404&P3=2&P4=EkznG6K2EIOqmpDnMMoDJ%2f812gNbzClpOd%2bmzv15PDk%2bOhCmvCuGoxL5FXWOTWcyzMzLawSe2v1mWdWRZ9OkVw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797318339&P2=404&P3=2&P4=MJKzrrx0lLyYDBZc7IKts%2b5%2bVlEfnk2AltGWW0KRy9mn2b5Ul5pw7ON0CRIdHHEiNhZNtdoGmRXoc8xRc9eB9Q%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797318339&P2=404&P3=2&P4=MJKzrrx0lLyYDBZc7IKts%2b5%2bVlEfnk2AltGWW0KRy9mn2b5Ul5pw7ON0CRIdHHEiNhZNtdoGmRXoc8xRc9eB9Q%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -914,8 +914,8 @@
       "official_site": "https://ep.wps.cn/download",
       "update_items": [],
       "detected_at": "2026-11-24 13:32",
-      "fb_streak": 2,
-      "fb_skip_until": 1796712710
+      "fb_streak": 0,
+      "fb_skip_until": 0
     },
     {
       "name": "Shandou Downloader",
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 250,
-      "fb_skip_until": 1796712741
+      "fb_streak": 251,
+      "fb_skip_until": 1796717158
     },
     {
       "name": "AnyDesk",
@@ -2499,8 +2499,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 204,
-      "fb_skip_until": 1796712741
+      "fb_streak": 205,
+      "fb_skip_until": 1796717158
     },
     {
       "name": "BitComet",
