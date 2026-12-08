@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T22:21:41.528453+00:00",
+  "updated_at": "2026-12-08T22:34:15.412037+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797373242&P2=404&P3=2&P4=fdk4lR0CJ47KZZYYNKP423jSevCYXamT26pKFbbj0D5rMsjJK55boozNM3OvwKvfaGWtBPvpAHB62sDUuYVdTg%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797373242&P2=404&P3=2&P4=fdk4lR0CJ47KZZYYNKP423jSevCYXamT26pKFbbj0D5rMsjJK55boozNM3OvwKvfaGWtBPvpAHB62sDUuYVdTg%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797374026&P2=404&P3=2&P4=TG6mA4c5Fg9XeQ4dmvUKvVa0%2bePpWaK0TwRfeWIVHwTSf4oo2orvz5ALEcB1quuccCtf3z02x3FG1Vg3XWEtpQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797374026&P2=404&P3=2&P4=TG6mA4c5Fg9XeQ4dmvUKvVa0%2bePpWaK0TwRfeWIVHwTSf4oo2orvz5ALEcB1quuccCtf3z02x3FG1Vg3XWEtpQ%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -630,17 +630,17 @@
       "icon": "10",
       "icon_color": "linear-gradient(135deg, #0078d4, #50e6ff)",
       "category": "操作系统",
-      "version": "19044.7850",
-      "download_url": "https://github.com/adavak/win_iso_build/releases/tag/Windows_10_LTSC_2021_X64_ZH-CN-19044.7850-20261114-0008",
-      "download_url_with_params": "https://github.com/adavak/win_iso_build/releases/tag/Windows_10_LTSC_2021_X64_ZH-CN-19044.7850-20261114-0008",
+      "version": "19044.7940",
+      "download_url": "https://github.com/adavak/win_iso_build/releases/tag/Windows_10_LTSC_2021_X64_ZH-CN-19044.7940-20261208-2226",
+      "download_url_with_params": "https://github.com/adavak/win_iso_build/releases/tag/Windows_10_LTSC_2021_X64_ZH-CN-19044.7940-20261208-2226",
       "downloads": [],
-      "size": 5391076847,
-      "size_mb": 5141.3,
-      "last_modified": "2026-11-14",
+      "size": 5164073005,
+      "size_mb": 4924.8,
+      "last_modified": "2026-12-09",
       "md5": "",
       "official_site": "https://github.com/adavak/win_iso_build/releases",
       "update_items": [],
-      "detected_at": "2026-11-14 08:21",
+      "detected_at": "2026-12-09 06:33",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 262,
-      "fb_skip_until": 1796768517
+      "fb_streak": 263,
+      "fb_skip_until": 1796772855
     },
     {
       "name": "AnyDesk",
@@ -2499,8 +2499,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 216,
-      "fb_skip_until": 1796768517
+      "fb_streak": 217,
+      "fb_skip_until": 1796772855
     },
     {
       "name": "BitComet",
@@ -2664,8 +2664,8 @@
       "download_url": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "download_url_with_params": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "downloads": [],
-      "size": 283336336,
-      "size_mb": 270.2,
+      "size": 284223152,
+      "size_mb": 271.1,
       "last_modified": "2026-12-07",
       "md5": "",
       "official_site": "https://www.ludashi.com/",
