@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T04:51:28.263204+00:00",
+  "updated_at": "2026-12-08T05:06:06.692691+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797310243&P2=404&P3=2&P4=FpZjPGlBJfoR%2fgmYnkzoW9%2bPNBm0Gg88ZyM2UMsRxL6l6VX9dkWE%2f8y1pt2%2bqypv5vHQ2fBQbNH5An%2bU%2bA3BWg%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797310243&P2=404&P3=2&P4=FpZjPGlBJfoR%2fgmYnkzoW9%2bPNBm0Gg88ZyM2UMsRxL6l6VX9dkWE%2f8y1pt2%2bqypv5vHQ2fBQbNH5An%2bU%2bA3BWg%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797311149&P2=404&P3=2&P4=jDp%2fwG7f87gqUwcoL8wgnTcd0e8tbrYkseVM4oRc8J9LGyXYh921NytR8f0JBfi0Wo19dpCKRTMqDp9jOozFxA%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797311149&P2=404&P3=2&P4=jDp%2fwG7f87gqUwcoL8wgnTcd0e8tbrYkseVM4oRc8J9LGyXYh921NytR8f0JBfi0Wo19dpCKRTMqDp9jOozFxA%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -2664,8 +2664,8 @@
       "download_url": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "download_url_with_params": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "downloads": [],
-      "size": 283336336,
-      "size_mb": 270.2,
+      "size": 284223152,
+      "size_mb": 271.1,
       "last_modified": "2026-12-07",
       "md5": "",
       "official_site": "https://www.ludashi.com/",
