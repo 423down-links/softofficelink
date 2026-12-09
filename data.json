@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T06:21:42.953056+00:00",
+  "updated_at": "2026-12-09T06:51:44.592517+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.49",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796797260498&n=ldinst_9.5.49_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796799058520&n=ldinst_9.5.49_ld_407594_ld.exe",
       "downloads": [],
       "size": 601183200,
       "size_mb": 573.3,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796797262350&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796799058266&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797402051&P2=404&P3=2&P4=fvZMY4mOvhA4UGwo6uxumbphKTKpcM5di%2b%2fEJXfAXkTeqt1hAtx72%2fKDg1ARYir2Hqq%2boiKU9NXza5Y6CIMzWQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797402051&P2=404&P3=2&P4=fvZMY4mOvhA4UGwo6uxumbphKTKpcM5di%2b%2fEJXfAXkTeqt1hAtx72%2fKDg1ARYir2Hqq%2boiKU9NXza5Y6CIMzWQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797403845&P2=404&P3=2&P4=TBTL3kFoIjd%2fG7KHKZJEVS6qfaSgm4c%2bsKPtdu%2frNmZCmpDYiZ1T8Ib1H6wttOJpsXhxkvVB1iu%2bOG4TOwRjUg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797403845&P2=404&P3=2&P4=TBTL3kFoIjd%2fG7KHKZJEVS6qfaSgm4c%2bsKPtdu%2frNmZCmpDYiZ1T8Ib1H6wttOJpsXhxkvVB1iu%2bOG4TOwRjUg%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -334,7 +334,7 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -1145,8 +1145,8 @@
       "official_site": "https://tracker-software.com/product/pdf-xchange-editor/history",
       "update_items": [],
       "detected_at": "2026-11-10 11:21",
-      "fb_streak": 237,
-      "fb_skip_until": 1796797303
+      "fb_streak": 238,
+      "fb_skip_until": 1796802704
     },
     {
       "name": "PDF-XChange Pro",
@@ -1638,17 +1638,17 @@
       "icon": "79",
       "icon_color": "linear-gradient(135deg, #e74c3c, #c0392b)",
       "category": "便携软件",
-      "version": "2026.12.08",
+      "version": "2026.12.09",
       "download_url": "https://disk.yandex.ru/d/D8xbOSd7XAUbug",
       "download_url_with_params": "https://disk.yandex.ru/d/D8xbOSd7XAUbug",
       "downloads": [],
       "size": 0,
       "size_mb": 0,
-      "last_modified": "2026-12-08",
+      "last_modified": "2026-12-09",
       "md5": "",
       "official_site": "https://disk.yandex.ru/d/D8xbOSd7XAUbug",
       "update_items": [],
-      "detected_at": "2026-12-08 18:05",
+      "detected_at": "2026-12-09 14:50",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
