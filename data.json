@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T11:52:05.698211+00:00",
+  "updated_at": "2026-12-09T12:07:12.414132+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -145,7 +145,7 @@
       "official_site": "https://y.qq.com/download/download.html",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797421863&P2=404&P3=2&P4=GWF5pTPuD7MOVGHyZ%2fBoByihDCT83l23t88fQPjp4HIxzwme6lNcHWiETVXQpqW%2bjPOmrY7fma7t%2bhLQN%2f%2fl%2bA%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797421863&P2=404&P3=2&P4=GWF5pTPuD7MOVGHyZ%2fBoByihDCT83l23t88fQPjp4HIxzwme6lNcHWiETVXQpqW%2bjPOmrY7fma7t%2bhLQN%2f%2fl%2bA%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797422771&P2=404&P3=2&P4=BZTc7mbwD1SRD2ZA9MueRru3vNrd8jgvGwfw5ONfjS2jH7hqYyxTD%2bdzmj1gXZiplnl5sik%2bzm5gZ87Czx69hw%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797422771&P2=404&P3=2&P4=BZTc7mbwD1SRD2ZA9MueRru3vNrd8jgvGwfw5ONfjS2jH7hqYyxTD%2bdzmj1gXZiplnl5sik%2bzm5gZ87Czx69hw%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -893,7 +893,7 @@
       "official_site": "https://bbs.wuyou.net/forum.php?mod=viewthread&tid=448767",
       "update_items": [],
       "detected_at": "2026-11-02 16:51",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -914,7 +914,7 @@
       "official_site": "https://ep.wps.cn/download",
       "update_items": [],
       "detected_at": "2026-11-24 13:32",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -2664,8 +2664,8 @@
       "download_url": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "download_url_with_params": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "downloads": [],
-      "size": 284223152,
-      "size_mb": 271.1,
+      "size": 283336336,
+      "size_mb": 270.2,
       "last_modified": "2026-12-07",
       "md5": "",
       "official_site": "https://www.ludashi.com/",
