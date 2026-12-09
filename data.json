@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T02:51:50.526922+00:00",
+  "updated_at": "2026-12-09T02:56:41.227330+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -1722,17 +1722,17 @@
       "icon": "DV",
       "icon_color": "linear-gradient(135deg, #2980b9, #3498db)",
       "category": "图像处理",
-      "version": "5.20.0.62",
-      "download_url": "https://download-center.dxo.com/ViewPoint/v5/Win/DxO_ViewPoint5_Setup.exe",
-      "download_url_with_params": "https://download-center.dxo.com/ViewPoint/v5/Win/DxO_ViewPoint5_Setup.exe",
+      "version": "6.2.0.708",
+      "download_url": "https://download-center.dxo.com/ViewPoint/v6/Win/DxO_ViewPoint6_Setup.exe",
+      "download_url_with_params": "https://download-center.dxo.com/ViewPoint/v6/Win/DxO_ViewPoint6_Setup.exe",
       "downloads": [],
-      "size": 433837648,
-      "size_mb": 413.7,
-      "last_modified": "2026-12-08",
+      "size": 600499624,
+      "size_mb": 572.7,
+      "last_modified": "2026-12-09",
       "md5": "",
       "official_site": "https://www.dxo.com/dxo-viewpoint/",
       "update_items": [],
-      "detected_at": "2026-12-08 21:50",
+      "detected_at": "2026-12-09 10:56",
       "fb_streak": 0,
       "fb_skip_until": 0
     },

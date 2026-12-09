@@ -1492,13 +1492,14 @@ PRODUCTS = [
         'icon': 'DV',
         'icon_color': 'linear-gradient(135deg, #2980b9, #3498db)',
         'category': '图像处理',
-        # 同上：ProductVersion 才是产品版本（5.18.0.52）
+        # 同上：ProductVersion 才是产品版本（v6 实测 FileVersion/ProductVersion 同为
+        # 6.2.0.708）。v5 → v6 是换代换直链（v6/Win/DxO_ViewPoint6_Setup.exe）。
         'detect_type': 'fixed',
         'pe_version': True,
         'pe_version_source': 'product',
-        'version': '5.18.0.52',
+        'version': '6.2.0.708',
         'skip_md5': True,
-        'download_url': 'https://download-center.dxo.com/ViewPoint/v5/Win/DxO_ViewPoint5_Setup.exe',
+        'download_url': 'https://download-center.dxo.com/ViewPoint/v6/Win/DxO_ViewPoint6_Setup.exe',
         'official_site': 'https://www.dxo.com/dxo-viewpoint/',
     },
     {
