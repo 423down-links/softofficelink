@@ -1494,10 +1494,14 @@ PRODUCTS = [
         'category': '图像处理',
         # 同上：ProductVersion 才是产品版本（v6 实测 FileVersion/ProductVersion 同为
         # 6.2.0.708）。v5 → v6 是换代换直链（v6/Win/DxO_ViewPoint6_Setup.exe）。
+        # 发布日期以安装包 Last-Modified 为准（官方上传日 12-08，与其他 DxO 同批），
+        # 不被检测日抬高成 12-09（date_authority=detector 直通）。
         'detect_type': 'fixed',
         'pe_version': True,
         'pe_version_source': 'product',
+        'date_authority': 'detector',
         'version': '6.2.0.708',
+        'date': '2026-12-08',
         'skip_md5': True,
         'download_url': 'https://download-center.dxo.com/ViewPoint/v6/Win/DxO_ViewPoint6_Setup.exe',
         'official_site': 'https://www.dxo.com/dxo-viewpoint/',
