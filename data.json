@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T14:06:35.303735+00:00",
+  "updated_at": "2026-12-09T14:22:03.553542+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.49",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796824280987&n=ldinst_9.5.49_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796826103241&n=ldinst_9.5.49_ld_407594_ld.exe",
       "downloads": [],
       "size": 601183200,
       "size_mb": 573.3,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796824283132&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796826092028&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797429963&P2=404&P3=2&P4=Hho7LKHqmuVqywhgvfZE%2fQQhNTAFZLeaY7Qvjix7%2baEScaDJgXrk1bE2cS%2bhKPjBJznAbFHu5wCDMnE6hUaDWA%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797429963&P2=404&P3=2&P4=Hho7LKHqmuVqywhgvfZE%2fQQhNTAFZLeaY7Qvjix7%2baEScaDJgXrk1bE2cS%2bhKPjBJznAbFHu5wCDMnE6hUaDWA%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797430879&P2=404&P3=2&P4=BmehIB7bzYostpjOud69I5fS770OC23FLSc3hAVY5oSRSnsNFCvXpcA8fX%2fiRFx7jvn%2beU5X6uaIeaUtxfKYuw%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797430879&P2=404&P3=2&P4=BmehIB7bzYostpjOud69I5fS770OC23FLSc3hAVY5oSRSnsNFCvXpcA8fX%2fiRFx7jvn%2beU5X6uaIeaUtxfKYuw%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 274,
-      "fb_skip_until": 1796825204
+      "fb_streak": 275,
+      "fb_skip_until": 1796829723
     },
     {
       "name": "AnyDesk",
@@ -2499,8 +2499,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 228,
-      "fb_skip_until": 1796825204
+      "fb_streak": 229,
+      "fb_skip_until": 1796829723
     },
     {
       "name": "BitComet",
@@ -2790,8 +2790,8 @@
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
-      "size": 42781900,
-      "size_mb": 40.8,
+      "size": 35772184,
+      "size_mb": 34.1,
       "last_modified": "2026-12-09",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
