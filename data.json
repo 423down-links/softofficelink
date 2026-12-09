@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T05:51:46.161173+00:00",
+  "updated_at": "2026-12-09T06:06:24.724064+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797400247&P2=404&P3=2&P4=gsIYFsfLLyO8cbo%2bshBtY60IKu%2fDJ%2b10N39VxD1cDltmQ1DtyK9GO8huFGfV0otHIosU4l4i9dXPnfbXAWIyRA%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797400247&P2=404&P3=2&P4=gsIYFsfLLyO8cbo%2bshBtY60IKu%2fDJ%2b10N39VxD1cDltmQ1DtyK9GO8huFGfV0otHIosU4l4i9dXPnfbXAWIyRA%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797401138&P2=404&P3=2&P4=L8M2yCGLuc8lvwpDqDWznZlo4oNIDspso8X%2fIKYV8RTN8HBQpcD4s6TULP08nf9PGUj40jD2TJS1Hv3aDAdaTQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797401138&P2=404&P3=2&P4=L8M2yCGLuc8lvwpDqDWznZlo4oNIDspso8X%2fIKYV8RTN8HBQpcD4s6TULP08nf9PGUj40jD2TJS1Hv3aDAdaTQ%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -1434,11 +1434,11 @@
       "downloads": [],
       "size": 57367304,
       "size_mb": 54.7,
-      "last_modified": "2026-11-10",
+      "last_modified": "2026-11-06",
       "md5": "",
       "official_site": "https://www.stardock.com/products/start11/history",
       "update_items": [],
-      "detected_at": "2026-12-09 13:50",
+      "detected_at": "2026-12-09 14:05",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
