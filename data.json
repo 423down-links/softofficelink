@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T23:21:34.739666+00:00",
+  "updated_at": "2026-12-10T23:52:06.638149+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.49",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796944873849&n=ldinst_9.5.49_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796946675827&n=ldinst_9.5.49_ld_407594_ld.exe",
       "downloads": [],
       "size": 601183200,
       "size_mb": 573.3,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796944873157&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796946675662&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -187,8 +187,8 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 1,
-      "fb_skip_until": 0
+      "fb_streak": 2,
+      "fb_skip_until": 1796948526
     },
     {
       "name": "WinHex",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797549665&P2=404&P3=2&P4=QbuMgeVogHXRK0SGTmieZb0Tk6I7kyMjiT6ipF7b%2f6j4je%2fOHy8jIyrj2a3gSLhIS%2b5GffJIQFi9kY4i0HLdCA%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797549665&P2=404&P3=2&P4=QbuMgeVogHXRK0SGTmieZb0Tk6I7kyMjiT6ipF7b%2f6j4je%2fOHy8jIyrj2a3gSLhIS%2b5GffJIQFi9kY4i0HLdCA%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797551467&P2=404&P3=2&P4=h%2fhlCQn343aGLTsrpEqgUHVTyuElIBGfNd0n0Jj%2f1zf4PVU%2bz0sUHrh1WEH1aMVAVlKjNAMvWoLNnGGG5S45Ig%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797551467&P2=404&P3=2&P4=h%2fhlCQn343aGLTsrpEqgUHVTyuElIBGfNd0n0Jj%2f1zf4PVU%2bz0sUHrh1WEH1aMVAVlKjNAMvWoLNnGGG5S45Ig%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
@@ -334,8 +334,8 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 2,
-      "fb_skip_until": 1796944920
+      "fb_streak": 3,
+      "fb_skip_until": 1796949426
     },
     {
       "name": "360 Safe Browser 17",
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 299,
-      "fb_skip_until": 1796944928
+      "fb_streak": 300,
+      "fb_skip_until": 1796950326
     },
     {
       "name": "AnyDesk",
@@ -2499,8 +2499,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 253,
-      "fb_skip_until": 1796944928
+      "fb_streak": 254,
+      "fb_skip_until": 1796950326
     },
     {
       "name": "BitComet",
@@ -2790,8 +2790,8 @@
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
-      "size": 35772184,
-      "size_mb": 34.1,
+      "size": 42781900,
+      "size_mb": 40.8,
       "last_modified": "2026-12-09",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
