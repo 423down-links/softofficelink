@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T16:52:09.335004+00:00",
+  "updated_at": "2026-12-10T17:21:50.415829+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.49",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796921487419&n=ldinst_9.5.49_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796923273710&n=ldinst_9.5.49_ld_407594_ld.exe",
       "downloads": [],
       "size": 601183200,
       "size_mb": 573.3,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796921483158&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796923272626&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -124,7 +124,7 @@
       "official_site": "https://www.yy.com/web/pcyy_download/",
       "update_items": [],
       "detected_at": "2026-11-18 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -218,17 +218,17 @@
       "icon": "X",
       "icon_color": "linear-gradient(135deg, #00acc1, #1e88e5)",
       "category": "办公效率",
-      "version": "28.50.0800",
+      "version": "28.50.0900",
       "download_url": "https://www.xyplorer.com/download/xyplorer64_full_noinstall.zip",
       "download_url_with_params": "https://www.xyplorer.com/download/xyplorer64_full_noinstall.zip",
       "downloads": [],
-      "size": 14676842,
+      "size": 14680706,
       "size_mb": 14.0,
-      "last_modified": "2026-12-09",
+      "last_modified": "2026-12-11",
       "md5": "",
       "official_site": "https://www.xyplorer.com/",
       "update_items": [],
-      "detected_at": "2026-12-09 03:50",
+      "detected_at": "2026-12-11 01:21",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797526273&P2=404&P3=2&P4=XEc31N5d3DJbz5X9WcC%2f7YzYnZBfV9KYv18B%2bEwkPkQY3SZK5wT%2byLK2TeAIY%2byz%2ftmCpXtu8IORVVLaX5mC8w%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797526273&P2=404&P3=2&P4=XEc31N5d3DJbz5X9WcC%2f7YzYnZBfV9KYv18B%2bEwkPkQY3SZK5wT%2byLK2TeAIY%2byz%2ftmCpXtu8IORVVLaX5mC8w%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797528066&P2=404&P3=2&P4=kMAde58BgbLhGtTY1BkC%2f%2bgYg%2fLPQybd5LV%2fL%2fQKoB4PylVgoo6bTQUNBbEKJ01fYCEBRASy4RUgYtKIBE4Kyw%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797528066&P2=404&P3=2&P4=kMAde58BgbLhGtTY1BkC%2f%2bgYg%2fLPQybd5LV%2fL%2fQKoB4PylVgoo6bTQUNBbEKJ01fYCEBRASy4RUgYtKIBE4Kyw%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -1145,8 +1145,8 @@
       "official_site": "https://tracker-software.com/product/pdf-xchange-editor/history",
       "update_items": [],
       "detected_at": "2026-11-10 11:21",
-      "fb_streak": 260,
-      "fb_skip_until": 1796921505
+      "fb_streak": 261,
+      "fb_skip_until": 1796926910
     },
     {
       "name": "PDF-XChange Pro",
