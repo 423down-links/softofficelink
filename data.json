@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T03:06:37.501089+00:00",
+  "updated_at": "2026-12-10T03:22:22.270061+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.49",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796871082294&n=ldinst_9.5.49_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796872889730&n=ldinst_9.5.49_ld_407594_ld.exe",
       "downloads": [],
       "size": 601183200,
       "size_mb": 573.3,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796871081124&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796872891728&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797476775&P2=404&P3=2&P4=aCo7Z7NibvQW9BTQHOCxB2Sj0sCzvRpT6uBOiwZU9yt1ZhHovgZ9gUbyefFUTiiXa%2fh3ec6b9TfjivOS%2fGXwBw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797476775&P2=404&P3=2&P4=aCo7Z7NibvQW9BTQHOCxB2Sj0sCzvRpT6uBOiwZU9yt1ZhHovgZ9gUbyefFUTiiXa%2fh3ec6b9TfjivOS%2fGXwBw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797477683&P2=404&P3=2&P4=J53rwdkGjtlbMBRc0nio0mL8ct%2bhD7IEvY87H29F0BkiN2ij5amvvm1Uw4I8LPfYPt%2bHH6wa7ZO9mvsce2K6JA%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797477683&P2=404&P3=2&P4=J53rwdkGjtlbMBRc0nio0mL8ct%2bhD7IEvY87H29F0BkiN2ij5amvvm1Uw4I8LPfYPt%2bHH6wa7ZO9mvsce2K6JA%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -334,8 +334,8 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
-      "fb_skip_until": 0
+      "fb_streak": 2,
+      "fb_skip_until": 1796874742
     },
     {
       "name": "360 Safe Browser 17",
@@ -1145,8 +1145,8 @@
       "official_site": "https://tracker-software.com/product/pdf-xchange-editor/history",
       "update_items": [],
       "detected_at": "2026-11-10 11:21",
-      "fb_streak": 251,
-      "fb_skip_until": 1796871107
+      "fb_streak": 252,
+      "fb_skip_until": 1796876542
     },
     {
       "name": "PDF-XChange Pro",
