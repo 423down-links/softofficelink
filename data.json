@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T03:22:22.270061+00:00",
+  "updated_at": "2026-12-10T03:42:30.493159+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -1428,17 +1428,17 @@
       "icon": "S11",
       "icon_color": "linear-gradient(135deg, #0078d4, #005a9e)",
       "category": "系统工具",
-      "version": "2.8.2",
-      "download_url": "https://stardock.cachefly.net/software/Start11/v2/Start11v2_Setup.exe",
-      "download_url_with_params": "https://stardock.cachefly.net/software/Start11/v2/Start11v2_Setup.exe",
+      "version": "3.0",
+      "download_url": "https://stardock.cachefly.net/software/Start11/v3/Start11v3_Setup.exe",
+      "download_url_with_params": "https://stardock.cachefly.net/software/Start11/v3/Start11v3_Setup.exe",
       "downloads": [],
-      "size": 57367304,
-      "size_mb": 54.7,
+      "size": 119321464,
+      "size_mb": 113.8,
       "last_modified": "2026-12-09",
       "md5": "",
       "official_site": "https://www.stardock.com/products/start11/history",
       "update_items": [],
-      "detected_at": "2026-12-10 04:21",
+      "detected_at": "2026-12-10 11:42",
       "fb_streak": 0,
       "fb_skip_until": 0
     },

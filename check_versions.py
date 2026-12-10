@@ -1223,18 +1223,19 @@ PRODUCTS = [
         'category': '系统工具',
         'detect_type': 'scrape',
         'check_url': 'https://www.stardock.com/products/start11/history',
-        # 页面改版：标题变成 "Start11 v2 (2.82) Changelog"，旧 regex 失效；
-        # 正文首条含 "File version: 2.8.2.0"，直接取这个完整四段更准
-        'version_regex': r'File version:\s*</strong>\s*(\d+\.\d+\.\d+)\.\d+',
+        # v3 起条目改写 "Version 3.0"（"File version: x.x.x.x" 是 v2 旧格式），
+        # 锚定 Version 行取首条=最新（页面按版本倒序）；段数放宽 2-3 段防口径变化。
+        # v2 旧正则只认 File version 会被 v3 条目跳过，永远抓到 v2 的 2.8.2（实测踩坑）。
+        'version_regex': r'Version\s+(\d+\.\d+(?:\.\d+)?)',
         'date_regex': r'Date</h3><p[^>]*>(\d{1,2}/\d{1,2}/\d{4})',
         'date_format': '%m/%d/%Y',
         'date_authority': 'detector',
         'prefer_scraped_version': True,
         'skip_md5': True,
-        'version': '2.8.2',
+        'version': '3.0',
         'size': 55 * 1024 * 1024,
-        'date': '2026-11-06',
-        'download_url': 'https://stardock.cachefly.net/software/Start11/v2/Start11v2_Setup.exe',
+        'date': '2026-12-09',
+        'download_url': 'https://stardock.cachefly.net/software/Start11/v3/Start11v3_Setup.exe',
         'official_site': 'https://www.stardock.com/products/start11/history',
     },
     {
