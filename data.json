@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:51:48.087505+00:00",
+  "updated_at": "2026-12-10T12:06:38.110237+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797508268&P2=404&P3=2&P4=EuCedW1HUtxVEJ0DEEuB75XGGUS9%2f6zdG5c8i1XuG2%2bYhuHRqRMsQE2%2boJmIvB7sd9TKORZ6wKVS9lX%2f2wi1aw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797508268&P2=404&P3=2&P4=EuCedW1HUtxVEJ0DEEuB75XGGUS9%2f6zdG5c8i1XuG2%2bYhuHRqRMsQE2%2boJmIvB7sd9TKORZ6wKVS9lX%2f2wi1aw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797509170&P2=404&P3=2&P4=k4Lgd%2fTZjYiIKaUP06vf%2fRZZCQvuagLkBy8MmoxA6Px7QmNEn%2fD2vaC147h3kbfiUIn7S1CM9Sjt9HgPaJmk4A%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797509170&P2=404&P3=2&P4=k4Lgd%2fTZjYiIKaUP06vf%2fRZZCQvuagLkBy8MmoxA6Px7QmNEn%2fD2vaC147h3kbfiUIn7S1CM9Sjt9HgPaJmk4A%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -1103,7 +1103,7 @@
       "official_site": "https://goldwave.ca/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -2790,8 +2790,8 @@
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
-      "size": 42781900,
-      "size_mb": 40.8,
+      "size": 35772184,
+      "size_mb": 34.1,
       "last_modified": "2026-12-09",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
