@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T23:52:23.648629+00:00",
+  "updated_at": "2026-12-10T00:06:39.259831+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797465070&P2=404&P3=2&P4=GceG3jy3gM2e7BC1RgPefoU1Nkbn6TKZ3CDWg97I2jaNz0ObufpqlXIzOE%2fGgyqUyZAVts2Oi1jWkP%2bcrv7CVw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797465070&P2=404&P3=2&P4=GceG3jy3gM2e7BC1RgPefoU1Nkbn6TKZ3CDWg97I2jaNz0ObufpqlXIzOE%2fGgyqUyZAVts2Oi1jWkP%2bcrv7CVw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797465977&P2=404&P3=2&P4=gNkuG9QgfsbtsV1lvdq214%2fDOTXp6k1ooUhYMu9kjqenGpJzX4yVPWCoYonnVGnrxjKjnd45VAVPXNgCsTXqXw%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797465977&P2=404&P3=2&P4=gNkuG9QgfsbtsV1lvdq214%2fDOTXp6k1ooUhYMu9kjqenGpJzX4yVPWCoYonnVGnrxjKjnd45VAVPXNgCsTXqXw%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -2457,7 +2457,7 @@
       "official_site": "https://www.obviousidea.com/windows-software/light-image-resizer/",
       "update_items": [],
       "detected_at": "2026-10-28 21:52",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
