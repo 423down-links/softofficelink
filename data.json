@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T06:52:03.471570+00:00",
+  "updated_at": "2026-12-10T07:06:47.142984+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "158.0.4370.61",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797490271&P2=404&P3=2&P4=LEJWgq3xzb1e9mLde2L6anGrfe8odgMnXpuMRUMcXLfh%2bskaV%2b6qOfyQVBt4CTM54xqfPiQ1RQm7HWE%2feO4e6w%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797490271&P2=404&P3=2&P4=LEJWgq3xzb1e9mLde2L6anGrfe8odgMnXpuMRUMcXLfh%2bskaV%2b6qOfyQVBt4CTM54xqfPiQ1RQm7HWE%2feO4e6w%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797491177&P2=404&P3=2&P4=P0VaeMJA8qfyO0ZhW8d%2bPAgfA9CKBPkhigazlibL28W%2feGfA7logQhq7ZyQ4pegJeFBbhIhdyjaqh69J4JJd4Q%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e64c58de-2f37-468c-839e-9222a94118d6?P1=1797491177&P2=404&P3=2&P4=P0VaeMJA8qfyO0ZhW8d%2bPAgfA9CKBPkhigazlibL28W%2feGfA7logQhq7ZyQ4pegJeFBbhIhdyjaqh69J4JJd4Q%3d%3d",
       "downloads": [],
       "size": 287136592,
       "size_mb": 273.8,
@@ -2000,22 +2000,22 @@
       "icon": "M",
       "icon_color": "linear-gradient(135deg, #8e44ad, #6c3483)",
       "category": "资源站",
-      "version": "2026-12-07",
+      "version": "2026-12-10",
       "download_url": "https://w18.monkrus.ws/",
       "download_url_with_params": "https://w18.monkrus.ws/",
       "downloads": [],
       "size": 0,
       "size_mb": 0,
-      "last_modified": "2026-12-07",
+      "last_modified": "2026-12-10",
       "md5": "",
       "official_site": "https://w18.monkrus.ws/",
       "update_items": [
         {
-          "title": "Autodesk AutoCAD LT 2027.1.1 RUS-ENG",
-          "url": "https://w18.monkrus.ws/2026/12/autodesk-autocad-lt-202711-rus-eng.html"
+          "title": "Adobe Photoshop 2027 (v28.0.1) Multilingual",
+          "url": "https://w18.monkrus.ws/2026/12/adobe-photoshop-2027-v2801-multilingual.html"
         }
       ],
-      "detected_at": "2026-12-07 18:06",
+      "detected_at": "2026-12-10 15:06",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -2818,7 +2818,7 @@
       "official_site": "https://www.drivesnapshot.de/en/idown.htm",
       "update_items": [],
       "detected_at": "2026-11-27 20:55",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
