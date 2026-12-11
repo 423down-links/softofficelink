@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T07:53:32.378929+00:00",
+  "updated_at": "2026-12-11T08:07:22.439465+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -187,8 +187,8 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 1,
-      "fb_skip_until": 0
+      "fb_streak": 2,
+      "fb_skip_until": 1796978242
     },
     {
       "name": "WinHex",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797580262&P2=404&P3=2&P4=hxP3D7uW3cXmGVF9RrLLt1g5qHJJtIDvOAVDgQuymdwLnK55cw9VPvCuOdDdTYYa393ihKPDSv0%2b%2baeKXXFfrw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797580262&P2=404&P3=2&P4=hxP3D7uW3cXmGVF9RrLLt1g5qHJJtIDvOAVDgQuymdwLnK55cw9VPvCuOdDdTYYa393ihKPDSv0%2b%2baeKXXFfrw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797581179&P2=404&P3=2&P4=MMSngIxXDYgDUxkKjsBX2WRPkNBJXWpbI9%2bu3Uil9hfEygP6tRMdt%2b1Otsmptxw3qjVXNJba0cHb3WVvjbXqYA%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797581179&P2=404&P3=2&P4=MMSngIxXDYgDUxkKjsBX2WRPkNBJXWpbI9%2bu3Uil9hfEygP6tRMdt%2b1Otsmptxw3qjVXNJba0cHb3WVvjbXqYA%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
@@ -2000,22 +2000,26 @@
       "icon": "M",
       "icon_color": "linear-gradient(135deg, #8e44ad, #6c3483)",
       "category": "资源站",
-      "version": "2026-12-10",
+      "version": "2026-12-11",
       "download_url": "https://w18.monkrus.ws/",
       "download_url_with_params": "https://w18.monkrus.ws/",
       "downloads": [],
       "size": 0,
       "size_mb": 0,
-      "last_modified": "2026-12-10",
+      "last_modified": "2026-12-11",
       "md5": "",
       "official_site": "https://w18.monkrus.ws/",
       "update_items": [
         {
-          "title": "Adobe Photoshop 2027 (v28.0.1) Multilingual",
-          "url": "https://w18.monkrus.ws/2026/12/adobe-photoshop-2027-v2801-multilingual.html"
+          "title": "Adobe Media Encoder 2027 (v27.0.1) Multilingual",
+          "url": "https://w18.monkrus.ws/2026/12/adobe-media-encoder-2027-v2701.html"
+        },
+        {
+          "title": "Adobe Premiere 2027 (v27.0.1) Multilingual",
+          "url": "https://w18.monkrus.ws/2026/12/adobe-premiere-2027-v2701-multilingual.html"
         }
       ],
-      "detected_at": "2026-12-10 15:06",
+      "detected_at": "2026-12-11 16:06",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
