@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T05:06:28.100168+00:00",
+  "updated_at": "2026-12-11T05:21:47.137578+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.49",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796964217832&n=ldinst_9.5.49_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796966490075&n=ldinst_9.5.49_ld_407594_ld.exe",
       "downloads": [],
       "size": 601183200,
       "size_mb": 573.3,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796964216202&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796966490107&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -161,11 +161,11 @@
       "downloads": [],
       "size": 0,
       "size_mb": 0,
-      "last_modified": "2026-12-10",
+      "last_modified": "2026-12-11",
       "md5": "",
       "official_site": "https://www.xshell.com/zh/xshell-update-history/",
       "update_items": [],
-      "detected_at": "2026-12-11 12:06",
+      "detected_at": "2026-12-11 13:21",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797570365&P2=404&P3=2&P4=Nu6MqjgESjOqwmN%2byoxwg2scFZ%2fGugVLhUaWyiYsdcM%2fsvrqwg6bekX3yd%2bQDelrbCXjO90F2edvHTRa11l7uQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797570365&P2=404&P3=2&P4=Nu6MqjgESjOqwmN%2byoxwg2scFZ%2fGugVLhUaWyiYsdcM%2fsvrqwg6bekX3yd%2bQDelrbCXjO90F2edvHTRa11l7uQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797571281&P2=404&P3=2&P4=YmNCjOZFB9znDX1TxZ2591EtKhj11nWwk5kVwOBF1Motcef93ECSzbAYyEx2o8464Kmf%2bfr%2bnVKjUFzVG3rNvA%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797571281&P2=404&P3=2&P4=YmNCjOZFB9znDX1TxZ2591EtKhj11nWwk5kVwOBF1Motcef93ECSzbAYyEx2o8464Kmf%2bfr%2bnVKjUFzVG3rNvA%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
@@ -515,7 +515,7 @@
       "official_site": "https://gitlab.com/stdout12/vcredist/-/releases/",
       "update_items": [],
       "detected_at": "2026-11-10 10:51",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -1145,8 +1145,8 @@
       "official_site": "https://tracker-software.com/product/pdf-xchange-editor/history",
       "update_items": [],
       "detected_at": "2026-11-10 11:21",
-      "fb_streak": 268,
-      "fb_skip_until": 1796964703
+      "fb_streak": 269,
+      "fb_skip_until": 1796970107
     },
     {
       "name": "PDF-XChange Pro",
@@ -2790,8 +2790,8 @@
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
-      "size": 35772184,
-      "size_mb": 34.1,
+      "size": 42781900,
+      "size_mb": 40.8,
       "last_modified": "2026-12-09",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
