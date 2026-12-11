@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T08:21:48.159186+00:00",
+  "updated_at": "2026-12-11T08:53:35.648202+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.49",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796977276143&n=ldinst_9.5.49_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796979076743&n=ldinst_9.5.49_ld_407594_ld.exe",
       "downloads": [],
       "size": 601183200,
       "size_mb": 573.3,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796977278247&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796979074371&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-08 10:20",
-      "fb_streak": 3,
-      "fb_skip_until": 1796978312
+      "fb_streak": 4,
+      "fb_skip_until": 1796982815
     },
     {
       "name": "WeChat",
@@ -124,7 +124,7 @@
       "official_site": "https://www.yy.com/web/pcyy_download/",
       "update_items": [],
       "detected_at": "2026-11-18 10:20",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -187,8 +187,8 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 2,
-      "fb_skip_until": 1796978242
+      "fb_streak": 0,
+      "fb_skip_until": 0
     },
     {
       "name": "WinHex",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797582064&P2=404&P3=2&P4=eS97W5otcyXQUJZ6o3tC%2bUm3WOTwVaDSED3l9K%2bJ1NTLH%2f7B9ujOJR9vJn2TUaOK82xt8osatRyZGxfA7TPikQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797582064&P2=404&P3=2&P4=eS97W5otcyXQUJZ6o3tC%2bUm3WOTwVaDSED3l9K%2bJ1NTLH%2f7B9ujOJR9vJn2TUaOK82xt8osatRyZGxfA7TPikQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797583866&P2=404&P3=2&P4=RhOkLxg9FivPTHqLxLPSH72PWal8WKI0L%2bWCFfnECwHYzeUhXQD8MsW%2fTjoNcp%2bf%2bmYoAV8VYBsTbH2NdCHrQw%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797583866&P2=404&P3=2&P4=RhOkLxg9FivPTHqLxLPSH72PWal8WKI0L%2bWCFfnECwHYzeUhXQD8MsW%2fTjoNcp%2bf%2bmYoAV8VYBsTbH2NdCHrQw%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
@@ -2790,17 +2790,17 @@
       "icon": "EZ",
       "icon_color": "linear-gradient(135deg, #00897b, #26a69a)",
       "category": "影音娱乐",
-      "version": "14.1.0.1",
+      "version": "14.1.1.1",
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
       "size": 35613736,
       "size_mb": 34.0,
-      "last_modified": "2026-12-09",
+      "last_modified": "2026-12-11",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
       "update_items": [],
-      "detected_at": "2026-12-09 03:05",
+      "detected_at": "2026-12-11 16:51",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
