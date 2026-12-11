@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T03:21:46.400252+00:00",
+  "updated_at": "2026-12-11T03:51:43.069584+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.49",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796959274461&n=ldinst_9.5.49_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796961071063&n=ldinst_9.5.49_ld_407594_ld.exe",
       "downloads": [],
       "size": 601183200,
       "size_mb": 573.3,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796959274234&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796961071321&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -155,17 +155,17 @@
       "icon": "X",
       "icon_color": "linear-gradient(135deg, #667eea, #764ba2)",
       "category": "开发工具",
-      "version": "8.0.0120",
+      "version": "8.0.0122",
       "download_url": "https://www.xshell.com/zh/xshell-update-history/",
       "download_url_with_params": "https://www.xshell.com/zh/xshell-update-history/",
       "downloads": [],
       "size": 0,
       "size_mb": 0,
-      "last_modified": "2026-11-11",
+      "last_modified": "2026-12-11",
       "md5": "",
       "official_site": "https://www.xshell.com/zh/xshell-update-history/",
       "update_items": [],
-      "detected_at": "2026-11-16 12:53",
+      "detected_at": "2026-12-11 11:51",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797564065&P2=404&P3=2&P4=Rd5UPSJXpwK3cejwC7iDJ9lwQ04Kay0NoKLnzc6XjBukjDOFJGldOzp4SOYc6MSyJDSJwa1nDK6GFnVKoBlV8A%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797564065&P2=404&P3=2&P4=Rd5UPSJXpwK3cejwC7iDJ9lwQ04Kay0NoKLnzc6XjBukjDOFJGldOzp4SOYc6MSyJDSJwa1nDK6GFnVKoBlV8A%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797565864&P2=404&P3=2&P4=EkhKI7UMXB%2fNvd1vMf%2fdYb2IXc4lmVN%2fxPOOh7W9hafqYUXh7cwnvECDeYOdVMblHwKHcjrQRTe3nccza687ew%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797565864&P2=404&P3=2&P4=EkhKI7UMXB%2fNvd1vMf%2fdYb2IXc4lmVN%2fxPOOh7W9hafqYUXh7cwnvECDeYOdVMblHwKHcjrQRTe3nccza687ew%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
@@ -630,17 +630,17 @@
       "icon": "10",
       "icon_color": "linear-gradient(135deg, #0078d4, #50e6ff)",
       "category": "操作系统",
-      "version": "19044.7940",
-      "download_url": "https://github.com/adavak/win_iso_build/releases/tag/Windows_10_LTSC_2021_X64_ZH-CN-19044.7940-20261208-2226",
-      "download_url_with_params": "https://github.com/adavak/win_iso_build/releases/tag/Windows_10_LTSC_2021_X64_ZH-CN-19044.7940-20261208-2226",
+      "version": "19044.7943",
+      "download_url": "https://github.com/adavak/win_iso_build/releases/tag/Windows_10_LTSC_2021_X64_ZH-CN-19044.7943-20261211-0337",
+      "download_url_with_params": "https://github.com/adavak/win_iso_build/releases/tag/Windows_10_LTSC_2021_X64_ZH-CN-19044.7943-20261211-0337",
       "downloads": [],
-      "size": 5164073005,
-      "size_mb": 4924.8,
-      "last_modified": "2026-12-09",
+      "size": 5163538382,
+      "size_mb": 4924.3,
+      "last_modified": "2026-12-11",
       "md5": "",
       "official_site": "https://github.com/adavak/win_iso_build/releases",
       "update_items": [],
-      "detected_at": "2026-12-09 06:33",
+      "detected_at": "2026-12-11 11:51",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -1145,8 +1145,8 @@
       "official_site": "https://tracker-software.com/product/pdf-xchange-editor/history",
       "update_items": [],
       "detected_at": "2026-11-10 11:21",
-      "fb_streak": 267,
-      "fb_skip_until": 1796959322
+      "fb_streak": 268,
+      "fb_skip_until": 1796964703
     },
     {
       "name": "PDF-XChange Pro",
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 302,
-      "fb_skip_until": 1796959322
+      "fb_streak": 303,
+      "fb_skip_until": 1796964703
     },
     {
       "name": "AnyDesk",
@@ -2499,8 +2499,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 256,
-      "fb_skip_until": 1796959322
+      "fb_streak": 257,
+      "fb_skip_until": 1796964703
     },
     {
       "name": "BitComet",
