@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:23:35.479843+00:00",
+  "updated_at": "2026-12-11T11:51:46.086938+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.49",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796988077853&n=ldinst_9.5.49_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1796989875622&n=ldinst_9.5.49_ld_407594_ld.exe",
       "downloads": [],
       "size": 601183200,
       "size_mb": 573.3,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796988076579&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1796989876710&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797592866&P2=404&P3=2&P4=YuVTiwtKtxSryfNOqbmKuZvJzdWuBOwIOSiRZMDjauREhq%2f6ATTFBlnzjRwavb2BYDl%2bCrGZ522r2EtrnRIOZQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797592866&P2=404&P3=2&P4=YuVTiwtKtxSryfNOqbmKuZvJzdWuBOwIOSiRZMDjauREhq%2f6ATTFBlnzjRwavb2BYDl%2bCrGZ522r2EtrnRIOZQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797594665&P2=404&P3=2&P4=RIHIxF1ZgReCwkNDYIws%2b9Fk5aqzm34PhVHGWIiOTKZ16iH%2fw%2bkq3rf4d5ak8o%2fdl1EK61WQXfq9VM92A1Y1VQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797594665&P2=404&P3=2&P4=RIHIxF1ZgReCwkNDYIws%2b9Fk5aqzm34PhVHGWIiOTKZ16iH%2fw%2bkq3rf4d5ak8o%2fdl1EK61WQXfq9VM92A1Y1VQ%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
@@ -840,17 +840,17 @@
       "icon": "PD",
       "icon_color": "linear-gradient(135deg, #2c3e50, #f39c12)",
       "category": "视频编辑",
-      "version": "25.0.1208.0",
-      "download_url": "https://build.cyberlink.com/Retail/PowerDirector/6SP93Q2B62/PowerDirector_1208_25.0.11.3_365_Essential_VDE261207-01.exe",
-      "download_url_with_params": "https://build.cyberlink.com/Retail/PowerDirector/6SP93Q2B62/PowerDirector_1208_25.0.11.3_365_Essential_VDE261207-01.exe",
+      "version": "25.0.1210.0",
+      "download_url": "https://build.cyberlink.com/Retail/PowerDirector/YJQ9IQ828EP39P/PowerDirector_1210_25.0.11.4_365_Essential_VDE261210-01.exe",
+      "download_url_with_params": "https://build.cyberlink.com/Retail/PowerDirector/YJQ9IQ828EP39P/PowerDirector_1210_25.0.11.4_365_Essential_VDE261210-01.exe",
       "downloads": [],
-      "size": 736147464,
-      "size_mb": 702.0,
-      "last_modified": "2026-12-09",
-      "md5": "0ae60decec64cbb5bee259d29a65eb5a",
+      "size": 736259312,
+      "size_mb": 702.2,
+      "last_modified": "2026-12-11",
+      "md5": "9953c9859677bd659831652f992d40bf",
       "official_site": "https://www.cyberlink.com/products/powerdirector-video-editing-software/features_en_US.html",
       "update_items": [],
-      "detected_at": "2026-12-09 15:53",
+      "detected_at": "2026-12-11 19:51",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 308,
-      "fb_skip_until": 1796988130
+      "fb_streak": 309,
+      "fb_skip_until": 1796993506
     },
     {
       "name": "AnyDesk",
@@ -2507,8 +2507,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 262,
-      "fb_skip_until": 1796988130
+      "fb_streak": 263,
+      "fb_skip_until": 1796993506
     },
     {
       "name": "BitComet",
