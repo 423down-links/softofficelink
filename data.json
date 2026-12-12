@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T15:52:04.905097+00:00",
+  "updated_at": "2026-12-12T16:06:43.556041+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -145,7 +145,7 @@
       "official_site": "https://y.qq.com/download/download.html",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797695461&P2=404&P3=2&P4=I9t5tCkKO9SLPbpezs7lEqVmVIqK1eiS6EtkcxYQ8SHIk%2f7rmDoh1ExQ6At%2bl6TbICHXZMsBzNgtiSMBTi4NkQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797695461&P2=404&P3=2&P4=I9t5tCkKO9SLPbpezs7lEqVmVIqK1eiS6EtkcxYQ8SHIk%2f7rmDoh1ExQ6At%2bl6TbICHXZMsBzNgtiSMBTi4NkQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797696367&P2=404&P3=2&P4=gkL0fkTJfAH816inPczaoNtfyb%2fh1qOI5f0WIi1h0YUIvC54ZV3eAEpgPBWb1aRtuzK5UZB1jyXMBveIILo51Q%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797696367&P2=404&P3=2&P4=gkL0fkTJfAH816inPczaoNtfyb%2fh1qOI5f0WIi1h0YUIvC54ZV3eAEpgPBWb1aRtuzK5UZB1jyXMBveIILo51Q%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
@@ -914,7 +914,7 @@
       "official_site": "https://ep.wps.cn/download",
       "update_items": [],
       "detected_at": "2026-11-24 13:32",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -2011,11 +2011,15 @@
       "official_site": "https://w18.monkrus.ws/",
       "update_items": [
         {
+          "title": "Adobe Dreamweaver 2021 (v21.8.3) Multilingual",
+          "url": "https://w18.monkrus.ws/2026/12/adobe-dreamweaver-2021-v2183.html"
+        },
+        {
           "title": "Adobe Illustrator 2027 (v31.0.1) Multilingual",
           "url": "https://w18.monkrus.ws/2026/12/adobe-illustrator-2027-v3101.html"
         }
       ],
-      "detected_at": "2026-12-12 19:06",
+      "detected_at": "2026-12-13 00:06",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
