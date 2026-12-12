@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T11:06:22.460627+00:00",
+  "updated_at": "2026-12-12T11:13:17.751794+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -2965,6 +2965,27 @@
       "official_site": "https://www.videoconverterfactory.com/hd-video-converter/change-logs.html",
       "update_items": [],
       "detected_at": "2026-12-08 18:04",
+      "fb_streak": 0,
+      "fb_skip_until": 0
+    },
+    {
+      "name": "OCCT",
+      "name_cn": "OCCT",
+      "alias": "",
+      "icon": "OC",
+      "icon_color": "linear-gradient(135deg, #e74c3c, #c0392b)",
+      "category": "硬件检测",
+      "version": "17.2.7",
+      "download_url": "https://dl.ocbase.com/per/stable/OCCT.exe",
+      "download_url_with_params": "https://dl.ocbase.com/per/stable/OCCT.exe",
+      "downloads": [],
+      "size": 184526328,
+      "size_mb": 176.0,
+      "last_modified": "2026-12-04",
+      "md5": "",
+      "official_site": "https://www.ocbase.com/",
+      "update_items": [],
+      "detected_at": "2026-12-12 19:13",
       "fb_streak": 0,
       "fb_skip_until": 0
     }
