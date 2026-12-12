@@ -2751,6 +2751,28 @@ PRODUCTS = [
         'skip_md5': True,
         'official_site': 'https://www.videoconverterfactory.com/hd-video-converter/change-logs.html',
     },
+    {
+        'name': 'OCCT',
+        'name_cn': 'OCCT',
+        'icon': 'OC',
+        'icon_color': 'linear-gradient(135deg, #e74c3c, #c0392b)',
+        'category': '硬件检测',
+        # 版本源 = 官网 /download 页 H1（SSR 直出 "Download OCCT Personal v17.2.7"，
+        # 注意 v 和版本间有 <!-- --> 注释要放过去）；首页 changelog 是纯 JS 渲染
+        # 抓不到、安装包无 PE 版本资源、URL 不带版本号、winget 无收录——都试过死路。
+        # 日期认 changelog 首条（v17.2.7 | 2026/12/04 发布日），优先于包体 LM。
+        'detect_type': 'scrape',
+        'check_url': 'https://www.ocbase.com/download',
+        'version_regex': r'Download OCCT Personal v(?:<!--\s*-->)?(\d+(?:\.\d+){1,3})',
+        'date_regex': r'(?:\d+\.\d+\.\d+)</p>\s*\|\s*<p[^>]*>(\d{4}/\d{2}/\d{2})',
+        'prefer_scraped_date': True,
+        'prefer_scraped_version': True,
+        'download_url': 'https://dl.ocbase.com/per/stable/OCCT.exe',
+        'skip_md5': True,
+        'version': '17.2.7',
+        'date': '2026-12-04',
+        'official_site': 'https://www.ocbase.com/',
+    },
 ]
 
 MAX_INCREMENT = 30  # 最多递增检测30个版本
