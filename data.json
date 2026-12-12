@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T10:45:37.721987+00:00",
+  "updated_at": "2026-12-12T11:06:22.460627+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797677115&P2=404&P3=2&P4=mF9g%2fDro%2fKlKidgTJhsHUhnaDKgMGniVSpTda1L7%2fBEKuhIe%2fge3bg3Ob82L0pt4aw8s1Sxj1CJ7qr69XOIqZw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797677115&P2=404&P3=2&P4=mF9g%2fDro%2fKlKidgTJhsHUhnaDKgMGniVSpTda1L7%2fBEKuhIe%2fge3bg3Ob82L0pt4aw8s1Sxj1CJ7qr69XOIqZw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797678361&P2=404&P3=2&P4=D%2fQ8P11EPVNL4Gu7mf2gw2FLxYXys9sdeILrw9nA4USELDtkDLfjhvi%2bGeXOvzPu%2fqtLd9Mb5CXQk6CcB2lDwQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797678361&P2=404&P3=2&P4=D%2fQ8P11EPVNL4Gu7mf2gw2FLxYXys9sdeILrw9nA4USELDtkDLfjhvi%2bGeXOvzPu%2fqtLd9Mb5CXQk6CcB2lDwQ%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
@@ -2000,34 +2000,22 @@
       "icon": "M",
       "icon_color": "linear-gradient(135deg, #8e44ad, #6c3483)",
       "category": "资源站",
-      "version": "2026-12-11",
+      "version": "2026-12-12",
       "download_url": "https://w18.monkrus.ws/",
       "download_url_with_params": "https://w18.monkrus.ws/",
       "downloads": [],
       "size": 0,
       "size_mb": 0,
-      "last_modified": "2026-12-11",
+      "last_modified": "2026-12-12",
       "md5": "",
       "official_site": "https://w18.monkrus.ws/",
       "update_items": [
         {
-          "title": "Adobe Audition 2027 (v27.0.1) Multilingual",
-          "url": "https://w18.monkrus.ws/2026/12/adobe-audition-2027-v2701-multilingual.html"
-        },
-        {
-          "title": "Adobe After Effects 2027 (v27.0.1) Multilingual",
-          "url": "https://w18.monkrus.ws/2026/12/adobe-after-effects-2027-v2701.html"
-        },
-        {
-          "title": "Adobe Media Encoder 2027 (v27.0.1) Multilingual",
-          "url": "https://w18.monkrus.ws/2026/12/adobe-media-encoder-2027-v2701.html"
-        },
-        {
-          "title": "Adobe Premiere 2027 (v27.0.1) Multilingual",
-          "url": "https://w18.monkrus.ws/2026/12/adobe-premiere-2027-v2701-multilingual.html"
+          "title": "Adobe Illustrator 2027 (v31.0.1) Multilingual",
+          "url": "https://w18.monkrus.ws/2026/12/adobe-illustrator-2027-v3101.html"
         }
       ],
-      "detected_at": "2026-12-11 20:06",
+      "detected_at": "2026-12-12 19:06",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -2802,8 +2790,8 @@
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
-      "size": 35613736,
-      "size_mb": 34.0,
+      "size": 42781900,
+      "size_mb": 40.8,
       "last_modified": "2026-12-11",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
