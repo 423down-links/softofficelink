@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T17:51:54.813175+00:00",
+  "updated_at": "2026-12-12T18:08:18.869800+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-08 10:20",
-      "fb_streak": 10,
-      "fb_skip_until": 1797098010
+      "fb_streak": 0,
+      "fb_skip_until": 0
     },
     {
       "name": "WeChat",
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797702671&P2=404&P3=2&P4=XQilxP5MoT11vT0fUtmX1dgX4Z01LB5msdq%2bJYvF66F%2fbO0NzqDmSMqE%2b2Wwg45JU5oLmnXhCVNbqu%2fBdvUYhg%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797702671&P2=404&P3=2&P4=XQilxP5MoT11vT0fUtmX1dgX4Z01LB5msdq%2bJYvF66F%2fbO0NzqDmSMqE%2b2Wwg45JU5oLmnXhCVNbqu%2fBdvUYhg%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797703572&P2=404&P3=2&P4=L7SjXZwRbNlKeB3ncT%2f76FkYYdNZfPjp8%2bQQvhz0MSDDzijaSdcl%2f698u9NDS2dt%2bzb9Ogv1m47HF3%2ba7r6QAg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797703572&P2=404&P3=2&P4=L7SjXZwRbNlKeB3ncT%2f76FkYYdNZfPjp8%2bQQvhz0MSDDzijaSdcl%2f698u9NDS2dt%2bzb9Ogv1m47HF3%2ba7r6QAg%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 331,
-      "fb_skip_until": 1797098010
+      "fb_streak": 332,
+      "fb_skip_until": 1797102498
     },
     {
       "name": "AnyDesk",
@@ -2011,6 +2011,10 @@
       "official_site": "https://w18.monkrus.ws/",
       "update_items": [
         {
+          "title": "Adobe Bridge 2027 (v17.0.1) Multilingual",
+          "url": "https://w18.monkrus.ws/2026/12/adobe-bridge-2027-v1701-multilingual.html"
+        },
+        {
           "title": "Adobe Dreamweaver 2021 (v21.8.3) Multilingual",
           "url": "https://w18.monkrus.ws/2026/12/adobe-dreamweaver-2021-v2183.html"
         },
@@ -2019,7 +2023,7 @@
           "url": "https://w18.monkrus.ws/2026/12/adobe-illustrator-2027-v3101.html"
         }
       ],
-      "detected_at": "2026-12-13 00:06",
+      "detected_at": "2026-12-13 02:06",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -2503,8 +2507,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 285,
-      "fb_skip_until": 1797098010
+      "fb_streak": 286,
+      "fb_skip_until": 1797102498
     },
     {
       "name": "BitComet",
