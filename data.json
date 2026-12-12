@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T10:22:07.411895+00:00",
+  "updated_at": "2026-12-12T10:45:37.721987+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797675668&P2=404&P3=2&P4=WmTrlxvwQ7O64bf1O8N3tXiR7wwiiLZbQeJ5h58lP9mAR3ov%2bolaF7bxBrSwH6dsi9Ahq1SyI0HIzkBaJp7Xog%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797675668&P2=404&P3=2&P4=WmTrlxvwQ7O64bf1O8N3tXiR7wwiiLZbQeJ5h58lP9mAR3ov%2bolaF7bxBrSwH6dsi9Ahq1SyI0HIzkBaJp7Xog%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797677115&P2=404&P3=2&P4=mF9g%2fDro%2fKlKidgTJhsHUhnaDKgMGniVSpTda1L7%2fBEKuhIe%2fge3bg3Ob82L0pt4aw8s1Sxj1CJ7qr69XOIqZw%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797677115&P2=404&P3=2&P4=mF9g%2fDro%2fKlKidgTJhsHUhnaDKgMGniVSpTda1L7%2fBEKuhIe%2fge3bg3Ob82L0pt4aw8s1Sxj1CJ7qr69XOIqZw%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
