@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T08:06:24.593062+00:00",
+  "updated_at": "2026-12-13T08:07:49.122548+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -2994,6 +2994,27 @@
       "official_site": "https://www.ocbase.com/",
       "update_items": [],
       "detected_at": "2026-12-12 19:13",
+      "fb_streak": 0,
+      "fb_skip_until": 0
+    },
+    {
+      "name": "Netcatty",
+      "name_cn": "Netcatty",
+      "alias": "",
+      "icon": "NC",
+      "icon_color": "linear-gradient(135deg, #26c6da, #0097a7)",
+      "category": "网络工具",
+      "version": "1.2.3",
+      "download_url": "https://github.com/binaricat/Netcatty/releases/download/v1.2.3/Netcatty-1.2.3-win-x64.exe",
+      "download_url_with_params": "https://github.com/binaricat/Netcatty/releases/download/v1.2.3/Netcatty-1.2.3-win-x64.exe",
+      "downloads": [],
+      "size": 0,
+      "size_mb": 0,
+      "last_modified": "2026-12-09",
+      "md5": "",
+      "official_site": "https://github.com/binaricat/Netcatty/releases",
+      "update_items": [],
+      "detected_at": "2026-12-13 16:07",
       "fb_streak": 0,
       "fb_skip_until": 0
     }
