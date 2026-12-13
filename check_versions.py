@@ -2220,11 +2220,12 @@ PRODUCTS = [
         'icon_color': 'linear-gradient(135deg, #e91e63, #ad1457)',
         'category': '截图工具',
         # 下载地址固定 latest（HS10SetupCN.exe），无版本号。
-        # 版本：changelog.asp 抓官网版本（现为 10.5.0）。官网只给三段，与软件
-        # About 一致，**不再补第四段**——旧配置硬编码 version_build_suffix=4，
-        # 把 10.5.0 拼成 10.5.0.4（build 号并非 4），版本号是错的。
-        # 日期：changelog 的条目日期（2026.10.26）才是发布日期；安装包
-        # Last-Modified=10-27 只是上传日，用 prefer_scraped_date 让发布页优先。
+        # 版本：changelog 抓官网版本。官网只给三段，与软件 About 一致，**不再补
+        # 第四段**——旧配置硬编码 version_build_suffix=4，把 10.5.0 拼成 10.5.0.4
+        # （build 号并非 4），版本号是错的。
+        # 日期：⚠️ HyperSnap 的日期源不止一次不准（changelog 写 2026.10.04 实际
+        # 发布 10.19；10.5.7 条目写 12.12 而安装包数字签名是 12.13），改回
+        # prefer_config_date 人工核实发布日为准，发新版时同步改 'date'。
         'detect_type': 'scrape',
         'check_url': 'https://hyperionics.com/hsdx/changelog.asp',
         # 版本锚定「更新日志条目」（<strong>2026.11.28 HyperSnap 10.5.5</strong>，
@@ -2237,11 +2238,11 @@ PRODUCTS = [
         'date_regex': r'<strong>\s*(\d{4}\.\d{2}\.\d{2})\s+HyperSnap',
         'prefer_scraped_version': True,
         'version_authority': 'page',
-        'prefer_scraped_date': True,
-        # changelog 条目日就是官方明示发布日，直通不被「检测日」抬高（清单#6）
+        'prefer_config_date': True,
+        # 人工核实的发布日直通，不被「检测日」抬高（清单#6）
         'date_authority': 'detector',
-        'version': '10.5.5',
-        'date': '2026-11-28',
+        'version': '10.5.7',
+        'date': '2026-12-13',
         'skip_md5': True,
         'download_url': 'https://www.hyperionics.com/downloads/HS10SetupCN.exe',
         'official_site': 'https://hyperionics.com/hsdx/downloads.asp',
