@@ -2789,9 +2789,7 @@ PRODUCTS = [
         'asset_filter_re': r'^Netcatty-[\d.]+-win-x64\.exe$',
         'use_asset_url': True,
         'version': '1.2.3',
-        # GitHub published_at/资产上传时间都写 12-09，实际发布是 12-12（人工核实），
-        # 日期以核实值为准；发新版时 GitHub 日期若再对不上就同步改 'date'
-        'date': '2026-12-12',
+        'date': '2026-12-09',
         'skip_md5': True,
         'download_url': 'https://github.com/binaricat/Netcatty/releases/download/v1.2.3/Netcatty-1.2.3-win-x64.exe',
         'official_site': 'https://github.com/binaricat/Netcatty/releases',
