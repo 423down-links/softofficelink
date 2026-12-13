@@ -2774,6 +2774,26 @@ PRODUCTS = [
         'date': '2026-12-04',
         'official_site': 'https://www.ocbase.com/',
     },
+    {
+        'name': 'Netcatty',
+        'name_cn': 'Netcatty',
+        'icon': 'NC',
+        'icon_color': 'linear-gradient(135deg, #26c6da, #0097a7)',
+        'category': '网络工具',
+        # GitHub Release 多资产并列（安装包/便携包/blockmap/多平台）：
+        # asset_filter_re 正则锚死 win-x64 安装包，排除 -portable- 便携包和
+        # .blockmap（坑表：同页多包必须锚死完整文件名，防抓错变体）。
+        'detect_type': 'github_release',
+        'repo': 'binaricat/Netcatty',
+        'version_regex': r'v?(\d+\.\d+\.\d+(?:\.\d+)?)',
+        'asset_filter_re': r'^Netcatty-[\d.]+-win-x64\.exe$',
+        'use_asset_url': True,
+        'version': '1.2.3',
+        'date': '2026-12-09',
+        'skip_md5': True,
+        'download_url': 'https://github.com/binaricat/Netcatty/releases/download/v1.2.3/Netcatty-1.2.3-win-x64.exe',
+        'official_site': 'https://github.com/binaricat/Netcatty/releases',
+    },
 ]
 
 MAX_INCREMENT = 30  # 最多递增检测30个版本
@@ -6877,10 +6897,27 @@ def detect_github_release(product):
         # 计算asset大小（支持asset_filter过滤特定分卷）
         assets = latest_release.get('assets', [])
         asset_filter = product.get('asset_filter', '')
-        if asset_filter:
+        asset_filter_re = product.get('asset_filter_re', '')
+        if asset_filter_re:
+            # 正则过滤：资产名带版本号时子串过滤会随版本更新失效，
+            # 用正则锚死文件名更稳（如 ^Name-[\d.]+-win-x64\.exe$ 排除便携包/blockmap）
+            filtered_assets = [a for a in assets
+                               if re.search(asset_filter_re, a.get('name', ''))]
+            if filtered_assets:
+                assets = filtered_assets
+            else:
+                print(f"  ⚠️ asset_filter_re 未命中任何资产: {asset_filter_re}")
+                assets = []
+        elif asset_filter:
             filtered_assets = [a for a in assets if asset_filter in a.get('name', '')]
             if filtered_assets:
                 assets = filtered_assets
+            else:
+                # 过滤器在但一个没中（资产改名）：绝不能退回「全资产求和 +
+                # 首个资产当直链」（实测 25 个资产被求和成 2.2GB、builder-debug.yml
+                # 被当下载链），置空走无体积回退保住线上旧数据
+                print(f"  ⚠️ asset_filter 未命中任何资产: {asset_filter}")
+                assets = []
         total_size = sum(a.get('size', 0) for a in assets)
         print(f"  分卷: {len(assets)}个, 总大小: {total_size/1024/1024:.0f}MB")
 
