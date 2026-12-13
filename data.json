@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T14:52:23.096523+00:00",
+  "updated_at": "2026-12-13T15:06:28.036090+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797778268&P2=404&P3=2&P4=KHHKoHgidhyuh%2fvCK4TMJf7DNyQvl7I2tduoviNmolOIWBGE1wWhIm%2fYn%2f5GkbLHgAXV%2bpTbX%2fxfX0GBH4lxuQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797778268&P2=404&P3=2&P4=KHHKoHgidhyuh%2fvCK4TMJf7DNyQvl7I2tduoviNmolOIWBGE1wWhIm%2fYn%2f5GkbLHgAXV%2bpTbX%2fxfX0GBH4lxuQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797779162&P2=404&P3=2&P4=Go%2b6wdNz3BzWLZ8k9%2bSp4CW0pmpmGPErZy9kDd86FTaQcnNN72xZHNBx4GYmgCY9Lf39y0tgga4c%2frzh2k53lA%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797779162&P2=404&P3=2&P4=Go%2b6wdNz3BzWLZ8k9%2bSp4CW0pmpmGPErZy9kDd86FTaQcnNN72xZHNBx4GYmgCY9Lf39y0tgga4c%2frzh2k53lA%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
@@ -2011,6 +2011,14 @@
       "official_site": "https://w18.monkrus.ws/",
       "update_items": [
         {
+          "title": "Adobe InCopy 2027 (v22.0.1) Multilingual",
+          "url": "https://w18.monkrus.ws/2026/12/adobe-incopy-2027-v2201-multilingual.html"
+        },
+        {
+          "title": "Adobe InDesign 2027 (v22.0.1) Multilingual",
+          "url": "https://w18.monkrus.ws/2026/12/adobe-indesign-2027-v2201-multilingual.html"
+        },
+        {
           "title": "Adobe Acrobat 2026 (v26.3.22210) x64 Multilingual",
           "url": "https://w18.monkrus.ws/2026/12/adobe-acrobat-2026-v26322210-x64.html"
         },
@@ -2019,7 +2027,7 @@
           "url": "https://w18.monkrus.ws/2026/12/adobe-acrobat-2026-v26322210-x86.html"
         }
       ],
-      "detected_at": "2026-12-13 18:06",
+      "detected_at": "2026-12-13 23:06",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -2717,7 +2725,7 @@
       "official_site": "https://sweetscape.com/download/",
       "update_items": [],
       "detected_at": "2026-12-09 02:05",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -2794,8 +2802,8 @@
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
-      "size": 35613736,
-      "size_mb": 34.0,
+      "size": 42781900,
+      "size_mb": 40.8,
       "last_modified": "2026-12-11",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
