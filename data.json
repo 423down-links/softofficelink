@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T11:06:32.213791+00:00",
+  "updated_at": "2026-12-13T11:23:33.408613+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.49",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1797159086337&n=ldinst_9.5.49_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1797160880379&n=ldinst_9.5.49_ld_407594_ld.exe",
       "downloads": [],
       "size": 601183200,
       "size_mb": 573.3,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797159086531&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797160875057&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-08 10:20",
-      "fb_streak": 5,
-      "fb_skip_until": 1797160114
+      "fb_streak": 6,
+      "fb_skip_until": 1797164613
     },
     {
       "name": "WeChat",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797764776&P2=404&P3=2&P4=koGE6aX3XeHKS0TiFUAa4bX0MxsjwO6uy0KO9uHsaKmszBzVdylABWUbPD1SquwixfxQcHM2Cu6mr5%2fn2zn3yQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797764776&P2=404&P3=2&P4=koGE6aX3XeHKS0TiFUAa4bX0MxsjwO6uy0KO9uHsaKmszBzVdylABWUbPD1SquwixfxQcHM2Cu6mr5%2fn2zn3yQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797765664&P2=404&P3=2&P4=YjKVXlU9s7UnK06p3uxHA8%2fGkVsgafCUw0J9%2bkN9NumvchYDeqsEpYuCJfnLggggToRSRbOZOMIniQPbBGWXeg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797765664&P2=404&P3=2&P4=YjKVXlU9s7UnK06p3uxHA8%2fGkVsgafCUw0J9%2bkN9NumvchYDeqsEpYuCJfnLggggToRSRbOZOMIniQPbBGWXeg%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
@@ -1145,8 +1145,8 @@
       "official_site": "https://tracker-software.com/product/pdf-xchange-editor/history",
       "update_items": [],
       "detected_at": "2026-11-10 11:21",
-      "fb_streak": 304,
-      "fb_skip_until": 1797159117
+      "fb_streak": 305,
+      "fb_skip_until": 1797164613
     },
     {
       "name": "PDF-XChange Pro",
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 344,
-      "fb_skip_until": 1797160114
+      "fb_streak": 345,
+      "fb_skip_until": 1797164613
     },
     {
       "name": "AnyDesk",
@@ -2503,8 +2503,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 298,
-      "fb_skip_until": 1797160114
+      "fb_streak": 299,
+      "fb_skip_until": 1797164613
     },
     {
       "name": "BitComet",
