@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T09:51:57.798338+00:00",
+  "updated_at": "2026-12-13T10:08:34.913114+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-08 10:20",
-      "fb_streak": 4,
-      "fb_skip_until": 1797155613
+      "fb_streak": 5,
+      "fb_skip_until": 1797160114
     },
     {
       "name": "WeChat",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797760267&P2=404&P3=2&P4=T0mvA4oiIbxTRo39MwG2UtbejpsVlWsHOmdDt1LVH8LzUr4UnJpeqXdyL2cPo3uGQsMyUl%2bG6X36wnpeeMp8zA%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797760267&P2=404&P3=2&P4=T0mvA4oiIbxTRo39MwG2UtbejpsVlWsHOmdDt1LVH8LzUr4UnJpeqXdyL2cPo3uGQsMyUl%2bG6X36wnpeeMp8zA%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797761166&P2=404&P3=2&P4=gzFhMdn6MwxSEJWfuX3za6VGLda6ZcKh8nhz4ozA1Fq5BRrHwVjz9gjE%2fNTDgPn58fOIrvf3qYxZtb6iCQdrmw%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797761166&P2=404&P3=2&P4=gzFhMdn6MwxSEJWfuX3za6VGLda6ZcKh8nhz4ozA1Fq5BRrHwVjz9gjE%2fNTDgPn58fOIrvf3qYxZtb6iCQdrmw%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 343,
-      "fb_skip_until": 1797155613
+      "fb_streak": 344,
+      "fb_skip_until": 1797160114
     },
     {
       "name": "AnyDesk",
@@ -2000,30 +2000,26 @@
       "icon": "M",
       "icon_color": "linear-gradient(135deg, #8e44ad, #6c3483)",
       "category": "资源站",
-      "version": "2026-12-12",
+      "version": "2026-12-13",
       "download_url": "https://w18.monkrus.ws/",
       "download_url_with_params": "https://w18.monkrus.ws/",
       "downloads": [],
       "size": 0,
       "size_mb": 0,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-13",
       "md5": "",
       "official_site": "https://w18.monkrus.ws/",
       "update_items": [
         {
-          "title": "Adobe Bridge 2027 (v17.0.1) Multilingual",
-          "url": "https://w18.monkrus.ws/2026/12/adobe-bridge-2027-v1701-multilingual.html"
+          "title": "Adobe Acrobat 2026 (v26.3.22210) x64 Multilingual",
+          "url": "https://w18.monkrus.ws/2026/12/adobe-acrobat-2026-v26322210-x64.html"
         },
         {
-          "title": "Adobe Dreamweaver 2021 (v21.8.3) Multilingual",
-          "url": "https://w18.monkrus.ws/2026/12/adobe-dreamweaver-2021-v2183.html"
-        },
-        {
-          "title": "Adobe Illustrator 2027 (v31.0.1) Multilingual",
-          "url": "https://w18.monkrus.ws/2026/12/adobe-illustrator-2027-v3101.html"
+          "title": "Adobe Acrobat 2026 (v26.3.22210) x86 Multilingual",
+          "url": "https://w18.monkrus.ws/2026/12/adobe-acrobat-2026-v26322210-x86.html"
         }
       ],
-      "detected_at": "2026-12-13 02:06",
+      "detected_at": "2026-12-13 18:06",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -2507,8 +2503,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 297,
-      "fb_skip_until": 1797155613
+      "fb_streak": 298,
+      "fb_skip_until": 1797160114
     },
     {
       "name": "BitComet",
