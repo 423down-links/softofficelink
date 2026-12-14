@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T06:23:30.048346+00:00",
+  "updated_at": "2026-12-14T06:45:00.659042+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-08 10:20",
-      "fb_streak": 1,
-      "fb_skip_until": 0
+      "fb_streak": 2,
+      "fb_skip_until": 1797232500
     },
     {
       "name": "WeChat",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797834060&P2=404&P3=2&P4=XUB7xpU%2f7RI4FNpqhiht9EFdSYoqUFy%2fG4S7b8RLMQdHI3pO0dk%2bLcGQcHUshDtcuwtYYqdxL7T9gGNenNlH1w%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797834060&P2=404&P3=2&P4=XUB7xpU%2f7RI4FNpqhiht9EFdSYoqUFy%2fG4S7b8RLMQdHI3pO0dk%2bLcGQcHUshDtcuwtYYqdxL7T9gGNenNlH1w%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797835351&P2=404&P3=2&P4=It9qzH5KLTOSHLModfnzaMpGW608Y598KqFPbiDJj8lkvCGM%2bacITuAEG1BhW0Tbs0q29ZUMC1AgBV1Nzhf3Ew%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797835351&P2=404&P3=2&P4=It9qzH5KLTOSHLModfnzaMpGW608Y598KqFPbiDJj8lkvCGM%2bacITuAEG1BhW0Tbs0q29ZUMC1AgBV1Nzhf3Ew%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
@@ -1906,8 +1906,8 @@
       "official_site": "https://www.foxit.com/pdf-editor/version-history.html",
       "update_items": [],
       "detected_at": "2026-12-01 14:05",
-      "fb_streak": 2,
-      "fb_skip_until": 1797230236
+      "fb_streak": 3,
+      "fb_skip_until": 1797233400
     },
     {
       "name": "Foxit PDF Editor LTSC",
@@ -1927,8 +1927,8 @@
       "official_site": "https://www.foxit.com/pdf-editor/version-history.html",
       "update_items": [],
       "detected_at": "2026-12-01 14:05",
-      "fb_streak": 2,
-      "fb_skip_until": 1797230236
+      "fb_streak": 3,
+      "fb_skip_until": 1797233400
     },
     {
       "name": "BuWangChuXin Windows",
@@ -2802,8 +2802,8 @@
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
-      "size": 35613736,
-      "size_mb": 34.0,
+      "size": 42781900,
+      "size_mb": 40.8,
       "last_modified": "2026-12-11",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
