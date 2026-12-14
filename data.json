@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T12:23:30.717588+00:00",
+  "updated_at": "2026-12-14T12:51:12.332601+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -2693,17 +2693,17 @@
       "icon": "RAR",
       "icon_color": "linear-gradient(135deg, #8e44ad, #e74c3c)",
       "category": "压缩解压",
-      "version": "7.23",
-      "download_url": "https://www.win-rar.com/fileadmin/winrar-versions/winrar/winrar-x64-723sc.exe",
-      "download_url_with_params": "https://www.win-rar.com/fileadmin/winrar-versions/winrar/winrar-x64-723sc.exe",
+      "version": "7.30",
+      "download_url": "https://www.rarlab.com/rar/winrar-x64-730.exe",
+      "download_url_with_params": "https://www.rarlab.com/rar/winrar-x64-730.exe",
       "downloads": [],
-      "size": 4049936,
-      "size_mb": 3.9,
-      "last_modified": "2026-07-22",
+      "size": 3742592,
+      "size_mb": 3.6,
+      "last_modified": "2026-12-11",
       "md5": "",
-      "official_site": "https://www.win-rar.com/",
+      "official_site": "https://www.rarlab.com/rarnew.htm",
       "update_items": [],
-      "detected_at": "2026-10-28 08:12",
+      "detected_at": "2026-12-14 20:51",
       "fb_streak": 0,
       "fb_skip_until": 0
     },

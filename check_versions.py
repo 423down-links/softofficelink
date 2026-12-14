@@ -2446,19 +2446,23 @@ PRODUCTS = [
         'icon': 'RAR',
         'icon_color': 'linear-gradient(135deg, #8e44ad, #e74c3c)',
         'category': '压缩解压',
-        # WinRAR 简体中文版（文件名后缀 sc）官方直链，版本号写进文件名，
-        # 发布后不可变 → 属固定直链，正是「优先用固定直链」的形态。
-        # 官方站对高频探测会 tarpit（连续批量 HEAD 后 SSL 直接 EOF），
-        # 故用 fixed 单请求模式，不做逐版本递增扫描，避免把自己打进限流。
-        # 固定日期目录（…/sc/scYYYYMMDD/rrlb/…）只覆盖部分旧版：
-        # 7.23sc 在 2026-06~10 全窗口实测 404，只能用 …/winrar/ 下的版本化直链。
-        'detect_type': 'fixed',
-        'version': '7.23',
-        'download_url': 'https://www.win-rar.com/fileadmin/winrar-versions/winrar/winrar-x64-723sc.exe',
-        'size': 4049936,
-        'size_mb': 3.86,
-        'date': '2026-07-22',
-        'official_site': 'https://www.win-rar.com/',
+        # rarlab 更新页 rarnew.htm 首条就是 "Version 7.30"：单请求 scrape 即可
+        # 自动跟版（不做批量递增 HEAD，避开官方站 tarpit 限流的老问题）。
+        # 直链按版本拼：文件名 = winrar-x64-{版本去点}.exe（7.30 → 730）。
+        # 原简中版（win-rar.com …-723sc.exe）7.30 起 404 未同步发布，改用 rarlab
+        # 官方 x64 直链；发布页无日期，日期认包体 Last-Modified（官方上传日），
+        # 不被检测日抬高（FilmPack/ViewPoint 同款口径）。
+        'detect_type': 'scrape',
+        'check_url': 'https://www.rarlab.com/rarnew.htm',
+        'version_regex': r'(?i)Version\s+(\d+\.\d+(?:\.\d+)?)',
+        'prefer_scraped_version': True,
+        'url_pattern': 'https://www.rarlab.com/rar/winrar-x64-{ver_dot}.exe',
+        'date_authority': 'detector',
+        'version': '7.30',
+        'date': '2026-12-11',
+        'skip_md5': True,
+        'download_url': 'https://www.rarlab.com/rar/winrar-x64-730.exe',
+        'official_site': 'https://www.rarlab.com/rarnew.htm',
     },
     {
         'name': 'SweetScape 010 Editor',
