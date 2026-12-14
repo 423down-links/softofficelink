@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T12:51:12.332601+00:00",
+  "updated_at": "2026-12-14T13:06:49.779321+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797855661&P2=404&P3=2&P4=czX%2br8CcOyF483tNxYO2gVlH841JZijQy%2fKfIXHN86tlw17w4Ev%2b5x4Ulj6qjDv4VyNscw7mI%2bgt0n0nNgaKJw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797855661&P2=404&P3=2&P4=czX%2br8CcOyF483tNxYO2gVlH841JZijQy%2fKfIXHN86tlw17w4Ev%2b5x4Ulj6qjDv4VyNscw7mI%2bgt0n0nNgaKJw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797858372&P2=404&P3=2&P4=lbz9xI5yMKC341%2baQBUq0%2f1yGaU6hRBLXR8MGpqoLAlt0dIy1vWIFZIzRR3kKZeq%2fSu1lWKQf8ngzXJcIFYJkg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797858372&P2=404&P3=2&P4=lbz9xI5yMKC341%2baQBUq0%2f1yGaU6hRBLXR8MGpqoLAlt0dIy1vWIFZIzRR3kKZeq%2fSu1lWKQf8ngzXJcIFYJkg%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
@@ -2000,34 +2000,26 @@
       "icon": "M",
       "icon_color": "linear-gradient(135deg, #8e44ad, #6c3483)",
       "category": "资源站",
-      "version": "2026-12-13",
+      "version": "2026-12-14",
       "download_url": "https://w18.monkrus.ws/",
       "download_url_with_params": "https://w18.monkrus.ws/",
       "downloads": [],
       "size": 0,
       "size_mb": 0,
-      "last_modified": "2026-12-13",
+      "last_modified": "2026-12-14",
       "md5": "",
       "official_site": "https://w18.monkrus.ws/",
       "update_items": [
         {
-          "title": "Adobe InCopy 2027 (v22.0.1) Multilingual",
-          "url": "https://w18.monkrus.ws/2026/12/adobe-incopy-2027-v2201-multilingual.html"
+          "title": "Adobe Substance 3D Designer v16.1.0 Multilingual",
+          "url": "https://w18.monkrus.ws/2026/12/adobe-substance-3d-designer-v1610.html"
         },
         {
-          "title": "Adobe InDesign 2027 (v22.0.1) Multilingual",
-          "url": "https://w18.monkrus.ws/2026/12/adobe-indesign-2027-v2201-multilingual.html"
-        },
-        {
-          "title": "Adobe Acrobat 2026 (v26.3.22210) x64 Multilingual",
-          "url": "https://w18.monkrus.ws/2026/12/adobe-acrobat-2026-v26322210-x64.html"
-        },
-        {
-          "title": "Adobe Acrobat 2026 (v26.3.22210) x86 Multilingual",
-          "url": "https://w18.monkrus.ws/2026/12/adobe-acrobat-2026-v26322210-x86.html"
+          "title": "Adobe Substance 3D Painter v12.2.1 Multilingual",
+          "url": "https://w18.monkrus.ws/2026/12/adobe-substance-3d-painter-v1221.html"
         }
       ],
-      "detected_at": "2026-12-13 23:06",
+      "detected_at": "2026-12-14 21:06",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
