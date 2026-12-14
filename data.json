@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T06:45:00.659042+00:00",
+  "updated_at": "2026-12-14T07:06:32.973716+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797835351&P2=404&P3=2&P4=It9qzH5KLTOSHLModfnzaMpGW608Y598KqFPbiDJj8lkvCGM%2bacITuAEG1BhW0Tbs0q29ZUMC1AgBV1Nzhf3Ew%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797835351&P2=404&P3=2&P4=It9qzH5KLTOSHLModfnzaMpGW608Y598KqFPbiDJj8lkvCGM%2bacITuAEG1BhW0Tbs0q29ZUMC1AgBV1Nzhf3Ew%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797836761&P2=404&P3=2&P4=IFQJ4a810OVuY7aiViDnWDh2mN1zo%2bseD8Uj4wjH9dUX7xXwI%2bYadJ3PUkBJ6ckO%2fWH9%2fHmmoDSuyaM7uhhCwQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797836761&P2=404&P3=2&P4=IFQJ4a810OVuY7aiViDnWDh2mN1zo%2bseD8Uj4wjH9dUX7xXwI%2bYadJ3PUkBJ6ckO%2fWH9%2fHmmoDSuyaM7uhhCwQ%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 359,
-      "fb_skip_until": 1797231131
+      "fb_streak": 360,
+      "fb_skip_until": 1797235592
     },
     {
       "name": "AnyDesk",
@@ -2511,8 +2511,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 313,
-      "fb_skip_until": 1797231131
+      "fb_streak": 314,
+      "fb_skip_until": 1797235592
     },
     {
       "name": "BitComet",
@@ -2802,8 +2802,8 @@
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
-      "size": 42781900,
-      "size_mb": 40.8,
+      "size": 35613736,
+      "size_mb": 34.0,
       "last_modified": "2026-12-11",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
