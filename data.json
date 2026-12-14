@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T14:51:46.990255+00:00",
+  "updated_at": "2026-12-14T15:08:31.156714+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-08 10:20",
-      "fb_streak": 8,
-      "fb_skip_until": 1797260034
+      "fb_streak": 9,
+      "fb_skip_until": 1797264511
     },
     {
       "name": "WeChat",
@@ -187,8 +187,8 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 1,
-      "fb_skip_until": 0
+      "fb_streak": 2,
+      "fb_skip_until": 1797262711
     },
     {
       "name": "WinHex",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797864659&P2=404&P3=2&P4=Sp1X%2fnUQfLt%2biier3uqSTcnWI54%2btSk0fGVX%2fhHvrm5m%2ba8UGupGum90WbM%2fUGQP1ik61RfkJWPZihGRTXgwcQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797864659&P2=404&P3=2&P4=Sp1X%2fnUQfLt%2biier3uqSTcnWI54%2btSk0fGVX%2fhHvrm5m%2ba8UGupGum90WbM%2fUGQP1ik61RfkJWPZihGRTXgwcQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797865561&P2=404&P3=2&P4=hCzHHL2zjYAvqxOoKHzd4JxVI12JwiSUJpO%2fPVUpJHdSWoOocKvqVemXNzg4rD1M%2blxtb77fIRD4hzWOrFHkwQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797865561&P2=404&P3=2&P4=hCzHHL2zjYAvqxOoKHzd4JxVI12JwiSUJpO%2fPVUpJHdSWoOocKvqVemXNzg4rD1M%2blxtb77fIRD4hzWOrFHkwQ%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 365,
-      "fb_skip_until": 1797260034
+      "fb_streak": 366,
+      "fb_skip_until": 1797264511
     },
     {
       "name": "AnyDesk",
@@ -2503,8 +2503,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 319,
-      "fb_skip_until": 1797260034
+      "fb_streak": 320,
+      "fb_skip_until": 1797264511
     },
     {
       "name": "BitComet",
@@ -2983,7 +2983,7 @@
       "download_url": "https://dl.ocbase.com/per/stable/OCCT.exe",
       "download_url_with_params": "https://dl.ocbase.com/per/stable/OCCT.exe",
       "downloads": [],
-      "size": 184551480,
+      "size": 184564568,
       "size_mb": 176.0,
       "last_modified": "2026-12-14",
       "md5": "",
