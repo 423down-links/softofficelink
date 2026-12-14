@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T19:52:01.880954+00:00",
+  "updated_at": "2026-12-14T20:06:34.861997+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797882662&P2=404&P3=2&P4=Fp67kJj1UiM2RVUs5bcb2eS8d82aOxcmm%2fvY48e0rru8S%2br2jIDoArzEcdGPCZNQb9vyGiBho%2fgx0lpU2aosEA%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797882662&P2=404&P3=2&P4=Fp67kJj1UiM2RVUs5bcb2eS8d82aOxcmm%2fvY48e0rru8S%2br2jIDoArzEcdGPCZNQb9vyGiBho%2fgx0lpU2aosEA%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797883563&P2=404&P3=2&P4=Y4AjyTwRIx2tTVgHeCZ4ndF2nBYlzWIUJUFil5h81GhuGT3w8dmpuYP1OIXNR%2bHe%2b2xGSIbyVRQBXxu6EBtycw%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797883563&P2=404&P3=2&P4=Y4AjyTwRIx2tTVgHeCZ4ndF2nBYlzWIUJUFil5h81GhuGT3w8dmpuYP1OIXNR%2bHe%2b2xGSIbyVRQBXxu6EBtycw%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
@@ -2011,6 +2011,10 @@
       "official_site": "https://w18.monkrus.ws/",
       "update_items": [
         {
+          "title": "Adobe Substance 3D Sampler v6.1.0 Multilingual",
+          "url": "https://w18.monkrus.ws/2026/12/adobe-substance-3d-sampler-v610.html"
+        },
+        {
           "title": "Adobe Substance 3D Designer v16.1.0 Multilingual",
           "url": "https://w18.monkrus.ws/2026/12/adobe-substance-3d-designer-v1610.html"
         },
@@ -2019,7 +2023,7 @@
           "url": "https://w18.monkrus.ws/2026/12/adobe-substance-3d-painter-v1221.html"
         }
       ],
-      "detected_at": "2026-12-14 21:06",
+      "detected_at": "2026-12-15 04:06",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -2794,8 +2798,8 @@
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
-      "size": 42781900,
-      "size_mb": 40.8,
+      "size": 35613736,
+      "size_mb": 34.0,
       "last_modified": "2026-12-11",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
