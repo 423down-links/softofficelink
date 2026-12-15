@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T21:22:08.838832+00:00",
+  "updated_at": "2026-12-15T21:52:32.518262+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.49",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1797369662117&n=ldinst_9.5.49_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1797371489324&n=ldinst_9.5.49_ld_407594_ld.exe",
       "downloads": [],
       "size": 601183200,
       "size_mb": 573.3,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797369662799&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797371488713&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797974453&P2=404&P3=2&P4=C7ckELT0QJeZPN%2bDl2Zo8bjvJGx4%2bRY4f1m43Jnu29Msc%2ba7sINACDElMYX2EIPU%2bgCjHowhC4m2%2bCIKh4lZNw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797974453&P2=404&P3=2&P4=C7ckELT0QJeZPN%2bDl2Zo8bjvJGx4%2bRY4f1m43Jnu29Msc%2ba7sINACDElMYX2EIPU%2bgCjHowhC4m2%2bCIKh4lZNw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797976281&P2=404&P3=2&P4=mYarylDVtMjlfkK1Y3fozFWo0f6hVHP5jyxYPryqHD8uMA8K1h5fccunTiFDj6TyMmvnNpxxRmxXJCr2ORhr5g%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797976281&P2=404&P3=2&P4=mYarylDVtMjlfkK1Y3fozFWo0f6hVHP5jyxYPryqHD8uMA8K1h5fccunTiFDj6TyMmvnNpxxRmxXJCr2ORhr5g%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
@@ -281,17 +281,17 @@
       "icon": "C",
       "icon_color": "linear-gradient(135deg, #4285f4, #34a853)",
       "category": "浏览器",
-      "version": "159.0.8154.59",
-      "download_url": "https://edgedl.me.gvt1.com/dl/release2/chrome/adxbapj2uufys6l6umeblsgbn3fq_159.0.8154.59/159.0.8154.59_chrome_installer_uncompressed.exe",
-      "download_url_with_params": "https://edgedl.me.gvt1.com/dl/release2/chrome/adxbapj2uufys6l6umeblsgbn3fq_159.0.8154.59/159.0.8154.59_chrome_installer_uncompressed.exe",
+      "version": "159.0.8154.108",
+      "download_url": "https://edgedl.me.gvt1.com/dl/release2/chrome/la4lhznkcwaq2yxveqpoogwlhq_159.0.8154.108/159.0.8154.108_chrome_installer_uncompressed.exe",
+      "download_url_with_params": "https://edgedl.me.gvt1.com/dl/release2/chrome/la4lhznkcwaq2yxveqpoogwlhq_159.0.8154.108/159.0.8154.108_chrome_installer_uncompressed.exe",
       "downloads": [],
-      "size": 543097256,
+      "size": 543071656,
       "size_mb": 517.9,
-      "last_modified": "2026-12-09",
+      "last_modified": "2026-12-16",
       "md5": "",
       "official_site": "https://github.com/Bush2021/chrome_installer",
       "update_items": [],
-      "detected_at": "2026-12-09 03:50",
+      "detected_at": "2026-12-16 05:51",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -1103,8 +1103,8 @@
       "official_site": "https://goldwave.ca/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
-      "fb_skip_until": 0
+      "fb_streak": 2,
+      "fb_skip_until": 1797373352
     },
     {
       "name": "EmEditor",
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 388,
-      "fb_skip_until": 1797369707
+      "fb_streak": 389,
+      "fb_skip_until": 1797375152
     },
     {
       "name": "AnyDesk",
@@ -2507,8 +2507,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 342,
-      "fb_skip_until": 1797369707
+      "fb_streak": 343,
+      "fb_skip_until": 1797375152
     },
     {
       "name": "BitComet",
@@ -2742,8 +2742,8 @@
       "official_site": "https://sweetscape.com/download/",
       "update_items": [],
       "detected_at": "2026-12-09 02:05",
-      "fb_streak": 1,
-      "fb_skip_until": 0
+      "fb_streak": 2,
+      "fb_skip_until": 1797373352
     },
     {
       "name": "CPU-Z",
