@@ -2442,16 +2442,16 @@ PRODUCTS = [
     },
     {
         'name': 'WinRAR',
-        'name_cn': 'WinRAR 商业版',
+        'name_cn': 'WinRAR',
         'icon': 'RAR',
         'icon_color': 'linear-gradient(135deg, #8e44ad, #e74c3c)',
         'category': '压缩解压',
-        # rarlab 更新页 rarnew.htm 首条就是 "Version 7.30"：单请求 scrape 即可
-        # 自动跟版（不做批量递增 HEAD，避开官方站 tarpit 限流的老问题）。
+        # 官方英文版（rarlab）。rarnew.htm 首条就是 "Version 7.30"：单请求 scrape
+        # 即可自动跟版（不做批量递增 HEAD，避开官方站 tarpit 限流的老问题）。
         # 直链按版本拼：文件名 = winrar-x64-{版本去点}.exe（7.30 → 730）。
-        # 原简中版（win-rar.com …-723sc.exe）7.30 起 404 未同步发布，改用 rarlab
-        # 官方 x64 直链；发布页无日期，日期认包体 Last-Modified（官方上传日），
+        # 发布页无日期，日期认包体 Last-Modified（官方上传日），
         # 不被检测日抬高（FilmPack/ViewPoint 同款口径）。
+        # 中文商业版是另一条版本线（简中滞后于英文线、不追平），独立条目见下。
         'detect_type': 'scrape',
         'check_url': 'https://www.rarlab.com/rarnew.htm',
         'version_regex': r'(?i)Version\s+(\d+\.\d+(?:\.\d+)?)',
@@ -2463,6 +2463,32 @@ PRODUCTS = [
         'skip_md5': True,
         'download_url': 'https://www.rarlab.com/rar/winrar-x64-730.exe',
         'official_site': 'https://www.rarlab.com/rarnew.htm',
+    },
+    {
+        'name': 'WinRAR 中文商业版',
+        'name_cn': 'WinRAR 中文商业版',
+        'icon': 'RAR',
+        'icon_color': 'linear-gradient(135deg, #8e44ad, #e74c3c)',
+        'category': '压缩解压',
+        # 简体中文商业版（win.rar GmbH 官方简中直链）。与英文线是两条独立版本线
+        # （简中 7.23 vs 英文 7.30，滞后且不追平），不能共用英文版地址/版本。
+        # 版本从简中下载页顶部推广按钮抓取："WinRAR 7.23 中文（简体） 64 bit"
+        # （download.html?&L=7 是站内简中语言版，按钮版本即简中线当前版）；
+        # 直链按版本拼：winrar-x64-{版本去点}sc.exe（7.23 → 723）。
+        # 官方站对高频探测会 tarpit（连续批量探测后 SSL 直接 EOF），只做单请求
+        # scrape，不做逐版本递增扫描。发布页无日期，日期认包体 Last-Modified。
+        'detect_type': 'scrape',
+        'check_url': 'https://www.win-rar.com/download.html?&L=7',
+        'version_regex': r'WinRAR (\d+\.\d+) 中文（简体）',
+        'version_regex_alt': r'WinRAR-(\d)(\d+)sc\.exe',
+        'prefer_scraped_version': True,
+        'url_pattern': 'https://www.win-rar.com/fileadmin/winrar-versions/winrar/winrar-x64-{ver_dot}sc.exe',
+        'date_authority': 'detector',
+        'version': '7.23',
+        'date': '2026-07-22',
+        'skip_md5': True,
+        'download_url': 'https://www.win-rar.com/fileadmin/winrar-versions/winrar/winrar-x64-723sc.exe',
+        'official_site': 'https://www.win-rar.com/download.html?&L=7',
     },
     {
         'name': 'SweetScape 010 Editor',

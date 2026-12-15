@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T05:22:00.402462+00:00",
+  "updated_at": "2026-12-15T05:37:27.069647+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -2684,7 +2684,7 @@
     },
     {
       "name": "WinRAR",
-      "name_cn": "WinRAR 商业版",
+      "name_cn": "WinRAR",
       "alias": "",
       "icon": "RAR",
       "icon_color": "linear-gradient(135deg, #8e44ad, #e74c3c)",
@@ -2700,6 +2700,27 @@
       "official_site": "https://www.rarlab.com/rarnew.htm",
       "update_items": [],
       "detected_at": "2026-12-14 20:51",
+      "fb_streak": 0,
+      "fb_skip_until": 0
+    },
+    {
+      "name": "WinRAR 中文商业版",
+      "name_cn": "WinRAR 中文商业版",
+      "alias": "",
+      "icon": "RAR",
+      "icon_color": "linear-gradient(135deg, #8e44ad, #e74c3c)",
+      "category": "压缩解压",
+      "version": "7.23",
+      "download_url": "https://www.win-rar.com/fileadmin/winrar-versions/winrar/winrar-x64-723sc.exe",
+      "download_url_with_params": "https://www.win-rar.com/fileadmin/winrar-versions/winrar/winrar-x64-723sc.exe",
+      "downloads": [],
+      "size": 4049936,
+      "size_mb": 3.9,
+      "last_modified": "2026-07-22",
+      "md5": "",
+      "official_site": "https://www.win-rar.com/download.html?&L=7",
+      "update_items": [],
+      "detected_at": "2026-12-15 13:37",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
