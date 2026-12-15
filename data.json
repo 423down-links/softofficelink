@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T13:06:30.092042+00:00",
+  "updated_at": "2026-12-15T13:22:02.048374+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.49",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1797339065738&n=ldinst_9.5.49_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.49.exe?v=1797340879383&n=ldinst_9.5.49_ld_407594_ld.exe",
       "downloads": [],
       "size": 601183200,
       "size_mb": 573.3,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797339067777&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797340874936&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -50,19 +50,19 @@
       "icon": "迅",
       "icon_color": "linear-gradient(135deg, #1e88e5, #00acc1)",
       "category": "下载工具",
-      "version": "25.1.60.1786",
-      "download_url": "https://down.sandai.net/thunder_pc/ThunderSetup25.1.60.1786xl.exe",
-      "download_url_with_params": "https://down.sandai.net/thunder_pc/ThunderSetup25.1.60.1786xl.exe",
+      "version": "25.1.60.1787",
+      "download_url": "https://down.sandai.net/thunder_pc/ThunderSetup25.1.60.1787xl.exe",
+      "download_url_with_params": "https://down.sandai.net/thunder_pc/ThunderSetup25.1.60.1787xl.exe",
       "downloads": [],
-      "size": 234988704,
+      "size": 235008864,
       "size_mb": 224.1,
-      "last_modified": "2026-12-08",
+      "last_modified": "2026-12-15",
       "md5": "",
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
-      "detected_at": "2026-12-08 10:20",
-      "fb_streak": 7,
-      "fb_skip_until": 1797340133
+      "detected_at": "2026-12-15 21:21",
+      "fb_streak": 0,
+      "fb_skip_until": 0
     },
     {
       "name": "WeChat",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797944756&P2=404&P3=2&P4=kz5x2w18nVbQG6SosruSPJN%2bxw%2fMb8u%2fMxX1UrSab%2bkziQ2pwgOZX9vfVD3EGoqmiCwSZon78CIebgkMIUiv7Q%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797944756&P2=404&P3=2&P4=kz5x2w18nVbQG6SosruSPJN%2bxw%2fMb8u%2fMxX1UrSab%2bkziQ2pwgOZX9vfVD3EGoqmiCwSZon78CIebgkMIUiv7Q%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797945662&P2=404&P3=2&P4=HCbwqbRuVbldOFHm2FzfPflJI44VEL%2fOIAQzupUwx0229rAPeg3sI7NyHAq2%2fvtrIC8BLv4FAHaqCJH927MFIg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797945662&P2=404&P3=2&P4=HCbwqbRuVbldOFHm2FzfPflJI44VEL%2fOIAQzupUwx0229rAPeg3sI7NyHAq2%2fvtrIC8BLv4FAHaqCJH927MFIg%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
@@ -334,7 +334,7 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
