@@ -2783,6 +2783,25 @@ PRODUCTS = [
         'official_site': 'https://www.videoconverterfactory.com/hd-video-converter/change-logs.html',
     },
     {
+        'name': 'Aiseesoft Video Converter Ultimate',
+        'name_cn': 'Aiseesoft Video Converter Ultimate',
+        'alias': 'Aiseesoft 视频转换大师',
+        'icon': 'AV',
+        'icon_color': 'linear-gradient(135deg, #5b86e5, #36d1dc)',
+        'category': '视频转换',
+        # 固定直链直出安装包（文件名不带版本）：版本从包体 PE 取——实测
+        # FileVersion=ProductVersion=11.0.10（与用户口径一致、无补位 .0），
+        # 官方换包自动跟版；官网产品页只给两段「11.0」不可作版本源。
+        # PE 缓存按 HEAD 指纹续期：官网不换包时不重复下载 256MB（WonderFox 同款）。
+        'detect_type': 'fixed',
+        'download_url': 'https://download.aiseesoft.com/update/video-converter-ultimate-x64.exe',
+        'pe_version': True,
+        'version': '11.0.10',
+        'date': '2026-04-09',
+        'skip_md5': True,
+        'official_site': 'https://www.aiseesoft.com/video-converter-ultimate/',
+    },
+    {
         'name': 'OCCT',
         'name_cn': 'OCCT',
         'icon': 'OC',

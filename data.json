@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T07:08:27.169855+00:00",
+  "updated_at": "2026-12-15T07:17:42.742057+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -2994,6 +2994,27 @@
       "official_site": "https://www.videoconverterfactory.com/hd-video-converter/change-logs.html",
       "update_items": [],
       "detected_at": "2026-12-08 18:04",
+      "fb_streak": 0,
+      "fb_skip_until": 0
+    },
+    {
+      "name": "Aiseesoft Video Converter Ultimate",
+      "name_cn": "Aiseesoft Video Converter Ultimate",
+      "alias": "Aiseesoft 视频转换大师",
+      "icon": "AV",
+      "icon_color": "linear-gradient(135deg, #5b86e5, #36d1dc)",
+      "category": "视频转换",
+      "version": "11.0.10",
+      "download_url": "https://download.aiseesoft.com/update/video-converter-ultimate-x64.exe",
+      "download_url_with_params": "https://download.aiseesoft.com/update/video-converter-ultimate-x64.exe",
+      "downloads": [],
+      "size": 256444448,
+      "size_mb": 244.6,
+      "last_modified": "2026-04-09",
+      "md5": "",
+      "official_site": "https://www.aiseesoft.com/video-converter-ultimate/",
+      "update_items": [],
+      "detected_at": "2026-12-15 15:17",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
