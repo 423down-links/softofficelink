@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T10:53:34.825859+00:00",
+  "updated_at": "2026-12-15T11:07:06.388198+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797936665&P2=404&P3=2&P4=QSN8KHKEJVy%2fnHtEgCZrwzmzjEJE96aPV9Gw%2bA7P6QK6zGyHjMva6%2fLktJaxdgCdcAqFwz%2f2q6Vl1Wjd5e1TFw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797936665&P2=404&P3=2&P4=QSN8KHKEJVy%2fnHtEgCZrwzmzjEJE96aPV9Gw%2bA7P6QK6zGyHjMva6%2fLktJaxdgCdcAqFwz%2f2q6Vl1Wjd5e1TFw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797937561&P2=404&P3=2&P4=O5DRpnx1EWayIpwxiSL43XG97x%2fRnMG2RzRdPsXMJj5l%2fh7RhHYsxJHlxfUaV%2fdhrspXp%2fXsZQqZzDwzQEYsbg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797937561&P2=404&P3=2&P4=O5DRpnx1EWayIpwxiSL43XG97x%2fRnMG2RzRdPsXMJj5l%2fh7RhHYsxJHlxfUaV%2fdhrspXp%2fXsZQqZzDwzQEYsbg%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 380,
-      "fb_skip_until": 1797331951
+      "fb_streak": 381,
+      "fb_skip_until": 1797336426
     },
     {
       "name": "AnyDesk",
@@ -2276,7 +2276,7 @@
       "official_site": "https://crystalmark.info/en/software/crystaldiskinfo/",
       "update_items": [],
       "detected_at": "2026-11-16 13:23",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -2507,8 +2507,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 334,
-      "fb_skip_until": 1797331951
+      "fb_streak": 335,
+      "fb_skip_until": 1797336426
     },
     {
       "name": "BitComet",
