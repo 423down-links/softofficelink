@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T07:51:50.857207+00:00",
+  "updated_at": "2026-12-15T08:08:32.722596+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-08 10:20",
-      "fb_streak": 3,
-      "fb_skip_until": 1797321207
+      "fb_streak": 4,
+      "fb_skip_until": 1797325712
     },
     {
       "name": "WeChat",
@@ -187,8 +187,8 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 2,
-      "fb_skip_until": 1797321124
+      "fb_streak": 3,
+      "fb_skip_until": 1797324812
     },
     {
       "name": "WinHex",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797925874&P2=404&P3=2&P4=NcabqDvkrQTUF%2ftP5wWnrZw3qhhaWV84tqhbyediDQjFRRgXZeO%2bmoQGDnuLarZ6XoQJ9oFD5b%2fUzkzZEk%2bmhg%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797925874&P2=404&P3=2&P4=NcabqDvkrQTUF%2ftP5wWnrZw3qhhaWV84tqhbyediDQjFRRgXZeO%2bmoQGDnuLarZ6XoQJ9oFD5b%2fUzkzZEk%2bmhg%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797926763&P2=404&P3=2&P4=eBetPw2gER4SuRDDynJGHG%2fOWF17BKj9Li7Zljewm2GURZnDj4vl%2bIjmuUoYdgFbUP%2bWNuFT%2b4pXkV5rmWaytg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1797926763&P2=404&P3=2&P4=eBetPw2gER4SuRDDynJGHG%2fOWF17BKj9Li7Zljewm2GURZnDj4vl%2bIjmuUoYdgFbUP%2bWNuFT%2b4pXkV5rmWaytg%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
