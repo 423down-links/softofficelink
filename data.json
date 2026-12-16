@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:52:06.046589+00:00",
+  "updated_at": "2026-12-16T15:06:35.822209+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798037470&P2=404&P3=2&P4=DXSKhNRaTLsjOgzCNUhqTKJzcgI4mJjxd0GEs9zL%2bqwjP1nOST2E6I1JzmEi2TSXEjZMRLfO6UEMMhKfJhapig%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798037470&P2=404&P3=2&P4=DXSKhNRaTLsjOgzCNUhqTKJzcgI4mJjxd0GEs9zL%2bqwjP1nOST2E6I1JzmEi2TSXEjZMRLfO6UEMMhKfJhapig%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798038362&P2=404&P3=2&P4=mZJvOVoG2lNd52NdYNy9GCF4LXR30CaGSWKLkgSEwBbmZ92IohDhBFz4XIlN6zBMP8k4952o2CVZrp5TEPi9Uw%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798038362&P2=404&P3=2&P4=mZJvOVoG2lNd52NdYNy9GCF4LXR30CaGSWKLkgSEwBbmZ92IohDhBFz4XIlN6zBMP8k4952o2CVZrp5TEPi9Uw%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 401,
-      "fb_skip_until": 1797432712
+      "fb_streak": 402,
+      "fb_skip_until": 1797437195
     },
     {
       "name": "AnyDesk",
@@ -2479,8 +2479,8 @@
       "download_url": "https://www.hyperionics.com/downloads/HS10SetupCN.exe",
       "download_url_with_params": "https://www.hyperionics.com/downloads/HS10SetupCN.exe",
       "downloads": [],
-      "size": 22850560,
-      "size_mb": 21.8,
+      "size": 14807672,
+      "size_mb": 14.1,
       "last_modified": "2026-12-13",
       "md5": "",
       "official_site": "https://hyperionics.com/hsdx/downloads.asp",
@@ -2507,8 +2507,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 355,
-      "fb_skip_until": 1797432712
+      "fb_streak": 356,
+      "fb_skip_until": 1797437195
     },
     {
       "name": "BitComet",
