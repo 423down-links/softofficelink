@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T17:51:52.329226+00:00",
+  "updated_at": "2026-12-16T18:06:28.797061+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798048278&P2=404&P3=2&P4=XcDipP47s5VqPTdyP5dTlZMbYqQAgREsswnSPxOg9KkvZFAqVHiUt18SfrpWjk%2f3Dj3NJYn5St7jBICZvibj6g%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798048278&P2=404&P3=2&P4=XcDipP47s5VqPTdyP5dTlZMbYqQAgREsswnSPxOg9KkvZFAqVHiUt18SfrpWjk%2f3Dj3NJYn5St7jBICZvibj6g%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798049162&P2=404&P3=2&P4=XVE%2fcSvJXYkXaVZYpRMZ%2fgTPdyWqB3C8Dtu9is3tUBLYPK%2fNeC9MN54p81K4DNbUBP9JoJiE5gLBUInlQYxzbg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798049162&P2=404&P3=2&P4=XVE%2fcSvJXYkXaVZYpRMZ%2fgTPdyWqB3C8Dtu9is3tUBLYPK%2fNeC9MN54p81K4DNbUBP9JoJiE5gLBUInlQYxzbg%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
@@ -1103,7 +1103,7 @@
       "official_site": "https://goldwave.ca/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -1858,12 +1858,12 @@
         },
         {
           "name": "Boris FX Direct",
-          "version": "2.0.28",
-          "download_url": "https://borisfxdownloads.com/borisfx/store/borisfxdirect/BorisFXDirect-2.0.28-win.zip",
+          "version": "2.0.30",
+          "download_url": "https://borisfxdownloads.com/borisfx/store/borisfxdirect/BorisFXDirect-2.0.30-win.zip",
           "desc": "Boris FX 插件/资源中心：管理下载特效插件，也能检查 Vegas 更新"
         }
       ],
-      "detected_at": "2026-11-22 22:05",
+      "detected_at": "2026-12-17 02:06",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -2819,8 +2819,8 @@
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
-      "size": 42781900,
-      "size_mb": 40.8,
+      "size": 35613736,
+      "size_mb": 34.0,
       "last_modified": "2026-12-11",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
