@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:51:31.574772+00:00",
+  "updated_at": "2026-12-17T02:06:36.160701+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -208,7 +208,7 @@
       "official_site": "https://www.x-ways.net/winhex/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798077055&P2=404&P3=2&P4=lzYfWWQy1jdnqxKyjoLMJM4ilJSiLluLHqG2sfCbO5I%2fMT49RSubWFwFWXlBO1sNMdOLHP2DyGsjWoPEeUMB%2bA%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798077055&P2=404&P3=2&P4=lzYfWWQy1jdnqxKyjoLMJM4ilJSiLluLHqG2sfCbO5I%2fMT49RSubWFwFWXlBO1sNMdOLHP2DyGsjWoPEeUMB%2bA%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798077959&P2=404&P3=2&P4=barIXplk4x1SrjyKX%2fv0DO5zh0W20qGNSh6VHG2oSs3gIxDKixm9L65nkRusToolZBrM9%2fSO2%2bVCx4qxHEnoiQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798077959&P2=404&P3=2&P4=barIXplk4x1SrjyKX%2fv0DO5zh0W20qGNSh6VHG2oSs3gIxDKixm9L65nkRusToolZBrM9%2fSO2%2bVCx4qxHEnoiQ%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
