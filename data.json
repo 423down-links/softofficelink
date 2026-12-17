@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:29:25.373336+00:00",
+  "updated_at": "2026-12-17T16:51:42.854368+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797524930328&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797526273552&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797524931635&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797526270682&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798129717&P2=404&P3=2&P4=HX7U7CTRG9mXY6DesUhEpg62UZsU%2frrZhCZz7hNHl955YaEV2o%2fgdMA1d2CsoHovM%2bPOPUYvHiAIJZ98PMeX3g%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798129717&P2=404&P3=2&P4=HX7U7CTRG9mXY6DesUhEpg62UZsU%2frrZhCZz7hNHl955YaEV2o%2fgdMA1d2CsoHovM%2bPOPUYvHiAIJZ98PMeX3g%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798131059&P2=404&P3=2&P4=UzfZawuge2%2bwDZgX6OMcd5XkZRHIqK%2bbl4bfH55YEM3%2fya2vs0b%2bNd4bMeVDW6%2b3yFzRypBX5fvxrKO%2bEdltNQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798131059&P2=404&P3=2&P4=UzfZawuge2%2bwDZgX6OMcd5XkZRHIqK%2bbl4bfH55YEM3%2fya2vs0b%2bNd4bMeVDW6%2b3yFzRypBX5fvxrKO%2bEdltNQ%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
