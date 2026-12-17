@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T04:07:15.786521+00:00",
+  "updated_at": "2026-12-17T04:21:59.258444+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797479465673&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797481265378&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797479463369&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797481266827&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -124,7 +124,7 @@
       "official_site": "https://www.yy.com/web/pcyy_download/",
       "update_items": [],
       "detected_at": "2026-11-18 10:20",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -145,7 +145,7 @@
       "official_site": "https://y.qq.com/download/download.html",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798085167&P2=404&P3=2&P4=mWcYKHR1rQ1QqGQmsnVF5pkDhzFBRWm2WHd02osikEC9teJTWKAx2%2bS10%2bXw6eQKsJD5g03BeBz%2beaj8tO4Y9w%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798085167&P2=404&P3=2&P4=mWcYKHR1rQ1QqGQmsnVF5pkDhzFBRWm2WHd02osikEC9teJTWKAx2%2bS10%2bXw6eQKsJD5g03BeBz%2beaj8tO4Y9w%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798086055&P2=404&P3=2&P4=KFoJ6Vi%2buV0Kj%2beguwTdzoCBqzVzclcm37ID7TaAvTcMuEl3V9lCCxKOOar49n8%2fztkwx%2fx2hDkFgHYUIkNkOQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798086055&P2=404&P3=2&P4=KFoJ6Vi%2buV0Kj%2beguwTdzoCBqzVzclcm37ID7TaAvTcMuEl3V9lCCxKOOar49n8%2fztkwx%2fx2hDkFgHYUIkNkOQ%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
@@ -914,7 +914,7 @@
       "official_site": "https://ep.wps.cn/download",
       "update_items": [],
       "detected_at": "2026-11-24 13:32",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 411,
-      "fb_skip_until": 1797480425
+      "fb_streak": 412,
+      "fb_skip_until": 1797484919
     },
     {
       "name": "AnyDesk",
@@ -1197,17 +1197,17 @@
       "icon": "ACR",
       "icon_color": "linear-gradient(135deg, #fa0f00, #b30000)",
       "category": "图像工具",
-      "version": "19.0",
-      "download_url": "https://download.adobe.com/pub/adobe/photoshop/cameraraw/win/19.x/AdobeCameraRaw_x64_19_0.exe",
-      "download_url_with_params": "https://download.adobe.com/pub/adobe/photoshop/cameraraw/win/19.x/AdobeCameraRaw_x64_19_0.exe",
+      "version": "19.1",
+      "download_url": "https://download.adobe.com/pub/adobe/photoshop/cameraraw/win/19.x/AdobeCameraRaw_x64_19_1.exe",
+      "download_url_with_params": "https://download.adobe.com/pub/adobe/photoshop/cameraraw/win/19.x/AdobeCameraRaw_x64_19_1.exe",
       "downloads": [],
-      "size": 1839880768,
-      "size_mb": 1754.6,
-      "last_modified": "2026-11-10",
+      "size": 1848627056,
+      "size_mb": 1763.0,
+      "last_modified": "2026-12-17",
       "md5": "",
       "official_site": "https://helpx.adobe.com/cn/camera-raw/using/whats-new.html",
       "update_items": [],
-      "detected_at": "2026-11-10 11:28",
+      "detected_at": "2026-12-17 12:20",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -2507,8 +2507,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 365,
-      "fb_skip_until": 1797480425
+      "fb_streak": 366,
+      "fb_skip_until": 1797484919
     },
     {
       "name": "BitComet",
@@ -2672,8 +2672,8 @@
       "download_url": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "download_url_with_params": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "downloads": [],
-      "size": 286154784,
-      "size_mb": 272.9,
+      "size": 283336336,
+      "size_mb": 270.2,
       "last_modified": "2026-12-16",
       "md5": "",
       "official_site": "https://www.ludashi.com/",
@@ -2931,7 +2931,7 @@
       "official_site": "https://www.revouninstaller.com/",
       "update_items": [],
       "detected_at": "2026-12-01 17:28",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
