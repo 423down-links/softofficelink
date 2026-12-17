@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T03:21:33.587708+00:00",
+  "updated_at": "2026-12-17T03:51:37.622179+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797477666773&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797479465673&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797477666614&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797479463369&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -124,7 +124,7 @@
       "official_site": "https://www.yy.com/web/pcyy_download/",
       "update_items": [],
       "detected_at": "2026-11-18 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798082458&P2=404&P3=2&P4=V5CTXPOuIxbi%2bfZK5Cb%2frfOEYHC0NNopNGJtSgtDJ9JwTCF46mQ7DIv1rHwbsiW1DBVxHsTahyCboBNkNKr4LQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798082458&P2=404&P3=2&P4=V5CTXPOuIxbi%2bfZK5Cb%2frfOEYHC0NNopNGJtSgtDJ9JwTCF46mQ7DIv1rHwbsiW1DBVxHsTahyCboBNkNKr4LQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798084252&P2=404&P3=2&P4=AurZNdXoM7UtkRmrGO0VU%2fc0uRoAJNKqUsO5mt0wuLCVGSaYjP8es9Lv2BE2BfMZoGO8It3hJX%2fhNSD3aV7Lgg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798084252&P2=404&P3=2&P4=AurZNdXoM7UtkRmrGO0VU%2fc0uRoAJNKqUsO5mt0wuLCVGSaYjP8es9Lv2BE2BfMZoGO8It3hJX%2fhNSD3aV7Lgg%3d%3d",
       "downloads": [],
       "size": 287552848,
       "size_mb": 274.2,
