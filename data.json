@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T00:22:01.147117+00:00",
+  "updated_at": "2026-12-18T00:27:53.516504+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797553278470&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797553627469&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797553276908&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797553627527&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -239,17 +239,17 @@
       "icon": "E",
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
-      "version": "159.0.4402.55",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798158068&P2=404&P3=2&P4=ISZdG0NfKK8BZRMQNvWe7xTbVdUjHNAsHsGYHa4SfFBKGw1YfbnzuMtOh7sDeurLAubJl3VuxpR7cAxrCL65gw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6f5548fb-7fd9-442e-91e9-7b7148596737?P1=1798158068&P2=404&P3=2&P4=ISZdG0NfKK8BZRMQNvWe7xTbVdUjHNAsHsGYHa4SfFBKGw1YfbnzuMtOh7sDeurLAubJl3VuxpR7cAxrCL65gw%3d%3d",
+      "version": "159.0.4402.70",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798158419&P2=404&P3=2&P4=ZNUeNNAMtq9Zkgo5PhShK8gMb5gg3lDIrFByZTP%2baomTYewSawbA8qnMNWk9dAjx9sH1joyw1yK9QDeEdI1BJg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798158419&P2=404&P3=2&P4=ZNUeNNAMtq9Zkgo5PhShK8gMb5gg3lDIrFByZTP%2baomTYewSawbA8qnMNWk9dAjx9sH1joyw1yK9QDeEdI1BJg%3d%3d",
       "downloads": [],
-      "size": 287552848,
-      "size_mb": 274.2,
-      "last_modified": "2026-12-11",
+      "size": 287372664,
+      "size_mb": 274.1,
+      "last_modified": "2026-12-18",
       "md5": "",
       "official_site": "https://github.com/Bush2021/edge_installer",
       "update_items": [],
-      "detected_at": "2026-12-11 06:51",
+      "detected_at": "2026-12-18 08:26",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -536,7 +536,7 @@
       "official_site": "https://www.havysoft.cl/descargar.html",
       "update_items": [],
       "detected_at": "2026-12-09 07:05",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -1145,8 +1145,8 @@
       "official_site": "https://tracker-software.com/product/pdf-xchange-editor/history",
       "update_items": [],
       "detected_at": "2026-11-10 11:21",
-      "fb_streak": 377,
-      "fb_skip_until": 1797553317
+      "fb_streak": 378,
+      "fb_skip_until": 1797557273
     },
     {
       "name": "PDF-XChange Pro",
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 427,
-      "fb_skip_until": 1797553317
+      "fb_streak": 428,
+      "fb_skip_until": 1797557273
     },
     {
       "name": "AnyDesk",
@@ -2507,8 +2507,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 381,
-      "fb_skip_until": 1797553317
+      "fb_streak": 382,
+      "fb_skip_until": 1797557273
     },
     {
       "name": "BitComet",
