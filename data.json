@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T09:22:18.614060+00:00",
+  "updated_at": "2026-12-18T09:42:40.379406+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -3015,6 +3015,27 @@
       "official_site": "https://www.aiseesoft.com/video-converter-ultimate/",
       "update_items": [],
       "detected_at": "2026-12-15 15:17",
+      "fb_streak": 0,
+      "fb_skip_until": 0
+    },
+    {
+      "name": "Maxon Cinema 4D",
+      "name_cn": "Maxon Cinema 4D",
+      "alias": "C4D Cinema4D 三维动画",
+      "icon": "C4D",
+      "icon_color": "linear-gradient(135deg, #16213e, #4a4e69)",
+      "category": "三维动画",
+      "version": "2027.1.1",
+      "download_url": "https://mx-app-blob-prod.maxon.net/mx-package-production/installer/windows/maxon/cinema4d/releases/2027.1.1/Cinema4D_2027_2027.1.1_Win.exe",
+      "download_url_with_params": "https://mx-app-blob-prod.maxon.net/mx-package-production/installer/windows/maxon/cinema4d/releases/2027.1.1/Cinema4D_2027_2027.1.1_Win.exe",
+      "downloads": [],
+      "size": 1318997728,
+      "size_mb": 1257.9,
+      "last_modified": "2026-12-09",
+      "md5": "",
+      "official_site": "https://support.maxon.net/hc/en-us/sections/4405723907986-Cinema-4D",
+      "update_items": [],
+      "detected_at": "2026-12-18 17:42",
       "fb_streak": 0,
       "fb_skip_until": 0
     },

@@ -2808,6 +2808,32 @@ PRODUCTS = [
         'official_site': 'https://www.aiseesoft.com/video-converter-ultimate/',
     },
     {
+        'name': 'Maxon Cinema 4D',
+        'name_cn': 'Maxon Cinema 4D',
+        'alias': 'C4D Cinema4D 三维动画',
+        'icon': 'C4D',
+        'icon_color': 'linear-gradient(135deg, #16213e, #4a4e69)',
+        'category': '三维动画',
+        # 版本/发布日锚点：Maxon 支持中心 Zendesk API（网页 Cloudflare 403、
+        # API 匿名可读）；文章标题即「Cinema 4D 2027.1.1 - December 9, 2026」，
+        # 版本 + 官方发布日一次拿齐（发布日明示 → date_authority=detector 直通，
+        # 不被检测日抬高）。CDN 递增扫描当兜底：补丁走 2027.1.x、
+        # 功能版进位 2027.2.0、跨年 next_major 2028.0.0。
+        # 直链文件名带年份前缀（Cinema4D_2027_…），用 {major} 随大版本自动换年。
+        'detect_type': 'increment',
+        'base_version': '2027.1.1',
+        'url_pattern': 'https://mx-app-blob-prod.maxon.net/mx-package-production/installer/windows/maxon/cinema4d/releases/{ver}/Cinema4D_{major}_{ver}_Win.exe',
+        'check_url': 'https://support.maxon.net/api/v2/help_center/en-us/sections/4405723907986/articles.json?per_page=30',
+        'version_regex': r'"title":\s*"Cinema 4D (\d+\.\d+(?:\.\d+)?)',
+        'date_regex': r'"title":\s*"Cinema 4D \d+\.\d+(?:\.\d+)? - ([A-Z][a-z]+ \d{1,2}, \d{4})',
+        'date_authority': 'detector',
+        'version': '2027.1.1',
+        'date': '2026-12-09',
+        'skip_md5': True,
+        'download_url': 'https://mx-app-blob-prod.maxon.net/mx-package-production/installer/windows/maxon/cinema4d/releases/2027.1.1/Cinema4D_2027_2027.1.1_Win.exe',
+        'official_site': 'https://support.maxon.net/hc/en-us/sections/4405723907986-Cinema-4D',
+    },
+    {
         'name': 'OCCT',
         'name_cn': 'OCCT',
         'icon': 'OC',
