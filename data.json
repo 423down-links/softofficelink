@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:06:28.944665+00:00",
+  "updated_at": "2026-12-18T16:23:46.350958+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797609093633&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797610888839&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797609096439&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797610890510&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-15 21:21",
-      "fb_streak": 9,
-      "fb_skip_until": 1797610123
+      "fb_streak": 10,
+      "fb_skip_until": 1797614626
     },
     {
       "name": "WeChat",
@@ -71,17 +71,17 @@
       "icon": "微",
       "icon_color": "linear-gradient(135deg, #07c160, #10ad56)",
       "category": "社交沟通",
-      "version": "4.2.1.56",
+      "version": "4.2.1.57",
       "download_url": "https://dldir1v6.qq.com/weixin/Universal/Windows/WeChatWin_4.2.1.exe",
       "download_url_with_params": "https://dldir1v6.qq.com/weixin/Universal/Windows/WeChatWin_4.2.1.exe",
       "downloads": [],
-      "size": 259067264,
+      "size": 259076048,
       "size_mb": 247.1,
-      "last_modified": "2026-12-17",
+      "last_modified": "2026-12-19",
       "md5": "",
       "official_site": "https://pc.weixin.qq.com/",
       "update_items": [],
-      "detected_at": "2026-12-17 16:21",
+      "detected_at": "2026-12-19 00:21",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.70",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798214761&P2=404&P3=2&P4=bPvidVM0CTQS21E%2fgEqNA1UWHdM81rr820Km2Nq%2fMJQMcRu3t7AH9pyznRwwfqjf9K6OzgeKGrTZirRGtn0MtA%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798214761&P2=404&P3=2&P4=bPvidVM0CTQS21E%2fgEqNA1UWHdM81rr820Km2Nq%2fMJQMcRu3t7AH9pyznRwwfqjf9K6OzgeKGrTZirRGtn0MtA%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798215677&P2=404&P3=2&P4=DtBMvK1s2fYq2fCJLf6szfubTh6Qf6hxWUnqy4cokSETVxBgLsCp4zHU0hWLMZC17FnAYJE%2bRr9D0kgkjUPS6A%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798215677&P2=404&P3=2&P4=DtBMvK1s2fYq2fCJLf6szfubTh6Qf6hxWUnqy4cokSETVxBgLsCp4zHU0hWLMZC17FnAYJE%2bRr9D0kgkjUPS6A%3d%3d",
       "downloads": [],
       "size": 287372664,
       "size_mb": 274.1,
@@ -334,7 +334,7 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
