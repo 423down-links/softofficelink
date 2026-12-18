@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T14:51:52.429864+00:00",
+  "updated_at": "2026-12-18T15:08:43.043685+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-15 21:21",
-      "fb_streak": 8,
-      "fb_skip_until": 1797605612
+      "fb_streak": 9,
+      "fb_skip_until": 1797610123
     },
     {
       "name": "WeChat",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.70",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798210258&P2=404&P3=2&P4=QakzX340vm52bczLZ0MvpVVRruwIqSGd5tYvr7yyl9f8YL6Tc3fN27UbFLFx4RmrepQDd9%2bXCbeydr65Pd4dxg%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798210258&P2=404&P3=2&P4=QakzX340vm52bczLZ0MvpVVRruwIqSGd5tYvr7yyl9f8YL6Tc3fN27UbFLFx4RmrepQDd9%2bXCbeydr65Pd4dxg%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798211174&P2=404&P3=2&P4=lt1w9dLX%2bRcan2%2fF11yAjXuowIc8CUUw7d0nOcgW38yWDFee5htDr7%2fdxr2uAnI8wzHN4cMybNHqORodkv2PRw%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798211174&P2=404&P3=2&P4=lt1w9dLX%2bRcan2%2fF11yAjXuowIc8CUUw7d0nOcgW38yWDFee5htDr7%2fdxr2uAnI8wzHN4cMybNHqORodkv2PRw%3d%3d",
       "downloads": [],
       "size": 287372664,
       "size_mb": 274.1,
