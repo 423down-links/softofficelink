@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T00:27:53.516504+00:00",
+  "updated_at": "2026-12-18T00:51:40.927383+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797553627469&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797555061279&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797553627527&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797555061437&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.70",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798158419&P2=404&P3=2&P4=ZNUeNNAMtq9Zkgo5PhShK8gMb5gg3lDIrFByZTP%2baomTYewSawbA8qnMNWk9dAjx9sH1joyw1yK9QDeEdI1BJg%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798158419&P2=404&P3=2&P4=ZNUeNNAMtq9Zkgo5PhShK8gMb5gg3lDIrFByZTP%2baomTYewSawbA8qnMNWk9dAjx9sH1joyw1yK9QDeEdI1BJg%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798159851&P2=404&P3=2&P4=DkQ0jnutD%2fv%2fI7sGC4bnQnmdXn9%2budVRBrfXXzdb6MqcynMSv%2b8AGky5rMCRPWqruGe1mbu0VHOzoJu8jVNg8Q%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798159851&P2=404&P3=2&P4=DkQ0jnutD%2fv%2fI7sGC4bnQnmdXn9%2budVRBrfXXzdb6MqcynMSv%2b8AGky5rMCRPWqruGe1mbu0VHOzoJu8jVNg8Q%3d%3d",
       "downloads": [],
       "size": 287372664,
       "size_mb": 274.1,
@@ -260,17 +260,17 @@
       "icon": "WV2",
       "icon_color": "linear-gradient(135deg, #0078d4, #50e6ff)",
       "category": "系统组件",
-      "version": "159.0.4402.55",
+      "version": "159.0.4402.70",
       "download_url": "https://go.microsoft.com/fwlink/?linkid=2124701",
       "download_url_with_params": "https://go.microsoft.com/fwlink/?linkid=2124701",
       "downloads": [],
-      "size": 295406344,
-      "size_mb": 281.7,
-      "last_modified": "2026-12-11",
+      "size": 295219424,
+      "size_mb": 281.5,
+      "last_modified": "2026-12-18",
       "md5": "",
       "official_site": "https://developer.microsoft.com/zh-cn/microsoft-edge/webview2/",
       "update_items": [],
-      "detected_at": "2026-12-11 06:51",
+      "detected_at": "2026-12-18 08:50",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -536,7 +536,7 @@
       "official_site": "https://www.havysoft.cl/descargar.html",
       "update_items": [],
       "detected_at": "2026-12-09 07:05",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
