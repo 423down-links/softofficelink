@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T20:51:48.087818+00:00",
+  "updated_at": "2026-12-18T21:06:41.589255+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.72",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798231867&P2=404&P3=2&P4=OwK7ZyLITMGxTXNpxuUKNGcRlyjAyhkRHtvgR1Vtz1PFDwr54qmddYZ4PyOVXq4eEwiktALDbuk6OwnYfJ5V3Q%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798231867&P2=404&P3=2&P4=OwK7ZyLITMGxTXNpxuUKNGcRlyjAyhkRHtvgR1Vtz1PFDwr54qmddYZ4PyOVXq4eEwiktALDbuk6OwnYfJ5V3Q%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798232780&P2=404&P3=2&P4=loG%2bdSDYgiK8Ijw9888lnMf%2fcgdpiHDRDbCXRZ8s1QOIX75zx9gevF3bYME1tk%2fB76rlmZyFY3I34XXDJHhYqQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798232780&P2=404&P3=2&P4=loG%2bdSDYgiK8Ijw9888lnMf%2fcgdpiHDRDbCXRZ8s1QOIX75zx9gevF3bYME1tk%2fB76rlmZyFY3I34XXDJHhYqQ%3d%3d",
       "downloads": [],
       "size": 287281488,
       "size_mb": 274.0,
@@ -2815,8 +2815,8 @@
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
-      "size": 42781900,
-      "size_mb": 40.8,
+      "size": 35613736,
+      "size_mb": 34.0,
       "last_modified": "2026-12-11",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
