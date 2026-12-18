@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T13:53:32.355797+00:00",
+  "updated_at": "2026-12-18T14:07:12.582858+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.70",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798206662&P2=404&P3=2&P4=nlmDGq6QFTow%2bRdCAV5otr2zM9fg%2bxnmKU1DHLUQvjqix5U%2b3qjGk9KciQUQx2MVZ8PaKCTmTO5nr08zXAqzwQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798206662&P2=404&P3=2&P4=nlmDGq6QFTow%2bRdCAV5otr2zM9fg%2bxnmKU1DHLUQvjqix5U%2b3qjGk9KciQUQx2MVZ8PaKCTmTO5nr08zXAqzwQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798207565&P2=404&P3=2&P4=cdF2ilZKZYfUsnBJYIimm1OtZAL1XT9WYc0nz9XG%2bD4tOBDC%2f65okqkmhl1ycsV2abiw7zrubYmZPMdTtt%2bwLw%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798207565&P2=404&P3=2&P4=cdF2ilZKZYfUsnBJYIimm1OtZAL1XT9WYc0nz9XG%2bD4tOBDC%2f65okqkmhl1ycsV2abiw7zrubYmZPMdTtt%2bwLw%3d%3d",
       "downloads": [],
       "size": 287372664,
       "size_mb": 274.1,
@@ -1103,7 +1103,7 @@
       "official_site": "https://goldwave.ca/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -2011,11 +2011,15 @@
       "official_site": "https://w18.monkrus.ws/",
       "update_items": [
         {
+          "title": "Adobe Premiere Elements 2027 (v27.1) Multilingual",
+          "url": "https://w18.monkrus.ws/2026/12/adobe-premiere-elements-2027-v271.html"
+        },
+        {
           "title": "Adobe Photoshop Elements 2027 (v27.1) Multilingual",
           "url": "https://w18.monkrus.ws/2026/12/adobe-photoshop-elements-2027-v271.html"
         }
       ],
-      "detected_at": "2026-12-18 21:06",
+      "detected_at": "2026-12-18 22:06",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -2664,8 +2668,8 @@
       "download_url": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "download_url_with_params": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "downloads": [],
-      "size": 286154784,
-      "size_mb": 272.9,
+      "size": 283336336,
+      "size_mb": 270.2,
       "last_modified": "2026-12-16",
       "md5": "",
       "official_site": "https://www.ludashi.com/",
@@ -2734,7 +2738,7 @@
       "official_site": "https://sweetscape.com/download/",
       "update_items": [],
       "detected_at": "2026-12-09 02:05",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -2811,8 +2815,8 @@
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
-      "size": 35613736,
-      "size_mb": 34.0,
+      "size": 42781900,
+      "size_mb": 40.8,
       "last_modified": "2026-12-11",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
