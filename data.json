@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:51:56.124405+00:00",
+  "updated_at": "2026-12-18T13:00:13.063500+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -3057,6 +3057,27 @@
       "official_site": "https://fastcopy.jp/help/fastcopy_eng.htm#history",
       "update_items": [],
       "detected_at": "2026-12-18 17:51",
+      "fb_streak": 0,
+      "fb_skip_until": 0
+    },
+    {
+      "name": "innounp",
+      "name_cn": "innounp",
+      "alias": "Inno Setup 解包 InnoUnpacker innounp-2",
+      "icon": "IU",
+      "icon_color": "linear-gradient(135deg, #6c5ce7, #a29bfe)",
+      "category": "系统工具",
+      "version": "2.72.0",
+      "download_url": "https://github.com/jrathlev/InnoUnpacker-Windows-GUI/raw/master/innounp-2/bin/innounp-2.zip",
+      "download_url_with_params": "https://github.com/jrathlev/InnoUnpacker-Windows-GUI/raw/master/innounp-2/bin/innounp-2.zip",
+      "downloads": [],
+      "size": 661354,
+      "size_mb": 0.6,
+      "last_modified": "2026-11-29",
+      "md5": "",
+      "official_site": "https://github.com/jrathlev/InnoUnpacker-Windows-GUI/tree/master/innounp-2/bin",
+      "update_items": [],
+      "detected_at": "2026-12-18 21:00",
       "fb_streak": 0,
       "fb_skip_until": 0
     },

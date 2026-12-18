@@ -2861,6 +2861,33 @@ PRODUCTS = [
         'official_site': 'https://fastcopy.jp/help/fastcopy_eng.htm#history',
     },
     {
+        'name': 'innounp',
+        'name_cn': 'innounp',
+        'alias': 'Inno Setup 解包 InnoUnpacker innounp-2',
+        'icon': 'IU',
+        'icon_color': 'linear-gradient(135deg, #6c5ce7, #a29bfe)',
+        'category': '系统工具',
+        # Inno Setup 解包器（命令行）。包是固定名 innounp-2.zip 原地换包，
+        # 版本不在文件名/URL 里；仓库 commits 信息有拼写噪声（"Uodate to 2.72.0"
+        # / "Update innounp-2.zip" 无版本）不可当源。
+        # 版本+发布日锚点 = 仓库 docs/innounp-cl.txt 首条（"2.72.0 (2026-11-29)"，
+        # 同源同条防错配；锚定行首+日期括号，正文里 "IS up to 7.2.0" 之类不误配），
+        # 官方明示发布日 → date_authority=detector 直通。
+        # 下载用 raw 直链（用户给的 blob 链是预览页，不能直接下载）。
+        'detect_type': 'scrape',
+        'check_url': 'https://raw.githubusercontent.com/jrathlev/InnoUnpacker-Windows-GUI/master/innounp-2/docs/innounp-cl.txt',
+        'version_regex': r'(?m)^(\d+\.\d+(?:\.\d+)?)\s+\(\d{4}-\d{2}-\d{2}\)',
+        'date_regex': r'(?m)^\d+\.\d+(?:\.\d+)?\s+\((\d{4}-\d{2}-\d{2})\)',
+        'prefer_scraped_version': True,
+        'prefer_scraped_date': True,
+        'date_authority': 'detector',
+        'version': '2.72.0',
+        'date': '2026-11-29',
+        'skip_md5': True,
+        'download_url': 'https://github.com/jrathlev/InnoUnpacker-Windows-GUI/raw/master/innounp-2/bin/innounp-2.zip',
+        'official_site': 'https://github.com/jrathlev/InnoUnpacker-Windows-GUI/tree/master/innounp-2/bin',
+    },
+    {
         'name': 'OCCT',
         'name_cn': 'OCCT',
         'icon': 'OC',
