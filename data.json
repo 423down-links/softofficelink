@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T13:07:43.247989+00:00",
+  "updated_at": "2026-12-18T13:15:02.180252+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -3070,6 +3070,27 @@
       "official_site": "https://github.com/jrathlev/InnoUnpacker-Windows-GUI/tree/master/innounp-2/bin",
       "update_items": [],
       "detected_at": "2026-12-18 21:00",
+      "fb_streak": 0,
+      "fb_skip_until": 0
+    },
+    {
+      "name": "VMware Workstation Pro",
+      "name_cn": "VMware Workstation Pro",
+      "alias": "VMware 虚拟机 Workstation Pro 26H2",
+      "icon": "VM",
+      "icon_color": "linear-gradient(135deg, #607d8b, #90a4ae)",
+      "category": "虚拟机",
+      "version": "26H2 Build 25993741",
+      "download_url": "https://cf.comss.org/download/VMware-Workstation-Full-26H2-25993741.exe",
+      "download_url_with_params": "https://cf.comss.org/download/VMware-Workstation-Full-26H2-25993741.exe",
+      "downloads": [],
+      "size": 279730976,
+      "size_mb": 266.8,
+      "last_modified": "2026-12-17",
+      "md5": "",
+      "official_site": "https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/workstation-pro/26H2/release-notes.html",
+      "update_items": [],
+      "detected_at": "2026-12-18 21:15",
       "fb_streak": 0,
       "fb_skip_until": 0
     },

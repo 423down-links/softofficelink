@@ -2888,6 +2888,38 @@ PRODUCTS = [
         'official_site': 'https://github.com/jrathlev/InnoUnpacker-Windows-GUI/tree/master/innounp-2/bin',
     },
     {
+        'name': 'VMware Workstation Pro',
+        'name_cn': 'VMware Workstation Pro',
+        'alias': 'VMware 虚拟机 Workstation Pro 26H2',
+        'icon': 'VM',
+        'icon_color': 'linear-gradient(135deg, #607d8b, #90a4ae)',
+        'category': '虚拟机',
+        # 版本+发布日+build 三合一权威源 = techdocs 版本行
+        # （"VMware Workstation Pro 26H2 | 17 DEC 2026 | Build 25993741"）。
+        # 两组捕获按 Build 分支拼中间值 26H2.0.25993741，version_format=idm_build
+        # 转回展示口径「26H2 Build 25993741」（用户口径；包内 PE 是内部口径 26.5.0 不用）。
+        # 直链按 {major}-{build} 拼 comss CDN 文件名（comss.ru 主站抓不了、
+        # cf.comss.org CDN 通）；26H1u1 这类补丁形态版本行更新后自动跟。
+        # ⚠️ 已知边界：跨半年度大版本（26H2→26H3）techdocs 子页换 URL 段，
+        # 届时探测自动回退旧数据（安全停住），人工把 check_url 换成新版段即可
+        # （约半年一次；26H1→26H2 就是这么跟过来的）。
+        'detect_type': 'scrape',
+        'check_url': 'https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/workstation-pro/26H2/release-notes/vmware-workstation-pro-26h2-release-notes.html',
+        'version_regex': r'VMware Workstation Pro ([\w.]+)\s*\|[^|]*\|\s*Build\s*(\d+)',
+        'date_regex': r'VMware Workstation Pro [\w.]+\s*\|\s*([^|]+?)\s*\|',
+        'prefer_scraped_version': True,
+        'version_authority': 'page',
+        'prefer_scraped_date': True,
+        'date_authority': 'detector',
+        'version_format': 'idm_build',
+        'url_pattern': 'https://cf.comss.org/download/VMware-Workstation-Full-{major}-{build}.exe',
+        'version': '26H2.0.25993741',
+        'date': '2026-12-17',
+        'skip_md5': True,
+        'download_url': 'https://cf.comss.org/download/VMware-Workstation-Full-26H2-25993741.exe',
+        'official_site': 'https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/workstation-pro/26H2/release-notes.html',
+    },
+    {
         'name': 'OCCT',
         'name_cn': 'OCCT',
         'icon': 'OC',
@@ -7558,7 +7590,10 @@ def detect_scrape(product):
             ver_us=version.replace('.', '_'), year=_year,
             major=_vp[0], major_minor='.'.join(_vp[:2]),
             major_minor_underscore='_'.join(_vp[:2]),
-            major3='.'.join(_vp[:3]), major3_nodot=''.join(_vp[:3]))
+            major3='.'.join(_vp[:3]), major3_nodot=''.join(_vp[:3]),
+            # {build}：第3段独立占位（VMware '26H2.0.25993741' 拼
+            # …-26H2-25993741.exe 这种「版本段-build」文件名）
+            build=(_vp[2] if len(_vp) > 2 else ''))
         print(f"  动态构造URL: {url}")
     else:
         url = scraped_download_url or product['download_url']
@@ -9452,6 +9487,9 @@ def find_latest(product):
         parts = display_version.split('.')
         if len(parts) >= 4:
             display_version = f"{parts[0]}.{parts[1]} Build {parts[3]}"
+        elif len(parts) == 3 and parts[1] == '0':
+            # 版本主体无点的形态（VMware '26H2.0.25993741' -> '26H2 Build 25993741'）
+            display_version = f"{parts[0]} Build {parts[2]}"
 
     # 日期处理：优先使用检测到的日期，为空时用配置的固定日期兜底
     if not date:
