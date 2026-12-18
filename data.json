@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:53:36.291715+00:00",
+  "updated_at": "2026-12-18T08:01:19.552633+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -2160,17 +2160,17 @@
       "icon": "AI",
       "icon_color": "linear-gradient(135deg, #3498db, #2980b9)",
       "category": "开发工具",
-      "version": "24.2.1",
-      "download_url": "https://www.advancedinstaller.com/downloads/24.2.1/advinst.msi",
-      "download_url_with_params": "https://www.advancedinstaller.com/downloads/24.2.1/advinst.msi",
+      "version": "24.3",
+      "download_url": "https://www.advancedinstaller.com/downloads/24.3/advinst.msi",
+      "download_url_with_params": "https://www.advancedinstaller.com/downloads/24.3/advinst.msi",
       "downloads": [],
-      "size": 316870656,
-      "size_mb": 302.2,
-      "last_modified": "2026-11-13",
+      "size": 325790208,
+      "size_mb": 310.7,
+      "last_modified": "2026-12-17",
       "md5": "",
       "official_site": "https://www.advancedinstaller.com/",
       "update_items": [],
-      "detected_at": "2026-11-17 14:32",
+      "detected_at": "2026-12-18 16:00",
       "fb_streak": 0,
       "fb_skip_until": 0
     },

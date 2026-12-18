@@ -1919,9 +1919,15 @@ PRODUCTS = [
         # 探测方式：版本路径 {major.minor}/advinst.msi 递增探测（如 24.1 -> 24.2 -> ... -> 25.0）。
         # 注意：前端下载地址恒定 302 到 storage.advancedupdater.cloud，需跟随重定向判存在性
         # （check_url 默认跟随重定向，不存在的版本最终返回 404）。
+        # ⚠️ 停更根因（2026-12 排查）：官方目录两段/三段形态并存——24.2.1 是补丁三段、
+        # 24.3 是正式两段；从三段起点进位只生成 24.3.0（实测 404），永远够不到 24.3。
+        # 已在进位/跨大版本探测补段数形态变体（x.y.0 ↔ x.y）。
+        # 官网全站 403 反爬抓不了页面，winget 索引当版本锚点（与官方发版同步），
+        # CDN 递增扫描当兜底。
         'detect_type': 'increment',
         'base_version': '24.2',
         'url_pattern': 'https://www.advancedinstaller.com/downloads/{ver}/advinst.msi',
+        'winget_id': 'Caphyon.AdvancedInstaller',
         # 官方除 24.2/ 外还发 24.2.1/ 这类补丁目录，只探两段永远看不到补丁
         'patch_probe': True,
         'max_patch': 9,
@@ -3690,10 +3696,14 @@ def detect_increment(product):
     def _probe_next_major(cur_v):
         """进位段全 404 后，补探一次跨大版本跳板（26.2.5 → 27.0.0）。"""
         mjv = next_major_version(cur_v)
-        if _ver_tuple(mjv) <= _ver_tuple(latest):
-            return None
-        _u, ok, s, d = get_version_url(mjv)
-        return (mjv, s, d) if ok else None
+        # 变体：段数形态（27.0.0 ↔ 27.0），官方大版本目录两段/三段并存
+        for cand in (mjv, mjv[:-2] if mjv.endswith('.0') else mjv + '.0'):
+            if _ver_tuple(cand) <= _ver_tuple(latest):
+                continue
+            _u, ok, s, d = get_version_url(cand)
+            if ok:
+                return (cand, s, d)
+        return None
 
     _loop_iters = 0 if (_train_done or _adobe_done) else MAX_INCREMENT * (MAX_CARRY + 1)
     for _ in range(_loop_iters):
@@ -3715,6 +3725,10 @@ def detect_increment(product):
                 # 也能覆盖跨多个小版本的跳版（26.2.9 -> 26.4.0）。
                 if carry_count < MAX_CARRY:
                     cands = [carry_version_n(current, k) for k in range(1, MAX_CARRY + 1)]
+                    # 补段数形态变体（x.y.0 ↔ x.y）：官方目录两段/三段并存
+                    # （Advanced Installer 24.2.1 补丁三段、24.3 正式两段），
+                    # 从三段起点进位只生成 24.3.0 会永远 404（版本停更根因）。
+                    cands += [c[:-2] if c.endswith('.0') else c + '.0' for c in cands]
                     carry_count = MAX_CARRY
                     print(f"  🔄 连续{MAX_SKIP}个404，并发进位探测: {', '.join(cands)}")
                     with ThreadPoolExecutor(max_workers=len(cands)) as _ex:
