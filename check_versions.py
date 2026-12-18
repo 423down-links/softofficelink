@@ -2834,6 +2834,33 @@ PRODUCTS = [
         'official_site': 'https://support.maxon.net/hc/en-us/sections/4405723907986-Cinema-4D',
     },
     {
+        'name': 'FastCopy Pro',
+        'name_cn': 'FastCopy Pro',
+        'alias': 'FastCopy 文件复制 高速复制',
+        'icon': 'FC',
+        'icon_color': 'linear-gradient(135deg, #2980b9, #6dd5fa)',
+        'category': '文件管理',
+        # 版本+发布日锚点 = 帮助页标题行（"FastCopy ver5.12.1 2026/12/17"，
+        # 同源同条天然防错配），官方明示发布日 → date_authority=detector 直通。
+        # 直链按版本拼 archive/FastCopy{ver}_installer.exe（302 到 GitHub 发行库，
+        # check_url_follow 跟随判存在+体积）；用户给的 5.11.3 链是旧版链接，
+        # 5.12.1 实测存在、同规律。winget 兜底（FastCopy.FastCopy 与官网同步）。
+        'detect_type': 'scrape',
+        'check_url': 'https://fastcopy.jp/help/fastcopy_eng.htm',
+        'version_regex': r'FastCopy ver(\d+\.\d+(?:\.\d+)?)',
+        'date_regex': r'FastCopy ver[\d.]+ (\d{4}/\d{2}/\d{2})',
+        'prefer_scraped_version': True,
+        'prefer_scraped_date': True,
+        'date_authority': 'detector',
+        'winget_id': 'FastCopy.FastCopy',
+        'url_pattern': 'https://fastcopy.jp/archive/FastCopy{ver}_installer.exe',
+        'version': '5.12.1',
+        'date': '2026-12-17',
+        'skip_md5': True,
+        'download_url': 'https://fastcopy.jp/archive/FastCopy5.12.1_installer.exe',
+        'official_site': 'https://fastcopy.jp/help/fastcopy_eng.htm#history',
+    },
+    {
         'name': 'OCCT',
         'name_cn': 'OCCT',
         'icon': 'OC',

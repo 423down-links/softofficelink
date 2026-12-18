@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T09:42:40.379406+00:00",
+  "updated_at": "2026-12-18T09:51:57.336347+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -3036,6 +3036,27 @@
       "official_site": "https://support.maxon.net/hc/en-us/sections/4405723907986-Cinema-4D",
       "update_items": [],
       "detected_at": "2026-12-18 17:42",
+      "fb_streak": 0,
+      "fb_skip_until": 0
+    },
+    {
+      "name": "FastCopy Pro",
+      "name_cn": "FastCopy Pro",
+      "alias": "FastCopy 文件复制 高速复制",
+      "icon": "FC",
+      "icon_color": "linear-gradient(135deg, #2980b9, #6dd5fa)",
+      "category": "文件管理",
+      "version": "5.12.1",
+      "download_url": "https://fastcopy.jp/archive/FastCopy5.12.1_installer.exe",
+      "download_url_with_params": "https://fastcopy.jp/archive/FastCopy5.12.1_installer.exe",
+      "downloads": [],
+      "size": 5218640,
+      "size_mb": 5.0,
+      "last_modified": "2026-12-17",
+      "md5": "",
+      "official_site": "https://fastcopy.jp/help/fastcopy_eng.htm#history",
+      "update_items": [],
+      "detected_at": "2026-12-18 17:51",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
