@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T13:22:05.520980+00:00",
+  "updated_at": "2026-12-18T13:53:32.355797+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797600076103&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797601886315&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797600077993&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797601880178&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-15 21:21",
-      "fb_streak": 7,
-      "fb_skip_until": 1797600811
+      "fb_streak": 8,
+      "fb_skip_until": 1797605612
     },
     {
       "name": "WeChat",
@@ -124,7 +124,7 @@
       "official_site": "https://www.yy.com/web/pcyy_download/",
       "update_items": [],
       "detected_at": "2026-11-18 10:20",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.70",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798204866&P2=404&P3=2&P4=O9eo%2fFzxnEbAm4avx5peTVmG7oVsIXYaldOwizxLqJ5p7yvj4exBbBOuHz9lRZV2AGtD%2bqTGiFejb2pmLIggdQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798204866&P2=404&P3=2&P4=O9eo%2fFzxnEbAm4avx5peTVmG7oVsIXYaldOwizxLqJ5p7yvj4exBbBOuHz9lRZV2AGtD%2bqTGiFejb2pmLIggdQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798206662&P2=404&P3=2&P4=nlmDGq6QFTow%2bRdCAV5otr2zM9fg%2bxnmKU1DHLUQvjqix5U%2b3qjGk9KciQUQx2MVZ8PaKCTmTO5nr08zXAqzwQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798206662&P2=404&P3=2&P4=nlmDGq6QFTow%2bRdCAV5otr2zM9fg%2bxnmKU1DHLUQvjqix5U%2b3qjGk9KciQUQx2MVZ8PaKCTmTO5nr08zXAqzwQ%3d%3d",
       "downloads": [],
       "size": 287372664,
       "size_mb": 274.1,
@@ -334,7 +334,7 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -1145,8 +1145,8 @@
       "official_site": "https://tracker-software.com/product/pdf-xchange-editor/history",
       "update_items": [],
       "detected_at": "2026-11-10 11:21",
-      "fb_streak": 386,
-      "fb_skip_until": 1797600147
+      "fb_streak": 387,
+      "fb_skip_until": 1797605612
     },
     {
       "name": "PDF-XChange Pro",
@@ -1937,17 +1937,17 @@
       "icon": "BW",
       "icon_color": "linear-gradient(135deg, #9c27b0, #6a1b9a)",
       "category": "操作系统",
-      "version": "v2026.12.12",
-      "download_url": "https://www.wycad.com/1279.html",
-      "download_url_with_params": "https://www.wycad.com/1279.html",
+      "version": "v2026.12.13",
+      "download_url": "https://www.wycad.com/3114.html",
+      "download_url_with_params": "https://www.wycad.com/3114.html",
       "downloads": [],
       "size": 0,
       "size_mb": 0,
-      "last_modified": "2026-12-16",
+      "last_modified": "2026-12-18",
       "md5": "",
       "official_site": "https://www.wycad.com/windows",
       "update_items": [],
-      "detected_at": "2026-12-16 15:50",
+      "detected_at": "2026-12-18 21:51",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
