@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:52:16.023079+00:00",
+  "updated_at": "2026-12-18T11:06:57.396771+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.70",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798195862&P2=404&P3=2&P4=NZR3N5Ck0VOk4ATFItHQ4kAL4BWySI5JiOxGhaPfZvQRThFwPnffKU7wRxW0lYo7FZcj%2fVb81tOXdEOWUK8sGw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798195862&P2=404&P3=2&P4=NZR3N5Ck0VOk4ATFItHQ4kAL4BWySI5JiOxGhaPfZvQRThFwPnffKU7wRxW0lYo7FZcj%2fVb81tOXdEOWUK8sGw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798196792&P2=404&P3=2&P4=Z5L%2fGlNNHpoOY1ku5d4JnXrv4r82f6XQnsfOBtSg06OPyGJ4BOSnq2aff7D3vl6VKaUnykN3qMqK7%2biiguTzFQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798196792&P2=404&P3=2&P4=Z5L%2fGlNNHpoOY1ku5d4JnXrv4r82f6XQnsfOBtSg06OPyGJ4BOSnq2aff7D3vl6VKaUnykN3qMqK7%2biiguTzFQ%3d%3d",
       "downloads": [],
       "size": 287372664,
       "size_mb": 274.1,
@@ -861,17 +861,17 @@
       "icon": "PhD",
       "icon_color": "linear-gradient(135deg, #8e44ad, #3498db)",
       "category": "图像处理",
-      "version": "18.0.1126.0",
-      "download_url": "https://build.cyberlink.com/Retail/PhotoDirector/3D7WEF74WYLZ5/PhotoDirector_18.0.11.1126.1601_c0b8834d6_28_Essential_PTD261126-01.exe",
-      "download_url_with_params": "https://build.cyberlink.com/Retail/PhotoDirector/3D7WEF74WYLZ5/PhotoDirector_18.0.11.1126.1601_c0b8834d6_28_Essential_PTD261126-01.exe",
+      "version": "18.0.1218.0",
+      "download_url": "https://build.cyberlink.com/Retail/PhotoDirector/XQ9JNYQ8EWYCWSGI/PhotoDirector_18.0.11.1218.0840_bd75238ed0_31_Essential_PTD261210-01.exe",
+      "download_url_with_params": "https://build.cyberlink.com/Retail/PhotoDirector/XQ9JNYQ8EWYCWSGI/PhotoDirector_18.0.11.1218.0840_bd75238ed0_31_Essential_PTD261210-01.exe",
       "downloads": [],
-      "size": 704168928,
-      "size_mb": 671.5,
-      "last_modified": "2026-11-30",
-      "md5": "f6540c84ccf74fdbeca479fb71414c24",
+      "size": 704173848,
+      "size_mb": 671.6,
+      "last_modified": "2026-12-18",
+      "md5": "1254fa8c0351625629a363b6d255ef54",
       "official_site": "https://www.cyberlink.com/products/photodirector/features_en_US.html",
       "update_items": [],
-      "detected_at": "2026-11-30 10:05",
+      "detected_at": "2026-12-18 19:06",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -2276,7 +2276,7 @@
       "official_site": "https://crystalmark.info/en/software/crystaldiskinfo/",
       "update_items": [],
       "detected_at": "2026-11-16 13:23",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
