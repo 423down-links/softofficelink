@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:22:24.740790+00:00",
+  "updated_at": "2026-12-18T05:51:52.441111+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797571284737&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797573061910&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797571278912&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797573065059&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -124,7 +124,7 @@
       "official_site": "https://www.yy.com/web/pcyy_download/",
       "update_items": [],
       "detected_at": "2026-11-18 10:20",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.70",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798176068&P2=404&P3=2&P4=V0lgAJc3tFIydYoLspZYt%2bbDs8vpCenBgVrzFaIig%2fFWGG%2bMEuG6hlW3YMUlsX44lJgZxG4YeSQUPW8DzN2j2w%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798176068&P2=404&P3=2&P4=V0lgAJc3tFIydYoLspZYt%2bbDs8vpCenBgVrzFaIig%2fFWGG%2bMEuG6hlW3YMUlsX44lJgZxG4YeSQUPW8DzN2j2w%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798177853&P2=404&P3=2&P4=jJB3ZAnQWW1Sv3YI7DZJhVzbvgiva6JUZWFhuBl%2fPXBCdTj9IxFFoXL%2feS9rBdHkpydOI8GensshPmuljSqZkg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798177853&P2=404&P3=2&P4=jJB3ZAnQWW1Sv3YI7DZJhVzbvgiva6JUZWFhuBl%2fPXBCdTj9IxFFoXL%2feS9rBdHkpydOI8GensshPmuljSqZkg%3d%3d",
       "downloads": [],
       "size": 287372664,
       "size_mb": 274.1,
@@ -334,7 +334,7 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -536,8 +536,8 @@
       "official_site": "https://www.havysoft.cl/descargar.html",
       "update_items": [],
       "detected_at": "2026-12-09 07:05",
-      "fb_streak": 2,
-      "fb_skip_until": 1797571319
+      "fb_streak": 0,
+      "fb_skip_until": 0
     },
     {
       "name": "IObit Uninstaller",
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 431,
-      "fb_skip_until": 1797571370
+      "fb_streak": 432,
+      "fb_skip_until": 1797576712
     },
     {
       "name": "AnyDesk",
@@ -1638,7 +1638,7 @@
       "icon": "79",
       "icon_color": "linear-gradient(135deg, #e74c3c, #c0392b)",
       "category": "便携软件",
-      "version": "2026.12.16",
+      "version": "2026.12.18",
       "download_url": "https://disk.yandex.ru/d/D8xbOSd7XAUbug",
       "download_url_with_params": "https://disk.yandex.ru/d/D8xbOSd7XAUbug",
       "downloads": [],
@@ -1648,7 +1648,7 @@
       "md5": "",
       "official_site": "https://disk.yandex.ru/d/D8xbOSd7XAUbug",
       "update_items": [],
-      "detected_at": "2026-12-18 13:21",
+      "detected_at": "2026-12-18 13:50",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -2507,8 +2507,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 385,
-      "fb_skip_until": 1797571370
+      "fb_streak": 386,
+      "fb_skip_until": 1797576712
     },
     {
       "name": "BitComet",
