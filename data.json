@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T02:52:53.078164+00:00",
+  "updated_at": "2026-12-18T03:06:22.236160+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -187,8 +187,8 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 2,
-      "fb_skip_until": 1797562313
+      "fb_streak": 0,
+      "fb_skip_until": 0
     },
     {
       "name": "WinHex",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.70",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798167100&P2=404&P3=2&P4=H3a5do2%2b4vxo7ktp0uQg6gFDIeswwzFDJTGJJOrodnB6ytAR%2f5S1gCiNgAly03lkGaaOS0AG56%2fiVDeqEanf9Q%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798167100&P2=404&P3=2&P4=H3a5do2%2b4vxo7ktp0uQg6gFDIeswwzFDJTGJJOrodnB6ytAR%2f5S1gCiNgAly03lkGaaOS0AG56%2fiVDeqEanf9Q%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798167962&P2=404&P3=2&P4=DmyNxISV50t7eYyzm5tKr%2bXhWDbjLk0M0uGPQ0hmWC6rs1SSl7svSsjHi2jBpbcxcmRGFqr8d6ZMFWZ8N6us3Q%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798167962&P2=404&P3=2&P4=DmyNxISV50t7eYyzm5tKr%2bXhWDbjLk0M0uGPQ0hmWC6rs1SSl7svSsjHi2jBpbcxcmRGFqr8d6ZMFWZ8N6us3Q%3d%3d",
       "downloads": [],
       "size": 287372664,
       "size_mb": 274.1,
@@ -1103,7 +1103,7 @@
       "official_site": "https://goldwave.ca/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 429,
-      "fb_skip_until": 1797562320
+      "fb_streak": 430,
+      "fb_skip_until": 1797566782
     },
     {
       "name": "AnyDesk",
@@ -2339,7 +2339,7 @@
       "official_site": "https://www.bandisoft.com/bandizip/history/",
       "update_items": [],
       "detected_at": "2026-12-17 16:06",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -2507,8 +2507,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 383,
-      "fb_skip_until": 1797562320
+      "fb_streak": 384,
+      "fb_skip_until": 1797566782
     },
     {
       "name": "BitComet",
@@ -2672,14 +2672,14 @@
       "download_url": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "download_url_with_params": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "downloads": [],
-      "size": 283336336,
-      "size_mb": 270.2,
+      "size": 286154784,
+      "size_mb": 272.9,
       "last_modified": "2026-12-16",
       "md5": "",
       "official_site": "https://www.ludashi.com/",
       "update_items": [],
       "detected_at": "2026-12-16 21:06",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -2742,7 +2742,7 @@
       "official_site": "https://sweetscape.com/download/",
       "update_items": [],
       "detected_at": "2026-12-09 02:05",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -2819,8 +2819,8 @@
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
-      "size": 42781900,
-      "size_mb": 40.8,
+      "size": 35613736,
+      "size_mb": 34.0,
       "last_modified": "2026-12-11",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
