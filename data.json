@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T15:08:43.043685+00:00",
+  "updated_at": "2026-12-18T15:14:22.869223+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.70",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798211174&P2=404&P3=2&P4=lt1w9dLX%2bRcan2%2fF11yAjXuowIc8CUUw7d0nOcgW38yWDFee5htDr7%2fdxr2uAnI8wzHN4cMybNHqORodkv2PRw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798211174&P2=404&P3=2&P4=lt1w9dLX%2bRcan2%2fF11yAjXuowIc8CUUw7d0nOcgW38yWDFee5htDr7%2fdxr2uAnI8wzHN4cMybNHqORodkv2PRw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798211639&P2=404&P3=2&P4=L88rtO72ngdp2xDrd%2bAV%2buuSdjxSK8JG9SYAxDTt%2fuF4VZkfvrAdWxfXOPXya%2ftsKQjxv9rGQZ2FeIU%2fwYgrtw%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/59f4b412-6bc7-44f8-9c72-2b82b04a30e8?P1=1798211639&P2=404&P3=2&P4=L88rtO72ngdp2xDrd%2bAV%2buuSdjxSK8JG9SYAxDTt%2fuF4VZkfvrAdWxfXOPXya%2ftsKQjxv9rGQZ2FeIU%2fwYgrtw%3d%3d",
       "downloads": [],
       "size": 287372664,
       "size_mb": 274.1,
@@ -536,7 +536,7 @@
       "official_site": "https://www.havysoft.cl/descargar.html",
       "update_items": [],
       "detected_at": "2026-12-09 07:05",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
