@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:51:45.017441+00:00",
+  "updated_at": "2026-12-19T21:56:18.883804+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.72",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798321860&P2=404&P3=2&P4=m6HxlmwoxQDsrUBcXj%2fwwnxPPYHCW5aDfKrX3fJc6eQazoKg7iwdJx8UJTmRkAolS%2boengxKfK%2b9YcjQu8PA0Q%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798321860&P2=404&P3=2&P4=m6HxlmwoxQDsrUBcXj%2fwwnxPPYHCW5aDfKrX3fJc6eQazoKg7iwdJx8UJTmRkAolS%2boengxKfK%2b9YcjQu8PA0Q%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798322149&P2=404&P3=2&P4=mltCCODknDOpFwfq0QIL7zF3AOulIcQ1bMx9mHaVKhX2l%2bFXL2fD4%2bdGxKPfgbAKW4pkq%2fFrdr2i%2bTyhLAKlsg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798322149&P2=404&P3=2&P4=mltCCODknDOpFwfq0QIL7zF3AOulIcQ1bMx9mHaVKhX2l%2bFXL2fD4%2bdGxKPfgbAKW4pkq%2fFrdr2i%2bTyhLAKlsg%3d%3d",
       "downloads": [],
       "size": 287281488,
       "size_mb": 274.0,
@@ -1638,17 +1638,17 @@
       "icon": "79",
       "icon_color": "linear-gradient(135deg, #e74c3c, #c0392b)",
       "category": "便携软件",
-      "version": "2026.12.18",
+      "version": "2026.12.19",
       "download_url": "https://disk.yandex.ru/d/D8xbOSd7XAUbug",
       "download_url_with_params": "https://disk.yandex.ru/d/D8xbOSd7XAUbug",
       "downloads": [],
       "size": 0,
       "size_mb": 0,
-      "last_modified": "2026-12-18",
+      "last_modified": "2026-12-20",
       "md5": "",
       "official_site": "https://disk.yandex.ru/d/D8xbOSd7XAUbug",
       "update_items": [],
-      "detected_at": "2026-12-18 13:50",
+      "detected_at": "2026-12-20 05:55",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
