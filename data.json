@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T02:22:12.839897+00:00",
+  "updated_at": "2026-12-19T02:30:09.619016+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -145,7 +145,7 @@
       "official_site": "https://y.qq.com/download/download.html",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.72",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798251669&P2=404&P3=2&P4=NMjD7oWojwSFXoVA3RffjfUK8CmTtT%2bOXwYTdeU6NAjFUPG3u80j8Cehk91dODJOUotLNy9uG%2fiAbtEzCP2Nrw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798251669&P2=404&P3=2&P4=NMjD7oWojwSFXoVA3RffjfUK8CmTtT%2bOXwYTdeU6NAjFUPG3u80j8Cehk91dODJOUotLNy9uG%2fiAbtEzCP2Nrw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798252169&P2=404&P3=2&P4=gbeVDcptI7jWbaDKhGjgCDIkY2xqbEPJIybLKUjMTnVT91JkLjbl4r3as0gmKA56zNkK%2f18%2fiDITZJ%2fC%2bamiOQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798252169&P2=404&P3=2&P4=gbeVDcptI7jWbaDKhGjgCDIkY2xqbEPJIybLKUjMTnVT91JkLjbl4r3as0gmKA56zNkK%2f18%2fiDITZJ%2fC%2bamiOQ%3d%3d",
       "downloads": [],
       "size": 287281488,
       "size_mb": 274.0,
@@ -914,7 +914,7 @@
       "official_site": "https://ep.wps.cn/download",
       "update_items": [],
       "detected_at": "2026-11-24 13:32",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -2668,8 +2668,8 @@
       "download_url": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "download_url_with_params": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "downloads": [],
-      "size": 283336336,
-      "size_mb": 270.2,
+      "size": 286154784,
+      "size_mb": 272.9,
       "last_modified": "2026-12-16",
       "md5": "",
       "official_site": "https://www.ludashi.com/",
