@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T09:51:59.076546+00:00",
+  "updated_at": "2026-12-19T10:08:19.782449+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-15 21:21",
-      "fb_streak": 4,
-      "fb_skip_until": 1797674015
+      "fb_streak": 5,
+      "fb_skip_until": 1797678499
     },
     {
       "name": "WeChat",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.72",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798278659&P2=404&P3=2&P4=AXyl4bFvkBwC4HMwbaHCpV3M6WaFB9slP6q3jM0wfeO7YcIMn6uhcxJwrRyr6ianpde%2b35NbiOXSwzV9yX0pDw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798278659&P2=404&P3=2&P4=AXyl4bFvkBwC4HMwbaHCpV3M6WaFB9slP6q3jM0wfeO7YcIMn6uhcxJwrRyr6ianpde%2b35NbiOXSwzV9yX0pDw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798279550&P2=404&P3=2&P4=N2N%2fuKc8UIYXdfwrDWKbzaSXT8%2bIDpiedhpRn8YEhVEsXsFksQ%2fxG0%2bFcLPInPYItw479XE0Zxkg9zX9rv8B%2fQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798279550&P2=404&P3=2&P4=N2N%2fuKc8UIYXdfwrDWKbzaSXT8%2bIDpiedhpRn8YEhVEsXsFksQ%2fxG0%2bFcLPInPYItw479XE0Zxkg9zX9rv8B%2fQ%3d%3d",
       "downloads": [],
       "size": 287281488,
       "size_mb": 274.0,
@@ -2011,11 +2011,15 @@
       "official_site": "https://w18.monkrus.ws/",
       "update_items": [
         {
+          "title": "Adobe Photoshop 2027 (v28.1) Multilingual",
+          "url": "https://w18.monkrus.ws/2026/12/adobe-photoshop-2027-v281-multilingual.html"
+        },
+        {
           "title": "Adobe Substance 3D Designer v16.1.2 Multilingual",
           "url": "https://w18.monkrus.ws/2026/12/adobe-substance-3d-designer-v1612.html"
         }
       ],
-      "detected_at": "2026-12-19 17:06",
+      "detected_at": "2026-12-19 18:05",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
