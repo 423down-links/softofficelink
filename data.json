@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T06:07:09.338158+00:00",
+  "updated_at": "2026-12-19T06:22:07.591121+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797659495069&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797661281072&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797659494935&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797661279283&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -82,7 +82,7 @@
       "official_site": "https://pc.weixin.qq.com/",
       "update_items": [],
       "detected_at": "2026-12-19 00:21",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.72",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798265161&P2=404&P3=2&P4=INRhQbXOEWDhDOB%2b70Seob7lbUx6U7pFDBiP3R4X%2bnYCzDo5tYQA8qrtW8A8X5sh6N2bQlwN4B6UJUCQs%2bUAmg%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798265161&P2=404&P3=2&P4=INRhQbXOEWDhDOB%2b70Seob7lbUx6U7pFDBiP3R4X%2bnYCzDo5tYQA8qrtW8A8X5sh6N2bQlwN4B6UJUCQs%2bUAmg%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798266068&P2=404&P3=2&P4=Hn5zI029s1kYYaMHP7vpiGMOzc0gC7n8qyEnmW5LmtDzcAn%2bdCdKZrnaTBqcm75K0OxMMMWY9QdjCmNPOMo%2fhA%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798266068&P2=404&P3=2&P4=Hn5zI029s1kYYaMHP7vpiGMOzc0gC7n8qyEnmW5LmtDzcAn%2bdCdKZrnaTBqcm75K0OxMMMWY9QdjCmNPOMo%2fhA%3d%3d",
       "downloads": [],
       "size": 287281488,
       "size_mb": 274.0,
@@ -334,8 +334,8 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 2,
-      "fb_skip_until": 1797659519
+      "fb_streak": 3,
+      "fb_skip_until": 1797664027
     },
     {
       "name": "360 Safe Browser 17",
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 450,
-      "fb_skip_until": 1797660388
+      "fb_streak": 451,
+      "fb_skip_until": 1797664927
     },
     {
       "name": "AnyDesk",
@@ -2503,8 +2503,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 404,
-      "fb_skip_until": 1797660388
+      "fb_streak": 405,
+      "fb_skip_until": 1797664927
     },
     {
       "name": "BitComet",
@@ -2780,7 +2780,7 @@
       "official_site": "https://www.wmzhe.com/soft-13163.html",
       "update_items": [],
       "detected_at": "2026-12-04 11:05",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
