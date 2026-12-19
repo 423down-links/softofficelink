@@ -2920,6 +2920,35 @@ PRODUCTS = [
         'official_site': 'https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/workstation-pro/26H2/release-notes.html',
     },
     {
+        'name': 'VMware 精简版',
+        'name_cn': 'VMware 精简版',
+        'alias': 'VMware Workstation 精简版 全系列合集 cuiplay 卡饭',
+        'icon': 'VM',
+        'icon_color': 'linear-gradient(135deg, #e74c3c, #f39c12)',
+        'category': '虚拟机',
+        # cuiplay 维护的 VMware 全系列精简安装注册版（卡饭论坛帖，作者换包
+        # 不换帖/不换分享链）。版本跟帖标题「…更新26H1u1」（26H2/26H2u1 形态
+        # 兼容演进），日期认编辑行「本帖最后由 cuiplay 于 2026-10-20 07:20 编辑」
+        # （用户口径）。下载走 123 云盘分享（分享名固定，换包不换链）；
+        # 网盘无体积 → is_webpage + allow_no_size；论坛帖 GBK 编码。
+        'detect_type': 'scrape',
+        'check_url': 'https://bbs.kafan.cn/thread-2133152-1-1.html',
+        'page_encoding': 'gbk',
+        'version_regex': r'更新(2[4-9]H\d(?:u\d+)?)',
+        'date_regex': r'本帖最后由 \S+ 于 (\d{4}-\d{2}-\d{2})[^编]*编辑',
+        'prefer_scraped_version': True,
+        'version_authority': 'page',
+        'prefer_scraped_date': True,
+        'date_authority': 'detector',
+        'is_webpage': True,
+        'version': '26H1u1',
+        'date': '2026-10-20',
+        'skip_md5': True,
+        'allow_no_size': True,
+        'download_url': 'https://1630544.share.123pan.cn/123pan/AotA-2Ehod',
+        'official_site': 'https://bbs.kafan.cn/thread-2133152-1-1.html',
+    },
+    {
         'name': 'OCCT',
         'name_cn': 'OCCT',
         'icon': 'OC',
