@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T02:30:09.619016+00:00",
+  "updated_at": "2026-12-19T02:52:11.055798+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797646880855&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797648684699&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797646880663&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797648683253&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -82,7 +82,7 @@
       "official_site": "https://pc.weixin.qq.com/",
       "update_items": [],
       "detected_at": "2026-12-19 00:21",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.72",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798252169&P2=404&P3=2&P4=gbeVDcptI7jWbaDKhGjgCDIkY2xqbEPJIybLKUjMTnVT91JkLjbl4r3as0gmKA56zNkK%2f18%2fiDITZJ%2fC%2bamiOQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798252169&P2=404&P3=2&P4=gbeVDcptI7jWbaDKhGjgCDIkY2xqbEPJIybLKUjMTnVT91JkLjbl4r3as0gmKA56zNkK%2f18%2fiDITZJ%2fC%2bamiOQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798253471&P2=404&P3=2&P4=YH7Y9l17vUpY8uCxTpPqieZYNIMzKq0SpWUpWVpZ3C1OwOfcmIEvqKTQUHSW2S5wfabdvKNGhXtgcttHvbAmkg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798253471&P2=404&P3=2&P4=YH7Y9l17vUpY8uCxTpPqieZYNIMzKq0SpWUpWVpZ3C1OwOfcmIEvqKTQUHSW2S5wfabdvKNGhXtgcttHvbAmkg%3d%3d",
       "downloads": [],
       "size": 287281488,
       "size_mb": 274.0,
@@ -334,8 +334,8 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
-      "fb_skip_until": 0
+      "fb_streak": 2,
+      "fb_skip_until": 1797650531
     },
     {
       "name": "360 Safe Browser 17",
@@ -1103,8 +1103,8 @@
       "official_site": "https://goldwave.ca/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 2,
-      "fb_skip_until": 1797647867
+      "fb_streak": 0,
+      "fb_skip_until": 0
     },
     {
       "name": "EmEditor",
@@ -2738,8 +2738,8 @@
       "official_site": "https://sweetscape.com/download/",
       "update_items": [],
       "detected_at": "2026-12-09 02:05",
-      "fb_streak": 2,
-      "fb_skip_until": 1797647867
+      "fb_streak": 0,
+      "fb_skip_until": 0
     },
     {
       "name": "CPU-Z",
