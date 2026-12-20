@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T13:22:31.976586+00:00",
+  "updated_at": "2026-12-20T13:53:55.639346+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797772889958&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797774698571&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797772888629&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797774698253&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-15 21:21",
-      "fb_streak": 7,
-      "fb_skip_until": 1797773008
+      "fb_streak": 8,
+      "fb_skip_until": 1797778435
     },
     {
       "name": "WeChat",
@@ -82,8 +82,8 @@
       "official_site": "https://pc.weixin.qq.com/",
       "update_items": [],
       "detected_at": "2026-12-19 00:21",
-      "fb_streak": 1,
-      "fb_skip_until": 0
+      "fb_streak": 2,
+      "fb_skip_until": 1797776635
     },
     {
       "name": "Sogou Pinyin",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.72",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798377679&P2=404&P3=2&P4=YeNjTdHjg%2fPNvK2SjYX1dq0adv6znfOFa9CokXx0G9Y%2ficgQ%2bd7aUmuZAcJDSyqiPBj37HkXnEJc4olvrDmLlw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798377679&P2=404&P3=2&P4=YeNjTdHjg%2fPNvK2SjYX1dq0adv6znfOFa9CokXx0G9Y%2ficgQ%2bd7aUmuZAcJDSyqiPBj37HkXnEJc4olvrDmLlw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798379486&P2=404&P3=2&P4=GCHnjMBxsIHtF1FJGlqY1ZhtVKUHSX80Ly9mMuhqYSxtyT2lOU8hCLSIyXg4XRHiulh333VcLMlFvznT7AdAvA%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798379486&P2=404&P3=2&P4=GCHnjMBxsIHtF1FJGlqY1ZhtVKUHSX80Ly9mMuhqYSxtyT2lOU8hCLSIyXg4XRHiulh333VcLMlFvznT7AdAvA%3d%3d",
       "downloads": [],
       "size": 287281488,
       "size_mb": 274.0,
@@ -1103,8 +1103,8 @@
       "official_site": "https://goldwave.ca/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
-      "fb_skip_until": 0
+      "fb_streak": 2,
+      "fb_skip_until": 1797776635
     },
     {
       "name": "EmEditor",
@@ -2738,8 +2738,8 @@
       "official_site": "https://sweetscape.com/download/",
       "update_items": [],
       "detected_at": "2026-12-09 02:05",
-      "fb_streak": 1,
-      "fb_skip_until": 0
+      "fb_streak": 2,
+      "fb_skip_until": 1797776635
     },
     {
       "name": "CPU-Z",
@@ -2801,7 +2801,7 @@
       "official_site": "https://www.geeks3d.com/furmark/",
       "update_items": [],
       "detected_at": "2026-11-04 02:01",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -3147,17 +3147,17 @@
       "icon": "NC",
       "icon_color": "linear-gradient(135deg, #26c6da, #0097a7)",
       "category": "网络工具",
-      "version": "1.2.3",
-      "download_url": "https://github.com/binaricat/Netcatty/releases/download/v1.2.3/Netcatty-1.2.3-win-x64.exe",
-      "download_url_with_params": "https://github.com/binaricat/Netcatty/releases/download/v1.2.3/Netcatty-1.2.3-win-x64.exe",
+      "version": "1.2.4",
+      "download_url": "https://github.com/binaricat/Netcatty/releases/download/v1.2.4/Netcatty-1.2.4-win-x64.exe",
+      "download_url_with_params": "https://github.com/binaricat/Netcatty/releases/download/v1.2.4/Netcatty-1.2.4-win-x64.exe",
       "downloads": [],
-      "size": 140923560,
-      "size_mb": 134.4,
-      "last_modified": "2026-12-09",
+      "size": 141188247,
+      "size_mb": 134.6,
+      "last_modified": "2026-12-20",
       "md5": "",
       "official_site": "https://github.com/binaricat/Netcatty/releases",
       "update_items": [],
-      "detected_at": "2026-12-13 16:07",
+      "detected_at": "2026-12-20 21:51",
       "fb_streak": 0,
       "fb_skip_until": 0
     }
