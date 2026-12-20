@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T04:48:15.213770+00:00",
+  "updated_at": "2026-12-20T05:06:26.385936+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.72",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798346842&P2=404&P3=2&P4=QEXglqfDAam73p8zIWCViWHB7vl6HCEoQTQAygzukIvPed6TpMep5Cmwbmosv11SR8g%2b6j%2bgvXXYmuoq6nYqvQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798346842&P2=404&P3=2&P4=QEXglqfDAam73p8zIWCViWHB7vl6HCEoQTQAygzukIvPed6TpMep5Cmwbmosv11SR8g%2b6j%2bgvXXYmuoq6nYqvQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798347964&P2=404&P3=2&P4=d3sJ9siTDU6d6zFuwnxU%2f1aLqLumkwANGO5Fz6cAxIK0J9Zd92Qvn1Nu6HILP4xTBrWjBRLZg0FTxwDcvdyuaQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798347964&P2=404&P3=2&P4=d3sJ9siTDU6d6zFuwnxU%2f1aLqLumkwANGO5Fz6cAxIK0J9Zd92Qvn1Nu6HILP4xTBrWjBRLZg0FTxwDcvdyuaQ%3d%3d",
       "downloads": [],
       "size": 287281488,
       "size_mb": 274.0,
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 467,
-      "fb_skip_until": 1797742306
+      "fb_streak": 468,
+      "fb_skip_until": 1797746786
     },
     {
       "name": "AnyDesk",
@@ -2503,8 +2503,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 421,
-      "fb_skip_until": 1797742306
+      "fb_streak": 422,
+      "fb_skip_until": 1797746786
     },
     {
       "name": "BitComet",
@@ -2668,8 +2668,8 @@
       "download_url": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "download_url_with_params": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "downloads": [],
-      "size": 283336336,
-      "size_mb": 270.2,
+      "size": 286154784,
+      "size_mb": 272.9,
       "last_modified": "2026-12-16",
       "md5": "",
       "official_site": "https://www.ludashi.com/",
@@ -2738,8 +2738,8 @@
       "official_site": "https://sweetscape.com/download/",
       "update_items": [],
       "detected_at": "2026-12-09 02:05",
-      "fb_streak": 2,
-      "fb_skip_until": 1797742358
+      "fb_streak": 0,
+      "fb_skip_until": 0
     },
     {
       "name": "CPU-Z",
