@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T08:54:05.687786+00:00",
+  "updated_at": "2026-12-21T09:06:30.565446+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -187,8 +187,8 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 1,
-      "fb_skip_until": 0
+      "fb_streak": 2,
+      "fb_skip_until": 1797845790
     },
     {
       "name": "WinHex",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.72",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798447896&P2=404&P3=2&P4=F3XZ%2foP%2bqtsxq59scydGg7c5tkOj2KPDhoz%2bpW9BTDxLI8fcfdxiD%2ba9YezmOpqlyR8vZn0UdPnb7HfOFNqMSw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798447896&P2=404&P3=2&P4=F3XZ%2foP%2bqtsxq59scydGg7c5tkOj2KPDhoz%2bpW9BTDxLI8fcfdxiD%2ba9YezmOpqlyR8vZn0UdPnb7HfOFNqMSw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798448757&P2=404&P3=2&P4=IZWyL2Ih8uHEe1ubvrZADQP8doIzpMFETGeOwS%2bPCSnC%2fAOpdJ2Dkz2I%2fJFoY0MJ2ITCCeId1SUlxL37zly1UA%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798448757&P2=404&P3=2&P4=IZWyL2Ih8uHEe1ubvrZADQP8doIzpMFETGeOwS%2bPCSnC%2fAOpdJ2Dkz2I%2fJFoY0MJ2ITCCeId1SUlxL37zly1UA%3d%3d",
       "downloads": [],
       "size": 287281488,
       "size_mb": 274.0,
@@ -578,7 +578,7 @@
       "official_site": "https://www.ntwind.com/software/winsnap.html",
       "update_items": [],
       "detected_at": "2026-10-28 01:06",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -1103,7 +1103,7 @@
       "official_site": "https://goldwave.ca/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -2738,7 +2738,7 @@
       "official_site": "https://sweetscape.com/download/",
       "update_items": [],
       "detected_at": "2026-12-09 02:05",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
