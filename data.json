@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T19:06:29.241900+00:00",
+  "updated_at": "2026-12-21T19:21:48.440086+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797879074061&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797880867952&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797879072649&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797880867999&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798484770&P2=404&P3=2&P4=CbFI459ifrJKXQMXVYqL5PnS2Nvojj3fS3puhsIG54wqdHVUJzVeIo9qcZhUIEj7HgycwXX8dO3%2b4RRVJ8pvoQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798484770&P2=404&P3=2&P4=CbFI459ifrJKXQMXVYqL5PnS2Nvojj3fS3puhsIG54wqdHVUJzVeIo9qcZhUIEj7HgycwXX8dO3%2b4RRVJ8pvoQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798485657&P2=404&P3=2&P4=mCDk%2bS6DAqk6TcaU%2bUI5hWmt8Wm9rjUgn3qkwAQR6POcUVQPDluqQDXQLBgkGBb9ZWgzYwvupjUAosIDPGygnQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798485657&P2=404&P3=2&P4=mCDk%2bS6DAqk6TcaU%2bUI5hWmt8Wm9rjUgn3qkwAQR6POcUVQPDluqQDXQLBgkGBb9ZWgzYwvupjUAosIDPGygnQ%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -334,7 +334,7 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -1145,8 +1145,8 @@
       "official_site": "https://tracker-software.com/product/pdf-xchange-editor/history",
       "update_items": [],
       "detected_at": "2026-11-10 11:21",
-      "fb_streak": 438,
-      "fb_skip_until": 1797879178
+      "fb_streak": 439,
+      "fb_skip_until": 1797884508
     },
     {
       "name": "PDF-XChange Pro",
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 496,
-      "fb_skip_until": 1797879981
+      "fb_streak": 497,
+      "fb_skip_until": 1797884508
     },
     {
       "name": "AnyDesk",
@@ -1827,13 +1827,13 @@
       "icon": "Ve",
       "icon_color": "linear-gradient(135deg, #00b8d4, #0072bc)",
       "category": "视频编辑",
-      "version": "2027.0.1",
-      "download_url": "https://borisfxdownloads.com/borisfx/store/vegas/Vegas_Pro_2027.0.1.56_x64_RELEASE_261117_111904.exe",
-      "download_url_with_params": "https://borisfxdownloads.com/borisfx/store/vegas/Vegas_Pro_2027.0.1.56_x64_RELEASE_261117_111904.exe",
+      "version": "2027.0.2",
+      "download_url": "https://borisfxdownloads.com/borisfx/store/vegas/Vegas_Pro_2027.0.2.96_ARM64_RELEASE_261217_144433.exe",
+      "download_url_with_params": "https://borisfxdownloads.com/borisfx/store/vegas/Vegas_Pro_2027.0.2.96_ARM64_RELEASE_261217_144433.exe",
       "downloads": [],
-      "size": 760089816,
-      "size_mb": 724.9,
-      "last_modified": "2026-11-22",
+      "size": 744344832,
+      "size_mb": 709.9,
+      "last_modified": "2026-12-22",
       "md5": "",
       "official_site": "https://www.borisfx.com/vegas/",
       "update_items": [],
@@ -1841,7 +1841,7 @@
         {
           "name": "AI Media Service ",
           "version": "2027.0",
-          "download_url": "https://borisfxdownloads.com/borisfx/download_files/beta/Ai_Media_Service_2027.0.0.6_x64_260920_12-03.exe",
+          "download_url": "https://borisfxdownloads.com/borisfx/download_files/beta/Ai_Media_Service_2027.0.0.8_x64_261120_03-47.exe",
           "desc": "AI后台服务：语音转字幕、文字转语音，没有它AI字幕功能用不了"
         },
         {
@@ -1863,7 +1863,7 @@
           "desc": "Boris FX 插件/资源中心：管理下载特效插件，也能检查 Vegas 更新"
         }
       ],
-      "detected_at": "2026-12-17 02:06",
+      "detected_at": "2026-12-22 03:20",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -2503,8 +2503,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 450,
-      "fb_skip_until": 1797879981
+      "fb_streak": 451,
+      "fb_skip_until": 1797884508
     },
     {
       "name": "BitComet",
