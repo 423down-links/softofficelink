@@ -2934,7 +2934,7 @@ PRODUCTS = [
         'detect_type': 'scrape',
         'check_url': 'https://bbs.kafan.cn/thread-2133152-1-1.html',
         'page_encoding': 'gbk',
-        'version_regex': r'更新(2[4-9]H\d(?:u\d+)?)',
+        'version_regex': r'更新(2[4-9]H\d(?:[uv]\d+)?)',
         'date_regex': r'本帖最后由 \S+ 于 (\d{4}-\d{2}-\d{2})[^编]*编辑',
         'prefer_scraped_version': True,
         'version_authority': 'page',
@@ -7389,10 +7389,20 @@ def detect_scrape(product):
     scraped_size = 0
 
     # 从官网抓取版本号、发布日期、下载链接
+    # ⚠️ 不能硬编码 utf-8：GBK 站（卡饭论坛等）的中文会被 errors='ignore' 整个
+    # 丢掉，含中文锚点的正则永远失配、一直吃配置兜底值（VMware 精简版停更根因）。
+    _enc = product.get('page_encoding', 'utf-8')
+
+    def _decode_page(raw):
+        try:
+            return raw.decode(_enc, errors='ignore')
+        except LookupError:
+            return raw.decode('utf-8', errors='ignore')
+
     try:
         req = urllib.request.Request(product['check_url'], headers={'User-Agent': UA})
         with urllib.request.urlopen(req, timeout=30) as resp:
-            html = resp.read().decode('utf-8', errors='ignore')
+            html = _decode_page(resp.read())
 
         # 两步抓取：如果配置了 detail_url_regex，从列表页提取详情页URL并访问
         detail_url_regex = product.get('detail_url_regex')
@@ -7406,7 +7416,7 @@ def detect_scrape(product):
                 try:
                     req2 = urllib.request.Request(detail_url, headers={'User-Agent': UA})
                     with urllib.request.urlopen(req2, timeout=20) as resp2:
-                        html = resp2.read().decode('utf-8', errors='ignore')
+                        html = _decode_page(resp2.read())
                 except Exception as e:
                     print(f"  ⚠️ 详情页访问失败: {e}")
             elif matches:
@@ -7415,7 +7425,7 @@ def detect_scrape(product):
                 try:
                     req2 = urllib.request.Request(detail_url, headers={'User-Agent': UA})
                     with urllib.request.urlopen(req2, timeout=20) as resp2:
-                        html = resp2.read().decode('utf-8', errors='ignore')
+                        html = _decode_page(resp2.read())
                 except Exception as e:
                     print(f"  ⚠️ 详情页访问失败: {e}")
 

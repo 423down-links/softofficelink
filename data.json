@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T05:51:38.688224+00:00",
+  "updated_at": "2026-12-21T05:52:52.446578+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -3105,17 +3105,17 @@
       "icon": "VM",
       "icon_color": "linear-gradient(135deg, #e74c3c, #f39c12)",
       "category": "虚拟机",
-      "version": "26H1u1",
+      "version": "26H2v2",
       "download_url": "https://1630544.share.123pan.cn/123pan/AotA-2Ehod",
       "download_url_with_params": "https://1630544.share.123pan.cn/123pan/AotA-2Ehod",
       "downloads": [],
       "size": 0,
       "size_mb": 0,
-      "last_modified": "2026-10-20",
+      "last_modified": "2026-12-21",
       "md5": "",
       "official_site": "https://bbs.kafan.cn/thread-2133152-1-1.html",
       "update_items": [],
-      "detected_at": "2026-12-19 16:35",
+      "detected_at": "2026-12-21 13:52",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
