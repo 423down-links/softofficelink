@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T06:21:53.034161+00:00",
+  "updated_at": "2026-12-21T06:51:33.643461+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797834063846&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797835871200&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797834066779&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797835877690&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.72",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798438853&P2=404&P3=2&P4=U0FGR12qjx8s3ZWfZ1fQkoaYwgo6T%2bijtApNY9h1VcK%2bidqlfalGwe9VnsVJ79%2bv%2f3jQC1FQffH1vuzazfbc6w%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798438853&P2=404&P3=2&P4=U0FGR12qjx8s3ZWfZ1fQkoaYwgo6T%2bijtApNY9h1VcK%2bidqlfalGwe9VnsVJ79%2bv%2f3jQC1FQffH1vuzazfbc6w%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798440659&P2=404&P3=2&P4=MNasSkHzJuNrYlkTYI8WMlp9ipKcSrQSY4ZJw%2b%2f5uFoZZhs1xgXh6z6YvLQNnRJZur3S7fDmCuD6KMVkv4ok5g%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798440659&P2=404&P3=2&P4=MNasSkHzJuNrYlkTYI8WMlp9ipKcSrQSY4ZJw%2b%2f5uFoZZhs1xgXh6z6YvLQNnRJZur3S7fDmCuD6KMVkv4ok5g%3d%3d",
       "downloads": [],
       "size": 287281488,
       "size_mb": 274.0,
@@ -578,7 +578,7 @@
       "official_site": "https://www.ntwind.com/software/winsnap.html",
       "update_items": [],
       "detected_at": "2026-10-28 01:06",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
