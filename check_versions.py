@@ -2990,6 +2990,27 @@ PRODUCTS = [
         'download_url': 'https://github.com/binaricat/Netcatty/releases/download/v1.2.3/Netcatty-1.2.3-win-x64.exe',
         'official_site': 'https://github.com/binaricat/Netcatty/releases',
     },
+    {
+        'name': 'VideoProc Converter AI',
+        'name_cn': 'VideoProc Converter AI',
+        'icon': 'VP',
+        'icon_color': 'linear-gradient(135deg, #f7931e, #ff6b35)',
+        'category': '视频处理',
+        # 官网下载页只写 "V9.0" 不给小版本号，真实版本（9.0.1）只在安装包 PE 里；
+        # 固定地址固定包名（videoproc.exe 换包不换链），pe_version 用 Range 请求
+        # 读 PE 版本资源（不下 322MB 整包），日期认包体 Last-Modified（官方上传日，
+        # date_authority=detector 直通不被检测日抬高）。
+        'detect_type': 'fixed',
+        'pe_version': True,
+        'strip_trailing_zero': True,   # PE 写 9.0.1.0，尾段 .0 是补位，展示口径 9.0.1
+        'detect_timeout': 150,   # 服务器首字节极慢（实测 1KB Range 要 20s），默认 60s 不够
+        'date_authority': 'detector',
+        'version': '9.0.1',
+        'date': '2026-12-21',
+        'skip_md5': True,
+        'download_url': 'https://www.videoproc.com/download/videoproc.exe',
+        'official_site': 'https://www.videoproc.com/',
+    },
 ]
 
 MAX_INCREMENT = 30  # 最多递增检测30个版本

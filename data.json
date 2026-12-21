@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T18:06:21.864727+00:00",
+  "updated_at": "2026-12-21T18:15:22.272789+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -3158,6 +3158,27 @@
       "official_site": "https://github.com/binaricat/Netcatty/releases",
       "update_items": [],
       "detected_at": "2026-12-20 21:51",
+      "fb_streak": 0,
+      "fb_skip_until": 0
+    },
+    {
+      "name": "VideoProc Converter AI",
+      "name_cn": "VideoProc Converter AI",
+      "alias": "",
+      "icon": "VP",
+      "icon_color": "linear-gradient(135deg, #f7931e, #ff6b35)",
+      "category": "视频处理",
+      "version": "9.0.1",
+      "download_url": "https://www.videoproc.com/download/videoproc.exe",
+      "download_url_with_params": "https://www.videoproc.com/download/videoproc.exe",
+      "downloads": [],
+      "size": 322032344,
+      "size_mb": 307.1,
+      "last_modified": "2026-12-21",
+      "md5": "",
+      "official_site": "https://www.videoproc.com/",
+      "update_items": [],
+      "detected_at": "2026-12-22 02:13",
       "fb_streak": 0,
       "fb_skip_until": 0
     }
