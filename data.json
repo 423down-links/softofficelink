@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:52:01.446435+00:00",
+  "updated_at": "2026-12-21T12:07:42.400815+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -187,8 +187,8 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 3,
-      "fb_skip_until": 1797853888
+      "fb_streak": 4,
+      "fb_skip_until": 1797858462
     },
     {
       "name": "WinHex",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.72",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798458672&P2=404&P3=2&P4=OGtLADcnbWi%2fJ0GpiPtK3Gfz%2bbRIPnZJ53lrHmNbY07sCkbR3m6QViEzTjXdTcWh06aYpG8a1ueJDO9kOmRhUw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798458672&P2=404&P3=2&P4=OGtLADcnbWi%2fJ0GpiPtK3Gfz%2bbRIPnZJ53lrHmNbY07sCkbR3m6QViEzTjXdTcWh06aYpG8a1ueJDO9kOmRhUw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798459594&P2=404&P3=2&P4=Jgc9Z65cd3RLz0%2f5AaHXGYS0ZVJIadlQAg%2b6BrXuwyEdWEQzVj2iANBJUtdsXSoXigRDVC5EWEMlB0jFI%2fBb5w%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9fe76104-2ad8-4ef2-8196-43a8e630e4aa?P1=1798459594&P2=404&P3=2&P4=Jgc9Z65cd3RLz0%2f5AaHXGYS0ZVJIadlQAg%2b6BrXuwyEdWEQzVj2iANBJUtdsXSoXigRDVC5EWEMlB0jFI%2fBb5w%3d%3d",
       "downloads": [],
       "size": 287281488,
       "size_mb": 274.0,
@@ -515,7 +515,7 @@
       "official_site": "https://gitlab.com/stdout12/vcredist/-/releases/",
       "update_items": [],
       "detected_at": "2026-11-10 10:51",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -1103,7 +1103,7 @@
       "official_site": "https://goldwave.ca/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -2706,17 +2706,17 @@
       "icon": "RAR",
       "icon_color": "linear-gradient(135deg, #8e44ad, #e74c3c)",
       "category": "压缩解压",
-      "version": "7.23",
-      "download_url": "https://www.win-rar.com/fileadmin/winrar-versions/winrar/winrar-x64-723sc.exe",
-      "download_url_with_params": "https://www.win-rar.com/fileadmin/winrar-versions/winrar/winrar-x64-723sc.exe",
+      "version": "7.30",
+      "download_url": "https://www.win-rar.com/fileadmin/winrar-versions/winrar/winrar-x64-730sc.exe",
+      "download_url_with_params": "https://www.win-rar.com/fileadmin/winrar-versions/winrar/winrar-x64-730sc.exe",
       "downloads": [],
-      "size": 4049936,
-      "size_mb": 3.9,
-      "last_modified": "2026-07-22",
+      "size": 3983544,
+      "size_mb": 3.8,
+      "last_modified": "2026-12-21",
       "md5": "",
       "official_site": "https://www.win-rar.com/download.html?&L=7",
       "update_items": [],
-      "detected_at": "2026-12-15 13:37",
+      "detected_at": "2026-12-21 20:06",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -2738,7 +2738,7 @@
       "official_site": "https://sweetscape.com/download/",
       "update_items": [],
       "detected_at": "2026-12-09 02:05",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
