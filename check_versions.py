@@ -9258,9 +9258,16 @@ def _collect_borisfx_addons(items, product, platform):
             pname = str(it.get('product_name') or '').lower()
             if pname != want.lower():
                 continue
-            if platform and platform not in str(it.get('platform') or '').lower():
+            plat = str(it.get('platform') or '').lower()
+            if platform and platform not in plat:
+                continue
+            # 同主包：只要普通 x64。纯 ARM64 平台项排除；合并平台项
+            # （"Windows 64-bit, Windows Arm64"）靠 URL 文件名兜底排 ARM64 变体
+            if 'arm' in plat and '64-bit' not in plat and 'x64' not in plat:
                 continue
             url = it.get('download_url') or ''
+            if 'arm64' in url.lower():
+                continue
             if not url.lower().endswith(('.exe', '.msi', '.zip')):
                 continue
             ver = str(it.get('display_version') or it.get('version') or '')
@@ -9341,6 +9348,13 @@ def detect_borisfx_hub(product):
         if want_prefix and not prod.startswith(want_prefix):
             continue
         if platform and platform not in plat:
+            continue
+        # 平台混架构（"Windows Arm64" / "Windows 64-bit, Windows Arm64"）：
+        # 只要普通 x64 包——纯 ARM64 平台项整条排除，合并平台项靠 URL 文件名兜底。
+        # 同版本号时先到先得，不排会把直链挑成 ARM64（实测翻车）。
+        if 'arm' in plat and '64-bit' not in plat and 'x64' not in plat:
+            continue
+        if 'arm64' in url.lower():
             continue
         # 只要真正的离线安装包，不要 Hub 启动器 zip / 附加内容下载器
         if not url.lower().endswith(('.exe', '.msi')):

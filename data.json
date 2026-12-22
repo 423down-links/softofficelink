@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T10:51:56.878470+00:00",
+  "updated_at": "2026-12-22T11:01:43.888666+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -1828,11 +1828,11 @@
       "icon_color": "linear-gradient(135deg, #00b8d4, #0072bc)",
       "category": "视频编辑",
       "version": "2027.0.2",
-      "download_url": "https://borisfxdownloads.com/borisfx/store/vegas/Vegas_Pro_2027.0.2.96_ARM64_RELEASE_261217_144433.exe",
-      "download_url_with_params": "https://borisfxdownloads.com/borisfx/store/vegas/Vegas_Pro_2027.0.2.96_ARM64_RELEASE_261217_144433.exe",
+      "download_url": "https://borisfxdownloads.com/borisfx/store/vegas/Vegas_Pro_2027.0.2.95_x64_RELEASE_261217_135225.exe",
+      "download_url_with_params": "https://borisfxdownloads.com/borisfx/store/vegas/Vegas_Pro_2027.0.2.95_x64_RELEASE_261217_135225.exe",
       "downloads": [],
-      "size": 744344832,
-      "size_mb": 709.9,
+      "size": 759985808,
+      "size_mb": 724.8,
       "last_modified": "2026-12-22",
       "md5": "",
       "official_site": "https://www.borisfx.com/vegas/",
