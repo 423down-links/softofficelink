@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T04:21:59.120022+00:00",
+  "updated_at": "2026-12-22T04:52:05.090852+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797913277758&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797915077618&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797913278454&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797915076742&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798518069&P2=404&P3=2&P4=jOZSiCW%2bi4abZOJ4CYwVd1ZCPjulB3%2bys%2b4AXOaf4C1ZM45X72gNCMGLHqDmY02v4XrOfBmvTLrZTFsPs2O%2fRg%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798518069&P2=404&P3=2&P4=jOZSiCW%2bi4abZOJ4CYwVd1ZCPjulB3%2bys%2b4AXOaf4C1ZM45X72gNCMGLHqDmY02v4XrOfBmvTLrZTFsPs2O%2fRg%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798519866&P2=404&P3=2&P4=QB60v%2fNJiITdurYlk91%2fMcpaMyGQASckUloJYkvHhxpDO09VC0X0YeGqmUs6MT%2ffRyjrSxBriuBWYUX19AbgzQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798519866&P2=404&P3=2&P4=QB60v%2fNJiITdurYlk91%2fMcpaMyGQASckUloJYkvHhxpDO09VC0X0YeGqmUs6MT%2ffRyjrSxBriuBWYUX19AbgzQ%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -334,7 +334,7 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
