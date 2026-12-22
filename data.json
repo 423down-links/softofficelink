@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:53:52.275224+00:00",
+  "updated_at": "2026-12-22T02:04:40.549037+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797904266010&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1797905032909&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797904267126&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1797905033028&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798509210&P2=404&P3=2&P4=HeFy1sJGgsubS3pkSTNtQFLx4FoIt%2bvvDJiV6J6pODTHSbI%2fO1w9Og2HOKjPFtd2gNCKRkn3ZsGWkuTHtaEw%2bA%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798509210&P2=404&P3=2&P4=HeFy1sJGgsubS3pkSTNtQFLx4FoIt%2bvvDJiV6J6pODTHSbI%2fO1w9Og2HOKjPFtd2gNCKRkn3ZsGWkuTHtaEw%2bA%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798509821&P2=404&P3=2&P4=acwC%2fb4yjPHO8unu%2bEh95srjcKblh10dW8wvsdx2bxHPmiX07mjuHVMVUOlH%2bJ7FIr%2b3C0maPd6Z8IyPIIH5YA%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798509821&P2=404&P3=2&P4=acwC%2fb4yjPHO8unu%2bEh95srjcKblh10dW8wvsdx2bxHPmiX07mjuHVMVUOlH%2bJ7FIr%2b3C0maPd6Z8IyPIIH5YA%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -1481,7 +1481,7 @@
       "official_site": "https://pdf.wondershare.com/",
       "update_items": [],
       "detected_at": "2026-12-11 09:51",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
