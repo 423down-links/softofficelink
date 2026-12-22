@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T13:52:02.346568+00:00",
+  "updated_at": "2026-12-22T14:08:31.424045+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-15 21:21",
-      "fb_streak": 2,
-      "fb_skip_until": 1797947607
+      "fb_streak": 3,
+      "fb_skip_until": 1797951211
     },
     {
       "name": "WeChat",
@@ -145,7 +145,7 @@
       "official_site": "https://y.qq.com/download/download.html",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798552267&P2=404&P3=2&P4=Kl9LScFZC6mAN1QHqZ%2f%2fDWp8eJn1SocDeZmSF9a%2fLS6BW7YxRZZLZ%2bDgMy%2fQCurXmvE1n1hsv4a64CSaCdHtBw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798552267&P2=404&P3=2&P4=Kl9LScFZC6mAN1QHqZ%2f%2fDWp8eJn1SocDeZmSF9a%2fLS6BW7YxRZZLZ%2bDgMy%2fQCurXmvE1n1hsv4a64CSaCdHtBw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798553162&P2=404&P3=2&P4=Lp09thVn2hTzKJlbvJvnH8NRSY%2f%2brQ2b%2fFeRi1fPErFebAwKBqyr927NO6eHV9K6f%2bDk4iMHndvyrQuTYuQ9fA%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798553162&P2=404&P3=2&P4=Lp09thVn2hTzKJlbvJvnH8NRSY%2f%2brQ2b%2fFeRi1fPErFebAwKBqyr927NO6eHV9K6f%2bDk4iMHndvyrQuTYuQ9fA%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
