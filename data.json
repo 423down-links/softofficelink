@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T20:06:13.680435+00:00",
+  "updated_at": "2026-12-23T20:21:54.320167+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798055472384&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798057280266&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.1",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798055473698&n=ldinst_14.1.1_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798057280223&n=ldinst_14.1.1_ld_412570_ld.exe",
       "downloads": [],
       "size": 754399208,
       "size_mb": 719.5,
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798661138&P2=404&P3=2&P4=ZJeZHXPmr0LpR4i366OzmqbDpszWkPlh7er1CobXF0Nj4hnyP1lpIic7hxNd7BRCPcuM6jtfeJ8flWew3BKDAg%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798661138&P2=404&P3=2&P4=ZJeZHXPmr0LpR4i366OzmqbDpszWkPlh7er1CobXF0Nj4hnyP1lpIic7hxNd7BRCPcuM6jtfeJ8flWew3BKDAg%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798662071&P2=404&P3=2&P4=HW5NbXEneJfauAd2N%2b41Y3CjRbacqCs%2buEN5LR3xZsB1FLs0Vq%2fdG%2f5WwwwkW61uOSTX5ckHJ8GAv903DLGFmQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798662071&P2=404&P3=2&P4=HW5NbXEneJfauAd2N%2b41Y3CjRbacqCs%2buEN5LR3xZsB1FLs0Vq%2fdG%2f5WwwwkW61uOSTX5ckHJ8GAv903DLGFmQ%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -1113,17 +1113,17 @@
       "icon": "EE",
       "icon_color": "linear-gradient(135deg, #1e88e5, #0d47a1)",
       "category": "开发工具",
-      "version": "26.5.1",
-      "download_url": "https://emeditor.blob.core.windows.net/emed64_26.5.1_portable.zip",
-      "download_url_with_params": "https://emeditor.blob.core.windows.net/emed64_26.5.1_portable.zip",
+      "version": "26.5.2",
+      "download_url": "https://emeditor.blob.core.windows.net/emed64_26.5.2_portable.zip",
+      "download_url_with_params": "https://emeditor.blob.core.windows.net/emed64_26.5.2_portable.zip",
       "downloads": [],
-      "size": 70885666,
-      "size_mb": 67.6,
-      "last_modified": "2026-12-19",
+      "size": 70534439,
+      "size_mb": 67.3,
+      "last_modified": "2026-12-24",
       "md5": "",
       "official_site": "https://zh-cn.emeditor.com/",
       "update_items": [],
-      "detected_at": "2026-12-19 11:21",
+      "detected_at": "2026-12-24 04:21",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 534,
-      "fb_skip_until": 1798056412
+      "fb_streak": 535,
+      "fb_skip_until": 1798060914
     },
     {
       "name": "AnyDesk",
@@ -2499,8 +2499,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 488,
-      "fb_skip_until": 1798056412
+      "fb_streak": 489,
+      "fb_skip_until": 1798060914
     },
     {
       "name": "BitComet",
