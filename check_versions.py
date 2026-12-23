@@ -3011,6 +3011,26 @@ PRODUCTS = [
         'download_url': 'https://www.videoproc.com/download/videoproc.exe',
         'official_site': 'https://www.videoproc.com/',
     },
+    {
+        'name': 'hongguo-player',
+        'name_cn': '短剧播放器',
+        'icon': 'HG',
+        'icon_color': 'linear-gradient(135deg, #e74c3c, #c0392b)',
+        'category': '影音播放',
+        # GitHub Release 多资产并列（win zip / win exe / mac zip）+ beta 预发布：
+        # 用户口径 = 官网下载页给的 windows-amd64 zip，asset_filter_re 锚死完整
+        # 文件名只取这一支（资产名带版本号，子串 asset_filter 会被隔开而失效）；
+        # beta-2026-12-21 预发布默认跳过，只跟稳定版。
+        'detect_type': 'github_release',
+        'repo': 'yangbin1322/hongguo-player',
+        'version_regex': r'v?(\d+\.\d+\.\d+(?:\.\d+)?)',
+        'asset_filter_re': r'^hongguo-v[\d.]+-windows-amd64\.zip$',
+        'use_asset_url': True,
+        'version': '1.2.38',
+        'date': '2026-12-17',
+        'download_url': 'https://github.com/yangbin1322/hongguo-player/releases/download/v1.2.38/hongguo-v1.2.38-windows-amd64.zip',
+        'official_site': 'https://hongguo.235698.xyz/download',
+    },
 ]
 
 MAX_INCREMENT = 30  # 最多递增检测30个版本
