@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T05:21:40.607294+00:00",
+  "updated_at": "2026-12-23T05:52:34.893133+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798003256874&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798005105743&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.0",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1798003255201&n=ldinst_14.1.0_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.0.exe?v=1798005105974&n=ldinst_14.1.0_ld_412570_ld.exe",
       "downloads": [],
       "size": 745979872,
       "size_mb": 711.4,
@@ -82,7 +82,7 @@
       "official_site": "https://pc.weixin.qq.com/",
       "update_items": [],
       "detected_at": "2026-12-22 18:21",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -124,7 +124,7 @@
       "official_site": "https://www.yy.com/web/pcyy_download/",
       "update_items": [],
       "detected_at": "2026-11-18 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798608043&P2=404&P3=2&P4=ZWnAoMGlDaUcjdfmYIHAmhK2xco3vthZ%2fLpw44LO8Ee4YxrMvVNDc5TtyDNW9mTjaezOVKfYgawA1Al4ZjDpgw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798608043&P2=404&P3=2&P4=ZWnAoMGlDaUcjdfmYIHAmhK2xco3vthZ%2fLpw44LO8Ee4YxrMvVNDc5TtyDNW9mTjaezOVKfYgawA1Al4ZjDpgw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798609895&P2=404&P3=2&P4=lk6atAlXUN0bMe6qDL2YdyXCSIHpuq8myMWEAkP69UJEzfHw4oEMNPUGMY1q0n1Tbk%2bvWzApPj1AWPNBl7b%2fdA%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798609895&P2=404&P3=2&P4=lk6atAlXUN0bMe6qDL2YdyXCSIHpuq8myMWEAkP69UJEzfHw4oEMNPUGMY1q0n1Tbk%2bvWzApPj1AWPNBl7b%2fdA%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -1029,17 +1029,17 @@
       "icon": "ASC",
       "icon_color": "linear-gradient(135deg, #e67e22, #f1c40f)",
       "category": "系统工具",
-      "version": "20.1.0.292",
+      "version": "20.1.0.293",
       "download_url": "https://cdn.iobit.com/dl/advanced-systemcare-setup.exe",
       "download_url_with_params": "https://cdn.iobit.com/dl/advanced-systemcare-setup.exe",
       "downloads": [],
-      "size": 61296256,
+      "size": 61295632,
       "size_mb": 58.5,
-      "last_modified": "2026-12-14",
+      "last_modified": "2026-12-23",
       "md5": "",
       "official_site": "https://www.iobit.com/en/advancedsystemcarepro.php",
       "update_items": [],
-      "detected_at": "2026-12-14 10:06",
+      "detected_at": "2026-12-23 13:51",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
