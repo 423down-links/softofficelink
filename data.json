@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T07:19:06.471067+00:00",
+  "updated_at": "2026-12-24T07:21:44.093898+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798095054698&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798096861697&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.1",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798095050316&n=ldinst_14.1.1_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798096855862&n=ldinst_14.1.1_ld_412570_ld.exe",
       "downloads": [],
       "size": 754399208,
       "size_mb": 719.5,
@@ -82,7 +82,7 @@
       "official_site": "https://pc.weixin.qq.com/",
       "update_items": [],
       "detected_at": "2026-12-22 18:21",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -124,8 +124,8 @@
       "official_site": "https://www.yy.com/web/pcyy_download/",
       "update_items": [],
       "detected_at": "2026-11-18 10:20",
-      "fb_streak": 2,
-      "fb_skip_until": 1798095151
+      "fb_streak": 0,
+      "fb_skip_until": 0
     },
     {
       "name": "QQMusic",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798700769&P2=404&P3=2&P4=NfrVta%2blXOD6KtH7OngeGEcDiBTzEi%2bSPdY4EI%2bWQSCcZLyME08tyjtLB7nI7AmXU0m8OKa1LwHF88JahtBQJw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798700769&P2=404&P3=2&P4=NfrVta%2blXOD6KtH7OngeGEcDiBTzEi%2bSPdY4EI%2bWQSCcZLyME08tyjtLB7nI7AmXU0m8OKa1LwHF88JahtBQJw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798701645&P2=404&P3=2&P4=OwnR4TuSt0V7sBWNoBtmaMSvyEu9kyoG4YDTOWGV41Nte%2b6V63MI%2fpBak53Bs1qctjTuRgxgV3LhBz0WloRz0w%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798701645&P2=404&P3=2&P4=OwnR4TuSt0V7sBWNoBtmaMSvyEu9kyoG4YDTOWGV41Nte%2b6V63MI%2fpBak53Bs1qctjTuRgxgV3LhBz0WloRz0w%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -536,7 +536,7 @@
       "official_site": "https://www.havysoft.cl/descargar.html",
       "update_items": [],
       "detected_at": "2026-12-09 07:05",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -1145,8 +1145,8 @@
       "official_site": "https://tracker-software.com/product/pdf-xchange-editor/history",
       "update_items": [],
       "detected_at": "2026-11-10 11:21",
-      "fb_streak": 479,
-      "fb_skip_until": 1798095108
+      "fb_streak": 480,
+      "fb_skip_until": 1798100504
     },
     {
       "name": "PDF-XChange Pro",
@@ -1895,17 +1895,17 @@
       "icon": "FP",
       "icon_color": "linear-gradient(135deg, #e53935, #b71c1c)",
       "category": "办公软件",
-      "version": "2026.2.2.39862",
+      "version": "2026.2.2.72127",
       "download_url": "https://cdn01.foxitsoftware.com/product/Editor/desktop/win/2026.2.2/FoxitPDFEditor202622_L10N_Setup_Website_x64.exe",
       "download_url_with_params": "https://cdn01.foxitsoftware.com/product/Editor/desktop/win/2026.2.2/FoxitPDFEditor202622_L10N_Setup_Website_x64.exe",
       "downloads": [],
       "size": 734003200,
       "size_mb": 700.0,
-      "last_modified": "2026-12-01",
+      "last_modified": "2026-12-24",
       "md5": "",
       "official_site": "https://www.foxit.com/pdf-editor/version-history.html",
       "update_items": [],
-      "detected_at": "2026-12-01 14:05",
+      "detected_at": "2026-12-24 15:20",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -2811,8 +2811,8 @@
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
-      "size": 42781900,
-      "size_mb": 40.8,
+      "size": 35613736,
+      "size_mb": 34.0,
       "last_modified": "2026-12-11",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
