@@ -810,25 +810,25 @@ PRODUCTS = [
         'icon': 'W',
         'icon_color': 'linear-gradient(135deg, #e74c3c, #f39c12)',
         'category': '办公软件',
-        # 官方下载中心的数据接口（ep.wps.cn/download 页 JS 的数据源）：href 即最新
-        # 安装包直链，文件名带完整版本号（WPSPro_12.1.0.29161.exe），版本/直链全自动。
-        # 原 fixed 纯手动维护，版本一停就是几个月（26899 停了 4 个月实测），根治。
+        # 版本/日期/直链全从 360 宝库详情页抓（用户指定源）：官方 ep 接口滞后（实测
+        # 2 个月还挂旧包 29161），官网下载页 403 反爬。页面 hero 元数据给「版本/大小/
+        # 更新时间」，普通下载按钮的 bu-data 属性（base64 分段）藏官方 CDN 直链
+        # （W.P.S.50.513.exe），文件名每版都换，必须跟着抓，写死必停更。
         'detect_type': 'scrape',
-        'check_url': 'https://www.wps.cn/epDownload',
-        # 多候选正则 + 段数放宽 2-4 段防官方口径变化（VueScan 教训）；
-        # 首选锚定 WPS2023 路径防串到 PDF 等其他产品，兜底纯文件名
-        'version_regex': [
-            r'WPS2023/WPSPro_(\d+(?:\.\d+){1,3})\.exe',
-            r'WPSPro_(\d+(?:\.\d+){1,3})\.exe',
-        ],
-        'download_url_regex': r'(https://[^"]+?/WPS2023/WPSPro_[\d.]+\.exe)',
-        'referer': 'https://ep.wps.cn/',
-        # 接口无发布日：用包体 Last-Modified 直通（=真实上架日，不被"检测日"抬高）
+        'check_url': 'https://baoku.360.cn/qbfl/104693057.html',
+        'version_regex': r'bk-hero-meta-value">(\d+(?:\.\d+){1,3})</div>\s*<div class="bk-hero-meta-label">版本',
+        'date_regex': r'bk-hero-meta-value">(\d{4}-\d{2}-\d{2})</div>\s*<div class="bk-hero-meta-label">更新时间',
+        'size_regex_mb': r'bk-hero-meta-value">([\d.]+)\s*(KB|MB|GB)</div>\s*<div class="bk-hero-meta-label">大小',
+        'download_url_regex': r'normal-down-btn"[^>]*bu-data="([^"]+)"',
+        'download_url_bu_data': True,
+        'prefer_scraped_version': True,
+        'prefer_scraped_date': True,
+        # 页面明示「更新时间」是发布日口径（用户核实 2026-12-16），直通不被检测日抬高
         'date_authority': 'detector',
         'version_authority': 'page',
-        'version': '12.1.0.29161',
-        'date': '2026-10-19',
-        'download_url': 'https://wps-cn-ep.wpscdn.cn/wps/download/ep/WPS2023/WPSPro_12.1.0.29161.exe',
+        'version': '12.1.0.30321',
+        'date': '2026-12-16',
+        'download_url': 'https://pc-package.wpscdn.cn/wps/download/W.P.S.50.513.exe',
         'skip_md5': True,
         'official_site': 'https://ep.wps.cn/download',
     },
@@ -7578,6 +7578,23 @@ def detect_scrape(product):
                 scraped_download_url = m.group(1)
                 # 解码HTML实体
                 scraped_download_url = scraped_download_url.replace('&amp;', '&')
+                # download_url_bu_data：360宝库把直链拆成 base64 分段藏进 bu-data 属性
+                # （|{3,} 分隔，首段是 scheme）。不解码只能拿到「安全下载」包装包，
+                # 「普通下载」的官方 CDN 直链要按分段拼回来。
+                if product.get('download_url_bu_data'):
+                    import base64 as _b64
+                    segs = []
+                    for _p in re.split(r'\|{3,}', scraped_download_url):
+                        if not _p:
+                            continue
+                        try:
+                            segs.append(_b64.b64decode(_p + '=' * (-len(_p) % 4)).decode('utf-8', 'ignore'))
+                        except Exception:
+                            pass
+                    if segs:
+                        scraped_download_url = (segs[0] + '//' + '/'.join(segs[1:])
+                                                if segs[0].endswith(':') else '/'.join(segs))
+                        print(f"  bu-data 解码直链: {scraped_download_url[:80]}...")
                 # 相对URL转换为完整URL
                 if scraped_download_url.startswith('forum.php') or scraped_download_url.startswith('/'):
                     from urllib.parse import urljoin
