@@ -818,35 +818,56 @@ PRODUCTS = [
         'icon': 'W',
         'icon_color': 'linear-gradient(135deg, #e74c3c, #f39c12)',
         'category': '办公软件',
-        # 双源取新（用户要求）：官方 ep 接口 + 360 宝库，谁的版本新就整套推谁的
-        # 「版本 + 直链」。两边不同步是常态（ep 实测滞后 2 个月还挂旧包 29161，
-        # 官网下载页 403 反爬），单盯一边必停更。
-        # 360 页 hero 元数据给「版本/大小/更新时间」，普通下载按钮的 bu-data 属性
-        # （base64 分段）藏官方 CDN 直链（W.P.S.50.513.exe），文件名每版都换必须跟着抓。
+        # 专业版走官方 ep 接口（ep.wps.cn/download 的数据源）：href 即最新
+        # 安装包直链，文件名带完整版本号（WPSPro_12.1.0.29161.exe）。
+        # ⚠️ 360 宝库那条是「个人版」（12.1.0.30321），不是本产品，别再混源。
+        'detect_type': 'scrape',
+        'check_url': 'https://www.wps.cn/epDownload',
+        'version_regex': [
+            r'WPS2023/WPSPro_(\d+(?:\.\d+){1,3})\.exe',
+            r'WPSPro_(\d+(?:\.\d+){1,3})\.exe',
+        ],
+        'download_url_regex': r'(https://[^"]+?/WPS2023/WPSPro_[\d.]+\.exe)',
+        'referer': 'https://ep.wps.cn/',
+        # 接口无发布日：用包体 Last-Modified 直通（=官方上传日 2026-10-19）
+        'date_authority': 'detector',
+        'version_authority': 'page',
+        'prefer_scraped_version': True,
+        'version': '12.1.0.29161',
+        'date': '2026-10-19',
+        'download_url': 'https://wps-cn-ep.wpscdn.cn/wps/download/ep/WPS2023/WPSPro_12.1.0.29161.exe',
+        'skip_md5': True,
+        'official_site': 'https://ep.wps.cn/download',
+    },
+    {
+        'name': 'WPS Office Personal',
+        'name_cn': 'WPS Office 2023 个人版',
+        'icon': 'WP',
+        'icon_color': 'linear-gradient(135deg, #e74c3c, #c0392b)',
+        'category': '办公软件',
+        # 个人版：版本/日期从 360 宝库详情页抓（官网 www.wps.cn 是 JS 壳 + 403 反爬，
+        # 360 页口径与官网弹窗一致：12.1.0.30321 / 2026-12-16）。
+        # x64 直链在 official-package CDN 上，文件号是独立计数器（版本 30321、
+        # 包 30323，写死必停更）：download_url_window 以版本构建号为中心小窗口
+        # 探 CDN 实物定位直链，取命中的最大号。
         'detect_type': 'scrape',
         'check_url': 'https://baoku.360.cn/qbfl/104693057.html',
         'version_regex': r'bk-hero-meta-value">(\d+(?:\.\d+){1,3})</div>\s*<div class="bk-hero-meta-label">版本',
         'date_regex': r'bk-hero-meta-value">(\d{4}-\d{2}-\d{2})</div>\s*<div class="bk-hero-meta-label">更新时间',
-        'size_regex_mb': r'bk-hero-meta-value">([\d.]+)\s*(KB|MB|GB)</div>\s*<div class="bk-hero-meta-label">大小',
-        'download_url_regex': r'normal-down-btn"[^>]*bu-data="([^"]+)"',
-        'download_url_bu_data': True,
-        # 第二源：官方 ep 接口（JSON，href 即 WPS2023/WPSPro_*.exe 直链、文件名带版本）
-        'alt_check_url': 'https://www.wps.cn/epDownload',
-        'alt_version_regex': [
-            r'WPS2023/WPSPro_(\d+(?:\.\d+){1,3})\.exe',
-            r'WPSPro_(\d+(?:\.\d+){1,3})\.exe',
-        ],
-        'alt_download_url_regex': r'(https://[^"]+?/WPS2023/WPSPro_[\d.]+\.exe)',
+        'download_url_window': {
+            'template': 'https://official-package.wpscdn.cn/wps/download/WPS_Setup_x64_{n}.exe',
+            'back': 4,
+            'span': 16,
+        },
         'prefer_scraped_version': True,
         'prefer_scraped_date': True,
-        # 页面明示「更新时间」是发布日口径（用户核实 2026-12-16），直通不被检测日抬高
+        # 页面明示「更新时间」= 官方发布日（用户核实 2026-12-16），直通不被检测日抬高
         'date_authority': 'detector',
-        'version_authority': 'page',
         'version': '12.1.0.30321',
         'date': '2026-12-16',
-        'download_url': 'https://pc-package.wpscdn.cn/wps/download/W.P.S.50.513.exe',
+        'download_url': 'https://official-package.wpscdn.cn/wps/download/WPS_Setup_x64_30323.exe',
         'skip_md5': True,
-        'official_site': 'https://ep.wps.cn/download',
+        'official_site': 'https://www.wps.cn/',
     },
     {
         'name': 'Shandou Downloader',
@@ -7812,6 +7833,41 @@ def detect_scrape(product):
                     print(f"  ℹ️ CDN 实物更新: {version} ({_base3} -> {_nv2}, {_nsz2 / 1024 / 1024:.0f}MB)")
                 else:
                     print(f"  ℹ️ CDN 实物核对: {_nv2} 无更新, 体积 {_nsz2 / 1024 / 1024:.0f}MB")
+
+    # download_url_window：直链文件号是独立计数器（WPS 个人版：版本 30321、包 30323），
+    # 写死必停更。以版本里最大的构建号为中心小窗口探 CDN 实物（Range GET 1 字节取
+    # Content-Range 总量），取命中的最大号当直链；全落空就沿用配置里的兜底直链。
+    _dw = product.get('download_url_window')
+    if _dw and scraped_version:
+        _dbn = 0
+        for _s in reversed(str(scraped_version).split('.')):
+            if _s.isdigit() and int(_s) > 1000:
+                _dbn = int(_s)
+                break
+        if _dbn:
+            _back = int(_dw.get('back', 4))
+            _span = int(_dw.get('span', 16))
+
+            def _probe_link(_n):
+                _u = _dw['template'].format(n=_n)
+                try:
+                    _rq = urllib.request.Request(
+                        _u, headers={'User-Agent': UA, 'Range': 'bytes=0-0'})
+                    with urllib.request.urlopen(_rq, timeout=20) as _rs:
+                        _cr = _rs.headers.get('Content-Range', '') or ''
+                        _sz = int(_cr.rsplit('/', 1)[1]) if '/' in _cr else 0
+                    return (_n, _u, _sz) if _sz > 10 * 1024 * 1024 else None
+                except Exception:
+                    return None
+
+            with ThreadPoolExecutor(max_workers=8) as _ex:
+                _links = [r for r in _ex.map(_probe_link, range(_dbn - _back, _dbn + _span + 1)) if r]
+            if _links:
+                _n2, _u2, _sz2 = max(_links)
+                scraped_download_url = _u2
+                print(f"  ℹ️ 直链窗口定位: {_u2.rsplit('/', 1)[-1]} (版本构建 {_dbn}, {_sz2 / 1024 / 1024:.0f}MB)")
+            else:
+                print(f"  ⚠️ 直链窗口无命中（{_dbn - _back}..{_dbn + _span}），沿用配置兜底直链")
 
     # 下载链接：优先使用抓取到的，其次用配置的
     # 如果配置了url_pattern，根据版本号动态构造URL（如AIDA64）
