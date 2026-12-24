@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T03:51:43.790178+00:00",
+  "updated_at": "2026-12-24T04:06:23.810723+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798689044&P2=404&P3=2&P4=SbHSC0uj2IblOwM4cwS3eqSl2udf6%2fOKfmZg2GmbPpVNty5HTYyTBHmJylo%2bJKzuyaKTwZBO8iRnAWguF8Bbgg%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798689044&P2=404&P3=2&P4=SbHSC0uj2IblOwM4cwS3eqSl2udf6%2fOKfmZg2GmbPpVNty5HTYyTBHmJylo%2bJKzuyaKTwZBO8iRnAWguF8Bbgg%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798689962&P2=404&P3=2&P4=Hm5rQAIIZL2Hvg%2fXSjYAyUrXtYeCF7HxOlpV9xin%2bIddvJ%2bYPJIKJ%2fT9sId338aGgkWpP7GwejfqbXB0XQnEwA%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798689962&P2=404&P3=2&P4=Hm5rQAIIZL2Hvg%2fXSjYAyUrXtYeCF7HxOlpV9xin%2bIddvJ%2bYPJIKJ%2fT9sId338aGgkWpP7GwejfqbXB0XQnEwA%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -1166,8 +1166,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 540,
-      "fb_skip_until": 1798084343
+      "fb_streak": 541,
+      "fb_skip_until": 1798088783
     },
     {
       "name": "AnyDesk",
@@ -1638,17 +1638,17 @@
       "icon": "79",
       "icon_color": "linear-gradient(135deg, #e74c3c, #c0392b)",
       "category": "便携软件",
-      "version": "2026.12.23",
+      "version": "2026.12.24",
       "download_url": "https://disk.yandex.ru/d/D8xbOSd7XAUbug",
       "download_url_with_params": "https://disk.yandex.ru/d/D8xbOSd7XAUbug",
       "downloads": [],
       "size": 0,
       "size_mb": 0,
-      "last_modified": "2026-12-23",
+      "last_modified": "2026-12-24",
       "md5": "",
       "official_site": "https://disk.yandex.ru/d/D8xbOSd7XAUbug",
       "update_items": [],
-      "detected_at": "2026-12-23 08:51",
+      "detected_at": "2026-12-24 12:06",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -2499,8 +2499,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 494,
-      "fb_skip_until": 1798084343
+      "fb_streak": 495,
+      "fb_skip_until": 1798088783
     },
     {
       "name": "BitComet",
