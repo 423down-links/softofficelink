@@ -1665,8 +1665,16 @@ PRODUCTS = [
         'category': '办公软件',
         'detect_type': 'scrape',
         'check_url': 'https://www.foxit.com/pdf-editor/version-history.html',
-        'version_regex': r'(\d{4}\.\d+\.\d+\.\d+)',
-        'date_regex': r'([A-Za-z]+ \d+, 20\d{2})',
+        # 同 LTSC：JSON 条目锚定 releaseType=subscription + platform=windows。
+        # 裸正则会抓到 mac 的 build（72xxx，实测线上挂过 2026.2.2.72127），
+        # 真实 Windows 包体号是 39862（PE 实证）。
+        'version_regex': r'\{[^{}]*?Version (20\d\d\.\d+\.\d+\.\d+)[^{}]*?releaseType[^{}]*?subscription[^{}]*?platform[^{}]*?windows',
+        'date_regex': r'\{[^{}]*?Version 20\d\d\.\d+\.\d+\.\d+[^{}]*?Release Date: ([A-Za-z]+ \d+, 20\d{2})[^{}]*?releaseType[^{}]*?subscription[^{}]*?platform[^{}]*?windows',
+        'prefer_scraped_version': True,
+        'version_authority': 'page',
+        'prefer_scraped_date': True,
+        'date_authority': 'detector',
+        'cdn_probe_patch': 2,
         # 直链按版本动态拼（目录=版本前三段、文件名=前三段去点，x64），
         # 版本一更新链接自动跟上，不再停在旧版目录（2026.2.1 教训）
         'url_pattern': 'https://cdn01.foxitsoftware.com/product/Editor/desktop/win/{major3}/FoxitPDFEditor{major3_nodot}_L10N_Setup_Website_x64.exe',
@@ -1682,11 +1690,21 @@ PRODUCTS = [
         'category': '办公软件',
         'detect_type': 'scrape',
         'check_url': 'https://www.foxit.com/pdf-editor/version-history.html',
-        'version_regex': r'(14\.\d+\.\d+\.\d+)',
-        'date_regex': r'([A-Za-z]+ \d+, 20\d{2})',
+        # 版本历史页是内嵌 JSON（引号转义），mac/windows 同版本条目相邻、裸正则会把
+        # mac 的 build（69xxx）当 Windows 包版本。用 [^{}] 限单条目并锚死
+        # releaseType=perpetual（买断/LTSC）+ platform=windows。
+        # ⚠️ 该页滞后（实测 14.0.10 已上架 CDN、页还挂 14.0.9）：cdn_probe_patch 按
+        # 补丁段向前探 CDN 实物兜底，版本取包内 PE 真实号，页面跟上后自动回归页面口径。
+        'version_regex': r'\{[^{}]*?Version (14\.\d+\.\d+\.\d+)[^{}]*?releaseType[^{}]*?perpetual[^{}]*?platform[^{}]*?windows',
+        'date_regex': r'\{[^{}]*?Version 14\.\d+\.\d+\.\d+[^{}]*?Release Date: ([A-Za-z]+ \d+, 20\d{2})[^{}]*?releaseType[^{}]*?perpetual[^{}]*?platform[^{}]*?windows',
+        'prefer_scraped_version': True,
+        'version_authority': 'page',
+        'prefer_scraped_date': True,
+        'date_authority': 'detector',
+        'cdn_probe_patch': 3,
         # LTSC 线是 x86 包，同样按版本前三段动态拼直链
         'url_pattern': 'https://cdn01.foxitsoftware.com/product/Editor/desktop/win/{major3}/FoxitPDFEditor{major3_nodot}_L10N_Setup_Website_x86.exe',
-        'download_url': 'https://cdn01.foxitsoftware.com/product/Editor/desktop/win/14.0.9/FoxitPDFEditor1409_L10N_Setup_Website_x86.exe',
+        'download_url': 'https://cdn01.foxitsoftware.com/product/Editor/desktop/win/14.0.10/FoxitPDFEditor14010_L10N_Setup_Website_x86.exe',
         'official_site': 'https://www.foxit.com/pdf-editor/version-history.html',
         'size': 500 * 1024 * 1024,
     },
@@ -7739,6 +7757,53 @@ def detect_scrape(product):
                 print(f"  ℹ️ CDN 日期探测: {version} -> {_nv} ({_nsz / 1024 / 1024:.1f}MB)")
                 version = _nv
                 scraped_date = f"{_nv[:4]}-{_nv[4:6]}-{_nv[6:]}"
+
+    # CDN 实物向前探测（cdn_probe_patch）：发布页滞后时（Foxit LTSC 实测 14.0.10
+    # 已上架 CDN、版本历史页还挂 14.0.9）按补丁段 +1..+N 拼 url_pattern 探 CDN 实物，
+    # 存在即采用——版本取包内 PE 真实号（取不到退回三段号），日期走新包 Last-Modified。
+    # 基线版本也一起探：cdn01 302 到签名 R2 后 HEAD 拿不到 Content-Length，
+    # Range GET 取 1 字节能拿到 Content-Range 总量和 Last-Modified，顺手校正体积。
+    # 页面跟上后两边一致，探测自然落空，回归页面口径。
+    _pp = int(product.get('cdn_probe_patch', 0) or 0)
+    if _pp and product.get('url_pattern') and version:
+        _vp2 = str(version).split('.')
+        if len(_vp2) >= 3 and _vp2[2].isdigit():
+            _base3 = f'{_vp2[0]}.{_vp2[1]}.{int(_vp2[2])}'
+            _pcands = [_base3] + [f'{_vp2[0]}.{_vp2[1]}.{int(_vp2[2]) + _i}' for _i in range(1, _pp + 1)]
+
+            def _probe_patch(_v):
+                _u = product['url_pattern'].format(
+                    ver=_v, ver_dot=_v.replace('.', ''), ver_us=_v.replace('.', '_'),
+                    year=(scraped_date or '')[:4] or str(datetime.now(timezone.utc).year),
+                    major=_vp2[0], major_minor=f'{_vp2[0]}.{_vp2[1]}',
+                    major_minor_underscore=f'{_vp2[0]}_{_vp2[1]}',
+                    major3=_v, major3_nodot=_v.replace('.', ''), build='')
+                try:
+                    _req = urllib.request.Request(
+                        _u, headers={'User-Agent': UA, 'Range': 'bytes=0-0'})
+                    with urllib.request.urlopen(_req, timeout=30) as _r:
+                        _cr = _r.headers.get('Content-Range', '') or ''
+                        _sz = int(_cr.rsplit('/', 1)[1]) if '/' in _cr else 0
+                        _lm = _r.headers.get('Last-Modified', '') or ''
+                    return (_v, _u, _sz, parse_date(_lm) if _lm else '') if _sz > 10 * 1024 * 1024 else None
+                except Exception:
+                    return None
+
+            with ThreadPoolExecutor(max_workers=4) as _ex:
+                _phits = [r for r in _ex.map(_probe_patch, _pcands) if r]
+            if _phits:
+                _nv2, _nu2, _nsz2, _nd2 = max(_phits, key=lambda r: _ver_tuple(r[0]))
+                scraped_size = _nsz2   # 体积以 CDN 实物为准
+                if _ver_newer(_nv2, _base3):
+                    try:
+                        _pe_v = get_pe_version(_nu2) or ''
+                    except Exception:
+                        _pe_v = ''
+                    version = _pe_v if re.fullmatch(r'\d+(?:\.\d+){1,3}', _pe_v) else _nv2
+                    scraped_date = _nd2   # 页面日期属旧版本，改用新包上架日
+                    print(f"  ℹ️ CDN 实物更新: {version} ({_base3} -> {_nv2}, {_nsz2 / 1024 / 1024:.0f}MB)")
+                else:
+                    print(f"  ℹ️ CDN 实物核对: {_nv2} 无更新, 体积 {_nsz2 / 1024 / 1024:.0f}MB")
 
     # 下载链接：优先使用抓取到的，其次用配置的
     # 如果配置了url_pattern，根据版本号动态构造URL（如AIDA64）
