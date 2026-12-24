@@ -177,9 +177,17 @@ PRODUCTS = [
         'category': '影音娱乐',
         'detect_type': 'scrape',
         'check_url': 'https://y.qq.com/download/download.html',
-        'version_regex': r'最新版:(\d+\.\d+\.\d+)',
-        'version': '22.6.1',
-        'date': '2026-09-02',
+        # 版本/日期都锚定「Windows PC」块（页面并列 Mac/Linux/手机端各自的「最新版:」）。
+        # ⚠️ 必须配 prefer_scraped_version：不配时抓到的新版被「以配置为准」丢弃，
+        # 永远停在入库兜底值（22.6.1 卡 9 月的根因）。
+        'version_regex': r'Windows PC[\s\S]{0,200}?最新版[:：]\s*(\d+(?:\.\d+)+)',
+        'date_regex': r'Windows PC[\s\S]{0,400}?发布时间[:：]\s*(\d{4}-\d{2}-\d{2})',
+        'prefer_scraped_version': True,
+        'prefer_scraped_date': True,
+        # 页面明示「发布时间」是真实发布日（铁律3），直通不被检测日抬高
+        'date_authority': 'detector',
+        'version': '22.9.3',
+        'date': '2026-12-15',
         'download_url': 'https://y.qq.com/download/download.html',
         'official_site': 'https://y.qq.com/download/download.html',
     },
@@ -287,12 +295,18 @@ PRODUCTS = [
         'icon': '网',
         'icon_color': 'linear-gradient(135deg, #e60026, #ff4d4f)',
         'category': '影音娱乐',
-        'detect_type': 'increment',
-        'base_version': '3.1.40.205461',
-        'url_pattern': 'https://d8.music.126.net/dmusic2/NeteaseCloudMusic_Music_official_{ver}_64.exe',
-        'param_format': '',
-        'channel': '',
-        'referer': 'https://music.163.com/',
+        # 官网 SPA 不露版本号，但藏了永久短链 /download/pc/latest：按 UA 302 到当前版
+        # 完整包（脚本 Win64 UA → _64.exe），版本号就在 Location 文件名里，一步到位。
+        # 原 increment 逐段递增追不上「minor+build 双段同时跳」（3.1.40.205461 →
+        # 3.1.45.205680，minor +5 且 build +219），永远卡旧版，改 redirect 根治。
+        'detect_type': 'redirect',
+        'check_url': 'https://music.163.com/download/pc/latest',
+        'version_regex': r'NeteaseCloudMusic_Music_official_([\d.]+)_64\.exe',
+        'version': '3.1.45.205680',
+        # 发布日期 = 包体 Last-Modified（官方上传日），直通不被检测日抬高
+        'date_authority': 'detector',
+        'skip_md5': True,
+        'download_url': 'https://d8.music.126.net/dmusic2/NeteaseCloudMusic_Music_official_3.1.45.205680_64.exe',
         'official_site': 'https://music.163.com/#/download',
     },
     {
