@@ -810,10 +810,11 @@ PRODUCTS = [
         'icon': 'W',
         'icon_color': 'linear-gradient(135deg, #e74c3c, #f39c12)',
         'category': '办公软件',
-        # 版本/日期/直链全从 360 宝库详情页抓（用户指定源）：官方 ep 接口滞后（实测
-        # 2 个月还挂旧包 29161），官网下载页 403 反爬。页面 hero 元数据给「版本/大小/
-        # 更新时间」，普通下载按钮的 bu-data 属性（base64 分段）藏官方 CDN 直链
-        # （W.P.S.50.513.exe），文件名每版都换，必须跟着抓，写死必停更。
+        # 双源取新（用户要求）：官方 ep 接口 + 360 宝库，谁的版本新就整套推谁的
+        # 「版本 + 直链」。两边不同步是常态（ep 实测滞后 2 个月还挂旧包 29161，
+        # 官网下载页 403 反爬），单盯一边必停更。
+        # 360 页 hero 元数据给「版本/大小/更新时间」，普通下载按钮的 bu-data 属性
+        # （base64 分段）藏官方 CDN 直链（W.P.S.50.513.exe），文件名每版都换必须跟着抓。
         'detect_type': 'scrape',
         'check_url': 'https://baoku.360.cn/qbfl/104693057.html',
         'version_regex': r'bk-hero-meta-value">(\d+(?:\.\d+){1,3})</div>\s*<div class="bk-hero-meta-label">版本',
@@ -821,6 +822,13 @@ PRODUCTS = [
         'size_regex_mb': r'bk-hero-meta-value">([\d.]+)\s*(KB|MB|GB)</div>\s*<div class="bk-hero-meta-label">大小',
         'download_url_regex': r'normal-down-btn"[^>]*bu-data="([^"]+)"',
         'download_url_bu_data': True,
+        # 第二源：官方 ep 接口（JSON，href 即 WPS2023/WPSPro_*.exe 直链、文件名带版本）
+        'alt_check_url': 'https://www.wps.cn/epDownload',
+        'alt_version_regex': [
+            r'WPS2023/WPSPro_(\d+(?:\.\d+){1,3})\.exe',
+            r'WPSPro_(\d+(?:\.\d+){1,3})\.exe',
+        ],
+        'alt_download_url_regex': r'(https://[^"]+?/WPS2023/WPSPro_[\d.]+\.exe)',
         'prefer_scraped_version': True,
         'prefer_scraped_date': True,
         # 页面明示「更新时间」是发布日口径（用户核实 2026-12-16），直通不被检测日抬高
@@ -7628,6 +7636,54 @@ def detect_scrape(product):
                     scraped_version = wg_ver
             else:
                 scraped_version = wg_ver
+
+    # 第二页面源（alt_check_url）：与主源同构的另一个页面/接口，双源取新——
+    # 谁的版本新就整套采用谁的「版本 + 直链 + 日期」。同产品多渠道不同步时
+    # （WPS 官方 ep 接口 vs 360 宝库，ep 滞后 2 个月是常态），单盯一边必停更。
+    alt_check_url = product.get('alt_check_url')
+    if alt_check_url and (not scraped_version or prefer_scraped_hint(product)):
+        try:
+            _req2 = urllib.request.Request(alt_check_url, headers={'User-Agent': UA})
+            with urllib.request.urlopen(_req2, timeout=20) as _resp2:
+                html2 = _decode_page(_resp2.read())
+            _alt_res = product.get('alt_version_regex') or []
+            if not isinstance(_alt_res, list):
+                _alt_res = [_alt_res]
+            alt_ver = ''
+            for _r2 in _alt_res:
+                if not _r2:
+                    continue
+                _m2 = re.search(_r2, html2, re.I)
+                if _m2:
+                    alt_ver = _m2.group(1)
+                    break
+            if alt_ver:
+                print(f"  第二源版本: {alt_ver} ({alt_check_url[:50]})")
+                if not scraped_version or _ver_newer(alt_ver, scraped_version):
+                    alt_dl = ''
+                    if product.get('alt_download_url_regex'):
+                        _m3 = re.search(product['alt_download_url_regex'], html2, re.I)
+                        alt_dl = _m3.group(1) if _m3 else ''
+                    if product.get('alt_download_url_regex') and not alt_dl:
+                        # 防版本/直链错配：新版本没配到直链就整套不切
+                        print(f"  ⚠️ 第二源版本新但直链没抓到，不切换")
+                    else:
+                        print(f"  ℹ️ 整套改用第二源: {alt_ver} (主源 {scraped_version or '空'})")
+                        scraped_version = alt_ver
+                        if product.get('alt_download_url_regex'):
+                            scraped_download_url = alt_dl
+                        # 日期/体积跟着换源：主源的日期/体积属于另一个包，
+                        # 第二源页面无发布日时清空走包体 Last-Modified
+                        scraped_date = ''
+                        scraped_size = 0
+                        if product.get('alt_date_regex'):
+                            _m4 = re.search(product['alt_date_regex'], html2, re.I)
+                            if _m4:
+                                scraped_date = parse_date(_m4.group(1))
+                else:
+                    print(f"  ℹ️ 主源版本更新（{scraped_version} > {alt_ver}），第二源不采用")
+        except Exception as e:
+            print(f"  ⚠️ 第二源抓取失败: {e}")
 
     # 版本号决策：默认优先使用配置的默认版本号，配置prefer_scraped_version时优先使用抓取版本
     prefer_scraped = product.get('prefer_scraped_version', False)
