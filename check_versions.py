@@ -124,6 +124,14 @@ PRODUCTS = [
         # 数值上比真实版本大，会把防降级拦截误触发，导致页面永远显示 4.1.15.1000。
         'nsis_version': True,
         'version_authority': 'nsis',
+        # ⚠️ 微信换新是「URL 不变、包体原地换」，只有重读 install.7z 才能拿到新内层版本。
+        # NSIS 冷读约 46s+，60s 默认看门狗在 CI 里连续超时（实测被退避踢进缓冲期、
+        # 版本一直停旧），留足 150s。
+        'detect_timeout': 150,
+        # URL 只按前三段拼（WeChatWin_4.2.2.exe），展示版本是 NSIS 内层四段号
+        # （4.2.2.13）；探测起点必须截断到三段，否则拼出 WeChatWin_4.2.2.8.exe
+        # 全 404、整轮探测作废（版本停更的根因，Camtasia 同款坑）。
+        'url_ver_segments': 3,
         'url_pattern': 'https://dldir1v6.qq.com/weixin/Universal/Windows/WeChatWin_{ver}.exe',
         'param_format': '',
         'channel': '',
