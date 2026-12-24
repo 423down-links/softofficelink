@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:51:28.523052+00:00",
+  "updated_at": "2026-12-24T17:08:12.104136+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-15 21:21",
-      "fb_streak": 3,
-      "fb_skip_until": 1798131188
+      "fb_streak": 4,
+      "fb_skip_until": 1798135692
     },
     {
       "name": "WeChat",
@@ -145,7 +145,7 @@
       "official_site": "https://y.qq.com/download/download.html",
       "update_items": [],
       "detected_at": "2026-12-24 15:05",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798735843&P2=404&P3=2&P4=DOukOUzJHY7OhpufhlxyaOPei48V%2fu0fIirC7%2bbRpD7R0Dv1Kn9XYq%2bG7mBmtuMrhNoVYoVKJqYRTsGR9wuamw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798735843&P2=404&P3=2&P4=DOukOUzJHY7OhpufhlxyaOPei48V%2fu0fIirC7%2bbRpD7R0Dv1Kn9XYq%2bG7mBmtuMrhNoVYoVKJqYRTsGR9wuamw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798736742&P2=404&P3=2&P4=DPlrV2on9qap0Onwpm9Z9HR0MwxWd6sTQCuu5%2fVir4LDaLiIjGlCv6%2bFPhYmDdS7D7lIhphp2wG0Bad1RJpfKg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798736742&P2=404&P3=2&P4=DPlrV2on9qap0Onwpm9Z9HR0MwxWd6sTQCuu5%2fVir4LDaLiIjGlCv6%2bFPhYmDdS7D7lIhphp2wG0Bad1RJpfKg%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -935,8 +935,8 @@
       "official_site": "https://www.wps.cn/",
       "update_items": [],
       "detected_at": "2026-12-24 17:53",
-      "fb_streak": 4,
-      "fb_skip_until": 1798131100
+      "fb_streak": 5,
+      "fb_skip_until": 1798135692
     },
     {
       "name": "Shandou Downloader",
@@ -2832,8 +2832,8 @@
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
-      "size": 35613736,
-      "size_mb": 34.0,
+      "size": 42781900,
+      "size_mb": 40.8,
       "last_modified": "2026-12-11",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
