@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T09:29:23.679827+00:00",
+  "updated_at": "2026-12-24T09:51:44.743247+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798104076073&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798105854605&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.1",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798104075198&n=ldinst_14.1.1_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798105854267&n=ldinst_14.1.1_ld_412570_ld.exe",
       "downloads": [],
       "size": 754399208,
       "size_mb": 719.5,
@@ -124,7 +124,7 @@
       "official_site": "https://www.yy.com/web/pcyy_download/",
       "update_items": [],
       "detected_at": "2026-11-18 10:20",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -145,7 +145,7 @@
       "official_site": "https://y.qq.com/download/download.html",
       "update_items": [],
       "detected_at": "2026-12-24 15:05",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798708866&P2=404&P3=2&P4=aXl6w3rHum9AsB90uUQ5G9%2fw2hQzbw6xu%2fccaoYmsISwLb5slzA2rQhVPmaTTtQsC2sEuPqsHqafvCu2DhT%2baQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798708866&P2=404&P3=2&P4=aXl6w3rHum9AsB90uUQ5G9%2fw2hQzbw6xu%2fccaoYmsISwLb5slzA2rQhVPmaTTtQsC2sEuPqsHqafvCu2DhT%2baQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798710645&P2=404&P3=2&P4=Cz0Ng21Fxl25Jblq7KC5BMWJUUaXC9KjfOiL5X4baokWWYDAmBvwocrwrxVz8BfM8%2fgcq1EI9TY88nwHHN%2f2zg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798710645&P2=404&P3=2&P4=Cz0Ng21Fxl25Jblq7KC5BMWJUUaXC9KjfOiL5X4baokWWYDAmBvwocrwrxVz8BfM8%2fgcq1EI9TY88nwHHN%2f2zg%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -334,7 +334,7 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -1145,8 +1145,8 @@
       "official_site": "https://tracker-software.com/product/pdf-xchange-editor/history",
       "update_items": [],
       "detected_at": "2026-11-10 11:21",
-      "fb_streak": 481,
-      "fb_skip_until": 1798105467
+      "fb_streak": 482,
+      "fb_skip_until": 1798109504
     },
     {
       "name": "PDF-XChange Pro",
@@ -2790,8 +2790,8 @@
       "download_url": "https://gpumagick.com/downloads/files/2026/fm2/FurMark_2.12.0.0_win64.zip",
       "download_url_with_params": "https://gpumagick.com/downloads/files/2026/fm2/FurMark_2.12.0.0_win64.zip",
       "downloads": [],
-      "size": 40205002,
-      "size_mb": 38.3,
+      "size": 65536,
+      "size_mb": 0.1,
       "last_modified": "2026-12-21",
       "md5": "",
       "official_site": "https://www.geeks3d.com/furmark/",
@@ -2811,8 +2811,8 @@
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
-      "size": 42781900,
-      "size_mb": 40.8,
+      "size": 35613736,
+      "size_mb": 34.0,
       "last_modified": "2026-12-11",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
@@ -3185,17 +3185,17 @@
       "icon": "HG",
       "icon_color": "linear-gradient(135deg, #e74c3c, #c0392b)",
       "category": "影音播放",
-      "version": "1.2.38",
-      "download_url": "https://github.com/yangbin1322/hongguo-player/releases/download/v1.2.38/hongguo-v1.2.38-windows-amd64.zip",
-      "download_url_with_params": "https://github.com/yangbin1322/hongguo-player/releases/download/v1.2.38/hongguo-v1.2.38-windows-amd64.zip",
+      "version": "1.2.39",
+      "download_url": "https://github.com/yangbin1322/hongguo-player/releases/download/v1.2.39/hongguo-v1.2.39-windows-amd64.zip",
+      "download_url_with_params": "https://github.com/yangbin1322/hongguo-player/releases/download/v1.2.39/hongguo-v1.2.39-windows-amd64.zip",
       "downloads": [],
-      "size": 19962590,
-      "size_mb": 19.0,
-      "last_modified": "2026-12-17",
+      "size": 20008544,
+      "size_mb": 19.1,
+      "last_modified": "2026-12-24",
       "md5": "",
       "official_site": "https://hongguo.235698.xyz/download",
       "update_items": [],
-      "detected_at": "2026-12-23 19:21",
+      "detected_at": "2026-12-24 17:50",
       "fb_streak": 0,
       "fb_skip_until": 0
     }
