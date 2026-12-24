@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T15:23:36.647398+00:00",
+  "updated_at": "2026-12-24T15:32:17.258209+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-15 21:21",
-      "fb_streak": 1,
-      "fb_skip_until": 0
+      "fb_streak": 2,
+      "fb_skip_until": 1798128137
     },
     {
       "name": "WeChat",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798730467&P2=404&P3=2&P4=TWX6%2fZMs674%2fa0BPonF4srfZtLg7uCvafSJjoH9V%2f7pFX9iERYMDqLqEtbVI94KeTgdEdXX%2foEpIuPqzyQx2uA%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798730467&P2=404&P3=2&P4=TWX6%2fZMs674%2fa0BPonF4srfZtLg7uCvafSJjoH9V%2f7pFX9iERYMDqLqEtbVI94KeTgdEdXX%2foEpIuPqzyQx2uA%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798730987&P2=404&P3=2&P4=bH3V7YjdqvbSFDAnakgzqeoBwk%2bdJVILowdmHsTGxr6Wo2d2ICm7U2r%2b93dEf8L7Nf%2fyE5iB3dDc2Ewwl0BIvw%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798730987&P2=404&P3=2&P4=bH3V7YjdqvbSFDAnakgzqeoBwk%2bdJVILowdmHsTGxr6Wo2d2ICm7U2r%2b93dEf8L7Nf%2fyE5iB3dDc2Ewwl0BIvw%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -578,7 +578,7 @@
       "official_site": "https://www.ntwind.com/software/winsnap.html",
       "update_items": [],
       "detected_at": "2026-10-28 01:06",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -2685,8 +2685,8 @@
       "download_url": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "download_url_with_params": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "downloads": [],
-      "size": 286154784,
-      "size_mb": 272.9,
+      "size": 283336336,
+      "size_mb": 270.2,
       "last_modified": "2026-12-16",
       "md5": "",
       "official_site": "https://www.ludashi.com/",
@@ -2832,8 +2832,8 @@
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
-      "size": 42781900,
-      "size_mb": 40.8,
+      "size": 35613736,
+      "size_mb": 34.0,
       "last_modified": "2026-12-11",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
