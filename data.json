@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T20:38:29.378597+00:00",
+  "updated_at": "2026-12-25T20:51:48.067241+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798230072468&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798231858911&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.1",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798230073526&n=ldinst_14.1.1_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798231859294&n=ldinst_14.1.1_ld_412570_ld.exe",
       "downloads": [],
       "size": 754399208,
       "size_mb": 719.5,
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798835843&P2=404&P3=2&P4=bmPRVMHd7mltfjzTu8PgHXkhCgor%2fuoVXwLvpV94QR%2bouyyPEle%2ftR06gt731ap8tluzGair2brE2pKx0FmpQw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798835843&P2=404&P3=2&P4=bmPRVMHd7mltfjzTu8PgHXkhCgor%2fuoVXwLvpV94QR%2bouyyPEle%2ftR06gt731ap8tluzGair2brE2pKx0FmpQw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798836649&P2=404&P3=2&P4=Ssfq%2f6Nhnx6yHQRPRXAk4g0ngUfmcGAToFQt6bpX4EYbgg4d3RpC0KLpjoXEDQmCnXk5xaAfRncl8eyInSbkIw%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798836649&P2=404&P3=2&P4=Ssfq%2f6Nhnx6yHQRPRXAk4g0ngUfmcGAToFQt6bpX4EYbgg4d3RpC0KLpjoXEDQmCnXk5xaAfRncl8eyInSbkIw%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -334,7 +334,7 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -1166,8 +1166,8 @@
       "official_site": "https://tracker-software.com/product/pdf-xchange-editor/history",
       "update_items": [],
       "detected_at": "2026-11-10 11:21",
-      "fb_streak": 505,
-      "fb_skip_until": 1798230115
+      "fb_streak": 506,
+      "fb_skip_until": 1798235508
     },
     {
       "name": "PDF-XChange Pro",
@@ -2755,7 +2755,7 @@
       "official_site": "https://sweetscape.com/download/",
       "update_items": [],
       "detected_at": "2026-12-09 02:05",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -2811,8 +2811,8 @@
       "download_url": "https://gpumagick.com/downloads/files/2026/fm2/FurMark_2.12.0.0_win64.zip",
       "download_url_with_params": "https://gpumagick.com/downloads/files/2026/fm2/FurMark_2.12.0.0_win64.zip",
       "downloads": [],
-      "size": 40205002,
-      "size_mb": 38.3,
+      "size": 65536,
+      "size_mb": 0.1,
       "last_modified": "2026-12-21",
       "md5": "",
       "official_site": "https://www.geeks3d.com/furmark/",
