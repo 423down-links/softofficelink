@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T20:06:46.966646+00:00",
+  "updated_at": "2026-12-25T20:21:44.372405+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798228256247&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798230072468&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.1",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798228257388&n=ldinst_14.1.1_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798230073526&n=ldinst_14.1.1_ld_412570_ld.exe",
       "downloads": [],
       "size": 754399208,
       "size_mb": 719.5,
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798833948&P2=404&P3=2&P4=n3O9rAwnI5037A95HKy12daf1%2fSg7xgxcXf0TcBkeD0yZ2d5SlNPUs3v6DRO88XCqbySLOJ11So0MOVT0f3BdQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798833948&P2=404&P3=2&P4=n3O9rAwnI5037A95HKy12daf1%2fSg7xgxcXf0TcBkeD0yZ2d5SlNPUs3v6DRO88XCqbySLOJ11So0MOVT0f3BdQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798834866&P2=404&P3=2&P4=ekb1n1KhcVzlp3MQhNuXveZ8cuv6t6MDIV%2fIs6mHKs3r18uWxMAoTy%2foMjVZD3IBV2X3RKoTtmgR%2bW%2bsQX55pg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798834866&P2=404&P3=2&P4=ekb1n1KhcVzlp3MQhNuXveZ8cuv6t6MDIV%2fIs6mHKs3r18uWxMAoTy%2foMjVZD3IBV2X3RKoTtmgR%2bW%2bsQX55pg%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -334,7 +334,7 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -1124,7 +1124,7 @@
       "official_site": "https://goldwave.ca/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -1187,8 +1187,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 571,
-      "fb_skip_until": 1798229202
+      "fb_streak": 572,
+      "fb_skip_until": 1798233704
     },
     {
       "name": "AnyDesk",
@@ -2520,8 +2520,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 525,
-      "fb_skip_until": 1798229202
+      "fb_streak": 526,
+      "fb_skip_until": 1798233704
     },
     {
       "name": "BitComet",
@@ -2811,8 +2811,8 @@
       "download_url": "https://gpumagick.com/downloads/files/2026/fm2/FurMark_2.12.0.0_win64.zip",
       "download_url_with_params": "https://gpumagick.com/downloads/files/2026/fm2/FurMark_2.12.0.0_win64.zip",
       "downloads": [],
-      "size": 40205002,
-      "size_mb": 38.3,
+      "size": 65536,
+      "size_mb": 0.1,
       "last_modified": "2026-12-21",
       "md5": "",
       "official_site": "https://www.geeks3d.com/furmark/",
