@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T16:07:04.209044+00:00",
+  "updated_at": "2026-12-25T16:23:07.279850+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798213876859&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798215670697&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.1",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798213878516&n=ldinst_14.1.1_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798215663519&n=ldinst_14.1.1_ld_412570_ld.exe",
       "downloads": [],
       "size": 754399208,
       "size_mb": 719.5,
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-15 21:21",
-      "fb_streak": 9,
-      "fb_skip_until": 1798215366
+      "fb_streak": 10,
+      "fb_skip_until": 1798219387
     },
     {
       "name": "WeChat",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798819566&P2=404&P3=2&P4=LeK5z9Kss5ecx2EL5QoVP3QYshBvH56lHPganF7600zE%2fMk8ZViTOgYC%2bNavM693bSFnp7LsG6PpKObPBPZJmw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798819566&P2=404&P3=2&P4=LeK5z9Kss5ecx2EL5QoVP3QYshBvH56lHPganF7600zE%2fMk8ZViTOgYC%2bNavM693bSFnp7LsG6PpKObPBPZJmw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798820438&P2=404&P3=2&P4=jR1eutbx%2bRVxohT4VhgpvIB4vvadhEa4bKqS4O0532uQyj8EKrp0iJlUlKiB0TZy0%2f2G0i8HPNAd9vivntlG5g%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798820438&P2=404&P3=2&P4=jR1eutbx%2bRVxohT4VhgpvIB4vvadhEa4bKqS4O0532uQyj8EKrp0iJlUlKiB0TZy0%2f2G0i8HPNAd9vivntlG5g%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -935,8 +935,8 @@
       "official_site": "https://www.wps.cn/",
       "update_items": [],
       "detected_at": "2026-12-24 17:53",
-      "fb_streak": 5,
-      "fb_skip_until": 1798214804
+      "fb_streak": 6,
+      "fb_skip_until": 1798219387
     },
     {
       "name": "Shandou Downloader",
@@ -1166,8 +1166,8 @@
       "official_site": "https://tracker-software.com/product/pdf-xchange-editor/history",
       "update_items": [],
       "detected_at": "2026-11-10 11:21",
-      "fb_streak": 502,
-      "fb_skip_until": 1798213938
+      "fb_streak": 503,
+      "fb_skip_until": 1798219387
     },
     {
       "name": "PDF-XChange Pro",
@@ -1187,8 +1187,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 568,
-      "fb_skip_until": 1798215366
+      "fb_streak": 569,
+      "fb_skip_until": 1798219387
     },
     {
       "name": "AnyDesk",
@@ -2520,8 +2520,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 522,
-      "fb_skip_until": 1798215366
+      "fb_streak": 523,
+      "fb_skip_until": 1798219387
     },
     {
       "name": "BitComet",
@@ -2811,8 +2811,8 @@
       "download_url": "https://gpumagick.com/downloads/files/2026/fm2/FurMark_2.12.0.0_win64.zip",
       "download_url_with_params": "https://gpumagick.com/downloads/files/2026/fm2/FurMark_2.12.0.0_win64.zip",
       "downloads": [],
-      "size": 40205002,
-      "size_mb": 38.3,
+      "size": 65536,
+      "size_mb": 0.1,
       "last_modified": "2026-12-21",
       "md5": "",
       "official_site": "https://www.geeks3d.com/furmark/",
