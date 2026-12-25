@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:51:43.445838+00:00",
+  "updated_at": "2026-12-25T14:08:12.221759+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-15 21:21",
-      "fb_streak": 7,
-      "fb_skip_until": 1798206820
+      "fb_streak": 8,
+      "fb_skip_until": 1798211292
     },
     {
       "name": "WeChat",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798811441&P2=404&P3=2&P4=Kyf%2bSVPTTFPSxNQufGqgYO7eY12iWa9C0LMo5b7ZC8YStwQHc2fh6OU6xszOxeW2m5ab8MxJbPpt6w1XyLpgzA%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798811441&P2=404&P3=2&P4=Kyf%2bSVPTTFPSxNQufGqgYO7eY12iWa9C0LMo5b7ZC8YStwQHc2fh6OU6xszOxeW2m5ab8MxJbPpt6w1XyLpgzA%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798812343&P2=404&P3=2&P4=m6%2bH6A1axvcUqsGlDFTFgE5hzJ%2bfiV96KgdFYje0ls70m3ygOqq8i3Jcg4VWwUNJmSSYFv7oHYrvVjYlBmnCZA%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798812343&P2=404&P3=2&P4=m6%2bH6A1axvcUqsGlDFTFgE5hzJ%2bfiV96KgdFYje0ls70m3ygOqq8i3Jcg4VWwUNJmSSYFv7oHYrvVjYlBmnCZA%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -1187,8 +1187,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 566,
-      "fb_skip_until": 1798206820
+      "fb_streak": 567,
+      "fb_skip_until": 1798211292
     },
     {
       "name": "AnyDesk",
@@ -2520,8 +2520,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 520,
-      "fb_skip_until": 1798206820
+      "fb_streak": 521,
+      "fb_skip_until": 1798211292
     },
     {
       "name": "BitComet",
