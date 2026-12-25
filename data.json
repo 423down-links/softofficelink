@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:51:44.982105+00:00",
+  "updated_at": "2026-12-25T20:06:46.966646+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798833045&P2=404&P3=2&P4=bbVcHmrOztKvqAIPfZcRGZXOnFAhAePCFmXfuv4DyaHZkxfjF1KVNyo5L72QL9DOZq91OlmP49nyC6o6wHKU8w%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798833045&P2=404&P3=2&P4=bbVcHmrOztKvqAIPfZcRGZXOnFAhAePCFmXfuv4DyaHZkxfjF1KVNyo5L72QL9DOZq91OlmP49nyC6o6wHKU8w%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798833948&P2=404&P3=2&P4=n3O9rAwnI5037A95HKy12daf1%2fSg7xgxcXf0TcBkeD0yZ2d5SlNPUs3v6DRO88XCqbySLOJ11So0MOVT0f3BdQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798833948&P2=404&P3=2&P4=n3O9rAwnI5037A95HKy12daf1%2fSg7xgxcXf0TcBkeD0yZ2d5SlNPUs3v6DRO88XCqbySLOJ11So0MOVT0f3BdQ%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -2811,8 +2811,8 @@
       "download_url": "https://gpumagick.com/downloads/files/2026/fm2/FurMark_2.12.0.0_win64.zip",
       "download_url_with_params": "https://gpumagick.com/downloads/files/2026/fm2/FurMark_2.12.0.0_win64.zip",
       "downloads": [],
-      "size": 65536,
-      "size_mb": 0.1,
+      "size": 40205002,
+      "size_mb": 38.3,
       "last_modified": "2026-12-21",
       "md5": "",
       "official_site": "https://www.geeks3d.com/furmark/",
