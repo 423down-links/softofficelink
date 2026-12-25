@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T11:23:11.616835+00:00",
+  "updated_at": "2026-12-25T11:51:58.285510+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798197655798&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798199463705&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.1",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798197654557&n=ldinst_14.1.1_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798199465219&n=ldinst_14.1.1_ld_412570_ld.exe",
       "downloads": [],
       "size": 754399208,
       "size_mb": 719.5,
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798802442&P2=404&P3=2&P4=mSH%2b0%2fA8eH6WlA1YtL0GvIn1EUqmzIV%2fCASRS%2bOqcXlVAU8n9SDF%2bSoYbC3boMS3UHXYti5NAedw7jiZgA7a8g%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798802442&P2=404&P3=2&P4=mSH%2b0%2fA8eH6WlA1YtL0GvIn1EUqmzIV%2fCASRS%2bOqcXlVAU8n9SDF%2bSoYbC3boMS3UHXYti5NAedw7jiZgA7a8g%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798804249&P2=404&P3=2&P4=dECxZd1TfRdmhG58EBtiM094hQuSklIohvyS2h0%2bxDrpTprD2MFjmOeTkyxHgHY9D2WpLoZmvehbJgTDMClKjQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798804249&P2=404&P3=2&P4=dECxZd1TfRdmhG58EBtiM094hQuSklIohvyS2h0%2bxDrpTprD2MFjmOeTkyxHgHY9D2WpLoZmvehbJgTDMClKjQ%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -935,8 +935,8 @@
       "official_site": "https://www.wps.cn/",
       "update_items": [],
       "detected_at": "2026-12-24 17:53",
-      "fb_streak": 1,
-      "fb_skip_until": 0
+      "fb_streak": 2,
+      "fb_skip_until": 1798201318
     },
     {
       "name": "Shandou Downloader",
@@ -1166,8 +1166,8 @@
       "official_site": "https://tracker-software.com/product/pdf-xchange-editor/history",
       "update_items": [],
       "detected_at": "2026-11-10 11:21",
-      "fb_streak": 499,
-      "fb_skip_until": 1798197703
+      "fb_streak": 500,
+      "fb_skip_until": 1798203118
     },
     {
       "name": "PDF-XChange Pro",
@@ -2811,8 +2811,8 @@
       "download_url": "https://gpumagick.com/downloads/files/2026/fm2/FurMark_2.12.0.0_win64.zip",
       "download_url_with_params": "https://gpumagick.com/downloads/files/2026/fm2/FurMark_2.12.0.0_win64.zip",
       "downloads": [],
-      "size": 65536,
-      "size_mb": 0.1,
+      "size": 40205002,
+      "size_mb": 38.3,
       "last_modified": "2026-12-21",
       "md5": "",
       "official_site": "https://www.geeks3d.com/furmark/",
