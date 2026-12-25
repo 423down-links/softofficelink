@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T05:52:17.596582+00:00",
+  "updated_at": "2026-12-25T06:07:12.774577+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798782664&P2=404&P3=2&P4=LFc3Gu9ioopU%2b032He2xhpQWOsVPkz%2f4PbfepEW%2fjqNbmU%2f48enhynvqBh21ofj1pIszke2%2fat3fzLSmGBAb3A%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798782664&P2=404&P3=2&P4=LFc3Gu9ioopU%2b032He2xhpQWOsVPkz%2f4PbfepEW%2fjqNbmU%2f48enhynvqBh21ofj1pIszke2%2fat3fzLSmGBAb3A%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798783566&P2=404&P3=2&P4=f%2b0Fgg%2frUCjncYcBMGyLff8UCzFoCp6ygFyZrM6aYf3rZg5c4qj0SzHu3Sh2cm93X85%2bO7rG3VB6pfpU8YaA4Q%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798783566&P2=404&P3=2&P4=f%2b0Fgg%2frUCjncYcBMGyLff8UCzFoCp6ygFyZrM6aYf3rZg5c4qj0SzHu3Sh2cm93X85%2bO7rG3VB6pfpU8YaA4Q%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -578,7 +578,7 @@
       "official_site": "https://www.ntwind.com/software/winsnap.html",
       "update_items": [],
       "detected_at": "2026-10-28 01:06",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -935,7 +935,7 @@
       "official_site": "https://www.wps.cn/",
       "update_items": [],
       "detected_at": "2026-12-24 17:53",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -1124,8 +1124,8 @@
       "official_site": "https://goldwave.ca/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
-      "fb_skip_until": 0
+      "fb_streak": 2,
+      "fb_skip_until": 1798180632
     },
     {
       "name": "EmEditor",
@@ -2755,8 +2755,8 @@
       "official_site": "https://sweetscape.com/download/",
       "update_items": [],
       "detected_at": "2026-12-09 02:05",
-      "fb_streak": 1,
-      "fb_skip_until": 0
+      "fb_streak": 2,
+      "fb_skip_until": 1798180632
     },
     {
       "name": "CPU-Z",
@@ -2811,8 +2811,8 @@
       "download_url": "https://gpumagick.com/downloads/files/2026/fm2/FurMark_2.12.0.0_win64.zip",
       "download_url_with_params": "https://gpumagick.com/downloads/files/2026/fm2/FurMark_2.12.0.0_win64.zip",
       "downloads": [],
-      "size": 40205002,
-      "size_mb": 38.3,
+      "size": 65536,
+      "size_mb": 0.1,
       "last_modified": "2026-12-21",
       "md5": "",
       "official_site": "https://www.geeks3d.com/furmark/",
