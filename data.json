@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T10:52:15.427302+00:00",
+  "updated_at": "2026-12-25T11:06:44.052468+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798800673&P2=404&P3=2&P4=VnvoluDdWL5e4a%2bQWHth2zxQh7tE7QQL9VANN%2fZVkEDTmmaO4Jk7sAi4%2bxShT%2fYc6RXa8KVR%2b0AHpg68qdH0Mg%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798800673&P2=404&P3=2&P4=VnvoluDdWL5e4a%2bQWHth2zxQh7tE7QQL9VANN%2fZVkEDTmmaO4Jk7sAi4%2bxShT%2fYc6RXa8KVR%2b0AHpg68qdH0Mg%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798801548&P2=404&P3=2&P4=T268zTel4qz08u%2bGlaRzPgOB6D6LuW%2b55lUapaDBXqbG%2bMjS1kqqoS3un0kWquDvNgkoAzyhGVbCts64oqNiPg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798801548&P2=404&P3=2&P4=T268zTel4qz08u%2bGlaRzPgOB6D6LuW%2b55lUapaDBXqbG%2bMjS1kqqoS3un0kWquDvNgkoAzyhGVbCts64oqNiPg%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -935,7 +935,7 @@
       "official_site": "https://www.wps.cn/",
       "update_items": [],
       "detected_at": "2026-12-24 17:53",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -2021,22 +2021,22 @@
       "icon": "M",
       "icon_color": "linear-gradient(135deg, #8e44ad, #6c3483)",
       "category": "资源站",
-      "version": "2026-12-22",
+      "version": "2026-12-25",
       "download_url": "https://w18.monkrus.ws/",
       "download_url_with_params": "https://w18.monkrus.ws/",
       "downloads": [],
       "size": 0,
       "size_mb": 0,
-      "last_modified": "2026-12-22",
+      "last_modified": "2026-12-25",
       "md5": "",
       "official_site": "https://w18.monkrus.ws/",
       "update_items": [
         {
-          "title": "Adobe Lightroom Classic v16.1 Multilingual",
-          "url": "https://w18.monkrus.ws/2026/12/adobe-lightroom-classic-v161.html"
+          "title": "Adobe Master Collection 2027 RUS-ENG v2",
+          "url": "https://w18.monkrus.ws/2026/12/adobe-master-collection-2027-rus-eng-v2.html"
         }
       ],
-      "detected_at": "2026-12-22 18:06",
+      "detected_at": "2026-12-25 19:05",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
