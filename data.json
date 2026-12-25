@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T07:41:56.477963+00:00",
+  "updated_at": "2026-12-25T08:08:15.726616+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-15 21:21",
-      "fb_streak": 2,
-      "fb_skip_until": 1798185196
+      "fb_streak": 3,
+      "fb_skip_until": 1798188795
     },
     {
       "name": "WeChat",
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798789256&P2=404&P3=2&P4=WZDkkPMRIjJGyL0tsEkHnfA207e9k4tLUtcDt7V%2fGuhzx0jTfGfDEYP3VrH4XBuAjqHghs2lpEhavHGonqZMQg%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798789256&P2=404&P3=2&P4=WZDkkPMRIjJGyL0tsEkHnfA207e9k4tLUtcDt7V%2fGuhzx0jTfGfDEYP3VrH4XBuAjqHghs2lpEhavHGonqZMQg%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798790746&P2=404&P3=2&P4=cvEwcNUEb7xrvYanvqRX29rsLbeVyRYBMUFrlj%2fQhXdYX7pRxBJ0dBwe5c2M8KXkWs6QdfW%2bg6IhBZ4Afr%2fsSw%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798790746&P2=404&P3=2&P4=cvEwcNUEb7xrvYanvqRX29rsLbeVyRYBMUFrlj%2fQhXdYX7pRxBJ0dBwe5c2M8KXkWs6QdfW%2bg6IhBZ4Afr%2fsSw%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -2446,17 +2446,17 @@
       "icon": "PF",
       "icon_color": "linear-gradient(135deg, #7c4dff, #512da8)",
       "category": "影音播放",
-      "version": "7.0.6.9",
+      "version": "7.0.7.0",
       "download_url": "https://dvdfab.cn/mlink/download.php?g=PlayerFab_X64_OFFLINE",
       "download_url_with_params": "https://dvdfab.cn/mlink/download.php?g=PlayerFab_X64_OFFLINE",
       "downloads": [],
-      "size": 364471880,
-      "size_mb": 347.6,
-      "last_modified": "2026-12-04",
+      "size": 364597544,
+      "size_mb": 347.7,
+      "last_modified": "2026-12-25",
       "md5": "",
       "official_site": "https://playerfab.dvdfab.cn/media-player-new.htm?v=7",
       "update_items": [],
-      "detected_at": "2026-12-04 20:51",
+      "detected_at": "2026-12-25 16:05",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
