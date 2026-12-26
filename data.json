@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:23:27.541690+00:00",
+  "updated_at": "2026-12-26T12:28:16.735990+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -3217,6 +3217,27 @@
       "official_site": "https://hongguo.235698.xyz/download",
       "update_items": [],
       "detected_at": "2026-12-25 21:50",
+      "fb_streak": 0,
+      "fb_skip_until": 0
+    },
+    {
+      "name": "123pan",
+      "name_cn": "123云盘PC版",
+      "alias": "",
+      "icon": "123",
+      "icon_color": "linear-gradient(135deg, #2b7cff, #00c6ff)",
+      "category": "网络工具",
+      "version": "3.3.6",
+      "download_url": "https://app.123pan.com/pc-pro/windows/336/123pan_3.3.6.exe",
+      "download_url_with_params": "https://app.123pan.com/pc-pro/windows/336/123pan_3.3.6.exe",
+      "downloads": [],
+      "size": 148458560,
+      "size_mb": 141.6,
+      "last_modified": "2026-12-16",
+      "md5": "",
+      "official_site": "https://www.123pan.com/",
+      "update_items": [],
+      "detected_at": "2026-12-26 20:28",
       "fb_streak": 0,
       "fb_skip_until": 0
     }

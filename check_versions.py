@@ -3100,6 +3100,25 @@ PRODUCTS = [
         'download_url': 'https://github.com/yangbin1322/hongguo-player/releases/download/v1.2.38/hongguo-v1.2.38-windows-amd64.zip',
         'official_site': 'https://hongguo.235698.xyz/download',
     },
+    {
+        'name': '123pan',
+        'name_cn': '123云盘PC版',
+        'icon': '123',
+        'icon_color': 'linear-gradient(135deg, #2b7cff, #00c6ff)',
+        'category': '网络工具',
+        # 直链目录是「版本去点」号且随版本走（335→3.3.5、336→3.3.6 实测各自 200，
+        # 串目录 404），url_pattern 必须用 {ver_dot} 拼目录、{ver} 拼文件名；
+        # 目录写死 336 会导致下个版本永远 404。包体 148MB 跳过 MD5，
+        # 日期认 CDN Last-Modified（官方上传日 2026-12-16）。
+        'detect_type': 'increment',
+        'base_version': '3.3.6',
+        'url_pattern': 'https://app.123pan.com/pc-pro/windows/{ver_dot}/123pan_{ver}.exe',
+        'skip_md5': True,
+        'version': '3.3.6',
+        'date': '2026-12-16',
+        'download_url': 'https://app.123pan.com/pc-pro/windows/336/123pan_3.3.6.exe',
+        'official_site': 'https://www.123pan.com/',
+    },
 ]
 
 MAX_INCREMENT = 30  # 最多递增检测30个版本
