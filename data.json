@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T02:21:41.101263+00:00",
+  "updated_at": "2026-12-26T02:51:44.379447+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798251663597&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798253468149&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.1",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798251662596&n=ldinst_14.1.1_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798253468545&n=ldinst_14.1.1_ld_412570_ld.exe",
       "downloads": [],
       "size": 754399208,
       "size_mb": 719.5,
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798856452&P2=404&P3=2&P4=j2Xoav0kpQx3uX3y3zVAZKQ3PFb%2foyVAUku%2fYpswcImSUQmFzWS0LE%2fZBrqXVoX0gNjbl5CSpa6SmcxkkDV30Q%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798856452&P2=404&P3=2&P4=j2Xoav0kpQx3uX3y3zVAZKQ3PFb%2foyVAUku%2fYpswcImSUQmFzWS0LE%2fZBrqXVoX0gNjbl5CSpa6SmcxkkDV30Q%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798858256&P2=404&P3=2&P4=hHrrsHj3WsVEIQx4vGJ7Nf7A1L%2fc%2bJnm%2fZ4FVC9ruSstB%2fTd4y30u6U1ZqJU58CI08JpFqZGnnqjOUEUAzCmBw%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798858256&P2=404&P3=2&P4=hHrrsHj3WsVEIQx4vGJ7Nf7A1L%2fc%2bJnm%2fZ4FVC9ruSstB%2fTd4y30u6U1ZqJU58CI08JpFqZGnnqjOUEUAzCmBw%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -1124,8 +1124,8 @@
       "official_site": "https://goldwave.ca/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 3,
-      "fb_skip_until": 1798252216
+      "fb_streak": 0,
+      "fb_skip_until": 0
     },
     {
       "name": "EmEditor",
@@ -1166,8 +1166,8 @@
       "official_site": "https://tracker-software.com/product/pdf-xchange-editor/history",
       "update_items": [],
       "detected_at": "2026-11-10 11:21",
-      "fb_streak": 509,
-      "fb_skip_until": 1798251703
+      "fb_streak": 510,
+      "fb_skip_until": 1798257104
     },
     {
       "name": "PDF-XChange Pro",
@@ -1187,8 +1187,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 576,
-      "fb_skip_until": 1798251703
+      "fb_streak": 577,
+      "fb_skip_until": 1798257104
     },
     {
       "name": "AnyDesk",
@@ -2520,8 +2520,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 530,
-      "fb_skip_until": 1798251703
+      "fb_streak": 531,
+      "fb_skip_until": 1798257104
     },
     {
       "name": "BitComet",
@@ -2755,8 +2755,8 @@
       "official_site": "https://sweetscape.com/download/",
       "update_items": [],
       "detected_at": "2026-12-09 02:05",
-      "fb_streak": 3,
-      "fb_skip_until": 1798252216
+      "fb_streak": 0,
+      "fb_skip_until": 0
     },
     {
       "name": "CPU-Z",
