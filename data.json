@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:07:04.510680+00:00",
+  "updated_at": "2026-12-26T10:22:08.619621+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798278666280&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798280495366&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.1",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798278668017&n=ldinst_14.1.1_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798280492141&n=ldinst_14.1.1_ld_412570_ld.exe",
       "downloads": [],
       "size": 754399208,
       "size_mb": 719.5,
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798884369&P2=404&P3=2&P4=LBuGVUa6YDM7xDCw82nbKEdRDy3%2fMyjcbod7F4K3Ns36N4dQj1GE%2b86JZwiisCjPBf7t5VlK6BjKnw3EZY%2bDcw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798884369&P2=404&P3=2&P4=LBuGVUa6YDM7xDCw82nbKEdRDy3%2fMyjcbod7F4K3Ns36N4dQj1GE%2b86JZwiisCjPBf7t5VlK6BjKnw3EZY%2bDcw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798885282&P2=404&P3=2&P4=CRkobcUW13kAY8LcUC4d6zxnoJvcqEay3wTE%2f%2bwhmH31HIH2E434KhazrLIW1Uma8kfVdG2vv4vSZAzDOH32Eg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798885282&P2=404&P3=2&P4=CRkobcUW13kAY8LcUC4d6zxnoJvcqEay3wTE%2f%2bwhmH31HIH2E434KhazrLIW1Uma8kfVdG2vv4vSZAzDOH32Eg%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -334,7 +334,7 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -1124,7 +1124,7 @@
       "official_site": "https://goldwave.ca/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -1187,8 +1187,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 582,
-      "fb_skip_until": 1798279589
+      "fb_streak": 583,
+      "fb_skip_until": 1798284128
     },
     {
       "name": "AnyDesk",
@@ -2520,8 +2520,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 536,
-      "fb_skip_until": 1798279589
+      "fb_streak": 537,
+      "fb_skip_until": 1798284128
     },
     {
       "name": "BitComet",
@@ -2832,8 +2832,8 @@
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
-      "size": 35613736,
-      "size_mb": 34.0,
+      "size": 42781900,
+      "size_mb": 40.8,
       "last_modified": "2026-12-11",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
