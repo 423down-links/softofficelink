@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:21:36.929246+00:00",
+  "updated_at": "2026-12-26T18:42:28.884431+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-15 21:21",
-      "fb_streak": 11,
-      "fb_skip_until": 1798309404
+      "fb_streak": 0,
+      "fb_skip_until": 0
     },
     {
       "name": "WeChat",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798914055&P2=404&P3=2&P4=TcFrrWrktTspFH68g6sBZzDat6x3aVQ9c7RJNZ%2bN90a7usiBYp2UVulP6R%2bS5Md6B6ev4FcFCSDY6WaCjHltaw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798914055&P2=404&P3=2&P4=TcFrrWrktTspFH68g6sBZzDat6x3aVQ9c7RJNZ%2bN90a7usiBYp2UVulP6R%2bS5Md6B6ev4FcFCSDY6WaCjHltaw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798915221&P2=404&P3=2&P4=X4yyR9rgNonMrkVafajL1QeQ2z6yfuNXH7OzrsRDkRhGIWN1fo7cgrL02VCsGtTOopGE7UF0ih1Qriyc05yv%2fw%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798915221&P2=404&P3=2&P4=X4yyR9rgNonMrkVafajL1QeQ2z6yfuNXH7OzrsRDkRhGIWN1fo7cgrL02VCsGtTOopGE7UF0ih1Qriyc05yv%2fw%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -599,8 +599,8 @@
       "official_site": "https://www.aida64.com/downloads",
       "update_items": [],
       "detected_at": "2026-12-02 00:36",
-      "fb_streak": 2,
-      "fb_skip_until": 1798310238
+      "fb_streak": 0,
+      "fb_skip_until": 0
     },
     {
       "name": "Win11 LTSC",
@@ -1124,7 +1124,7 @@
       "official_site": "https://goldwave.ca/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
