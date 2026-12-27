@@ -3119,6 +3119,25 @@ PRODUCTS = [
         'download_url': 'https://app.123pan.com/pc-pro/windows/336/123pan_3.3.6.exe',
         'official_site': 'https://www.123pan.com/',
     },
+    {
+        'name': '360 Driver Master',
+        'name_cn': '360驱动大师',
+        'icon': '360',
+        'icon_color': 'linear-gradient(135deg, #00b42a, #00d68f)',
+        'category': '驱动程序',
+        # 官方更新日志数据源：update.html 的 JS 包指向 updateData.json（JSONP 包裹，
+        # 首条即最新），version+date 一次拿全，日期是官方发布日（prefer_scraped_date
+        # 直通，不被 CDN Last-Modified 覆盖）。下载直链文件名不带版本，走固定地址。
+        'detect_type': 'scrape',
+        'check_url': 'https://weishi.360.cn/qudongdashi/updateData.json',
+        'version_regex': r'"version"\s*:\s*"([\d.]+)"',
+        'date_regex': r'"date"\s*:\s*"([\d-]+)"',
+        'prefer_scraped_date': True,
+        'version': '2.0.0.2200',
+        'date': '2026-12-08',
+        'download_url': 'https://dl.360safe.com/drvmgr/guanwang__360DrvMgrInstaller_beta.exe',
+        'official_site': 'https://dm.weishi.360.cn/home.html',
+    },
 ]
 
 MAX_INCREMENT = 30  # 最多递增检测30个版本

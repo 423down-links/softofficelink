@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T00:06:28.341936+00:00",
+  "updated_at": "2026-12-27T00:12:55.742624+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -3238,6 +3238,27 @@
       "official_site": "https://www.123pan.com/",
       "update_items": [],
       "detected_at": "2026-12-26 20:28",
+      "fb_streak": 0,
+      "fb_skip_until": 0
+    },
+    {
+      "name": "360 Driver Master",
+      "name_cn": "360驱动大师",
+      "alias": "",
+      "icon": "360",
+      "icon_color": "linear-gradient(135deg, #00b42a, #00d68f)",
+      "category": "驱动程序",
+      "version": "2.0.0.2200",
+      "download_url": "https://dl.360safe.com/drvmgr/guanwang__360DrvMgrInstaller_beta.exe",
+      "download_url_with_params": "https://dl.360safe.com/drvmgr/guanwang__360DrvMgrInstaller_beta.exe",
+      "downloads": [],
+      "size": 22382848,
+      "size_mb": 21.3,
+      "last_modified": "2026-12-08",
+      "md5": "b5e79df5de2cb523d5983e1cd4c2884b",
+      "official_site": "https://dm.weishi.360.cn/home.html",
+      "update_items": [],
+      "detected_at": "2026-12-27 08:12",
       "fb_streak": 0,
       "fb_skip_until": 0
     }
