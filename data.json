@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T17:51:47.828373+00:00",
+  "updated_at": "2026-12-27T18:02:11.388699+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798393866722&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798394405308&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.1",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798393864408&n=ldinst_14.1.1_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798394404860&n=ldinst_14.1.1_ld_412570_ld.exe",
       "downloads": [],
       "size": 754399208,
       "size_mb": 719.5,
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-15 21:21",
-      "fb_streak": 10,
-      "fb_skip_until": 1798394001
+      "fb_streak": 0,
+      "fb_skip_until": 0
     },
     {
       "name": "WeChat",
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-11-17 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798998654&P2=404&P3=2&P4=kLbdDihgeX6XwpqmBTKVWRU6XkiOcvKDqEEr%2fnvbGSPIZUOu79R%2fQqKUGkhter14cECVsc%2btR%2bnrB%2f0%2fqZkijg%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798998654&P2=404&P3=2&P4=kLbdDihgeX6XwpqmBTKVWRU6XkiOcvKDqEEr%2fnvbGSPIZUOu79R%2fQqKUGkhter14cECVsc%2btR%2bnrB%2f0%2fqZkijg%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798999193&P2=404&P3=2&P4=Z2PY%2brEIH%2f92ibXF6qUqHme6Rcvhfg2PRBKSQGco%2fkYQp66AvRLjJ15LjqScTMsjOZsKr3Q6woJ7goEu3oJjmg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1798999193&P2=404&P3=2&P4=Z2PY%2brEIH%2f92ibXF6qUqHme6Rcvhfg2PRBKSQGco%2fkYQp66AvRLjJ15LjqScTMsjOZsKr3Q6woJ7goEu3oJjmg%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -2408,8 +2408,8 @@
       "download_url": "https://www.r-studio.com/downloads/RStudio9.exe",
       "download_url_with_params": "https://www.r-studio.com/downloads/RStudio9.exe",
       "downloads": [],
-      "size": 76467920,
-      "size_mb": 72.9,
+      "size": 74126024,
+      "size_mb": 70.7,
       "last_modified": "2026-12-04",
       "md5": "",
       "official_site": "https://www.r-studio.com/",
