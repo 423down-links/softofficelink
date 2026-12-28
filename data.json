@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T01:06:40.636134+00:00",
+  "updated_at": "2026-12-28T01:22:00.766823+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798419064105&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798420869195&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.1",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798419066420&n=ldinst_14.1.1_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798420869977&n=ldinst_14.1.1_ld_412570_ld.exe",
       "downloads": [],
       "size": 754399208,
       "size_mb": 719.5,
@@ -145,7 +145,7 @@
       "official_site": "https://y.qq.com/download/download.html",
       "update_items": [],
       "detected_at": "2026-12-24 15:05",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799024758&P2=404&P3=2&P4=m%2fIO8DETF2jqpkC3uYO8MD7loWqIrZTP40rH%2fWeBQ0nYmhjuySpsCYHNAhOQOjhcP3gV9Ii1Za05VMJeIt0%2fnw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799024758&P2=404&P3=2&P4=m%2fIO8DETF2jqpkC3uYO8MD7loWqIrZTP40rH%2fWeBQ0nYmhjuySpsCYHNAhOQOjhcP3gV9Ii1Za05VMJeIt0%2fnw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799025658&P2=404&P3=2&P4=nnvEi4Kj7D3U%2bTo3iJiSoKdPqQjIzB7KtK7%2bpYu5StF0yB%2bUOLDem2Q1L%2fAsM3gMWD1ZXRkCrYo6D6bcbc%2bsgw%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799025658&P2=404&P3=2&P4=nnvEi4Kj7D3U%2bTo3iJiSoKdPqQjIzB7KtK7%2bpYu5StF0yB%2bUOLDem2Q1L%2fAsM3gMWD1ZXRkCrYo6D6bcbc%2bsgw%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -914,7 +914,7 @@
       "official_site": "https://ep.wps.cn/download",
       "update_items": [],
       "detected_at": "2026-12-24 17:53",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -998,7 +998,7 @@
       "official_site": "https://www.cnblogs.com/asionwu",
       "update_items": [],
       "detected_at": "2026-12-28 06:50",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -2685,8 +2685,8 @@
       "download_url": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "download_url_with_params": "https://www.ludashi.com/pc/download/getDownloadUrl?type=2",
       "downloads": [],
-      "size": 286154784,
-      "size_mb": 272.9,
+      "size": 283336336,
+      "size_mb": 270.2,
       "last_modified": "2026-12-16",
       "md5": "",
       "official_site": "https://www.ludashi.com/",
