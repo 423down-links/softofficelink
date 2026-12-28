@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T23:57:49.794825+00:00",
+  "updated_at": "2026-12-28T00:22:51.612338+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798415464773&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798417268132&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.1",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798415464717&n=ldinst_14.1.1_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798417268785&n=ldinst_14.1.1_ld_412570_ld.exe",
       "downloads": [],
       "size": 754399208,
       "size_mb": 719.5,
@@ -124,7 +124,7 @@
       "official_site": "https://www.yy.com/web/pcyy_download/",
       "update_items": [],
       "detected_at": "2026-11-18 10:20",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799020604&P2=404&P3=2&P4=Sj1AfUjWNhQBlPTvL1o%2b6QBZcX%2b5P6lAYEroxK5gmS1c%2fZrDNoygxFnlBjv9psml5FcuFZ%2bCFIWOfT5QkIdxFw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799020604&P2=404&P3=2&P4=Sj1AfUjWNhQBlPTvL1o%2b6QBZcX%2b5P6lAYEroxK5gmS1c%2fZrDNoygxFnlBjv9psml5FcuFZ%2bCFIWOfT5QkIdxFw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799022057&P2=404&P3=2&P4=QWUiSWX5Ig416rwAVTkqPRTNlGQBQ%2fSpq360AP%2fZ5GCL2mFSvG2u0%2f3G%2bpsMNGHIA9ga44DH6sA1S%2bP3bl%2fh4g%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799022057&P2=404&P3=2&P4=QWUiSWX5Ig416rwAVTkqPRTNlGQBQ%2fSpq360AP%2fZ5GCL2mFSvG2u0%2f3G%2bpsMNGHIA9ga44DH6sA1S%2bP3bl%2fh4g%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -1124,7 +1124,7 @@
       "official_site": "https://goldwave.ca/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -1187,8 +1187,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 611,
-      "fb_skip_until": 1798416450
+      "fb_streak": 612,
+      "fb_skip_until": 1798420971
     },
     {
       "name": "AnyDesk",
@@ -2289,7 +2289,7 @@
       "official_site": "https://crystalmark.info/en/software/crystaldiskinfo/",
       "update_items": [],
       "detected_at": "2026-12-24 21:50",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -2520,8 +2520,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 565,
-      "fb_skip_until": 1798416450
+      "fb_streak": 566,
+      "fb_skip_until": 1798420971
     },
     {
       "name": "BitComet",
@@ -2755,7 +2755,7 @@
       "official_site": "https://sweetscape.com/download/",
       "update_items": [],
       "detected_at": "2026-12-09 02:05",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
