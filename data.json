@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:52:31.698398+00:00",
+  "updated_at": "2026-12-29T23:07:59.539157+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -187,8 +187,8 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-12-29 15:06",
-      "fb_streak": 2,
-      "fb_skip_until": 1798584745
+      "fb_streak": 0,
+      "fb_skip_until": 0
     },
     {
       "name": "WinHex",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799189492&P2=404&P3=2&P4=Wpa9KGjESiuoS66SqjIwDOC8QysBqnFrHthXzijUpxnlXEXRYQjZCInJ8UMlsQpK7O7ayiEb4H8T5nmk7dqnRQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799189492&P2=404&P3=2&P4=Wpa9KGjESiuoS66SqjIwDOC8QysBqnFrHthXzijUpxnlXEXRYQjZCInJ8UMlsQpK7O7ayiEb4H8T5nmk7dqnRQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799190435&P2=404&P3=2&P4=kKDwnT3S5ARsCUe39nqW%2fRIke8JqgRCsWvG42BrMyOmF%2fRFy9mJWMlhSLW036vX%2fCfVN7gy9kkKVuC7CftQL8g%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799190435&P2=404&P3=2&P4=kKDwnT3S5ARsCUe39nqW%2fRIke8JqgRCsWvG42BrMyOmF%2fRFy9mJWMlhSLW036vX%2fCfVN7gy9kkKVuC7CftQL8g%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -376,7 +376,7 @@
       "official_site": "https://chromex.360.cn/",
       "update_items": [],
       "detected_at": "2026-12-25 11:05",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -1187,8 +1187,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 647,
-      "fb_skip_until": 1798584746
+      "fb_streak": 648,
+      "fb_skip_until": 1798589279
     },
     {
       "name": "AnyDesk",
@@ -2520,8 +2520,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 601,
-      "fb_skip_until": 1798584746
+      "fb_streak": 602,
+      "fb_skip_until": 1798589279
     },
     {
       "name": "BitComet",
