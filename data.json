@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:07:47.574158+00:00",
+  "updated_at": "2026-12-29T14:22:49.421840+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798552305119&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798554107878&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.1",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798552306336&n=ldinst_14.1.1_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798554108472&n=ldinst_14.1.1_ld_412570_ld.exe",
       "downloads": [],
       "size": 754399208,
       "size_mb": 719.5,
@@ -124,7 +124,7 @@
       "official_site": "https://www.yy.com/web/pcyy_download/",
       "update_items": [],
       "detected_at": "2026-11-18 10:20",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799158006&P2=404&P3=2&P4=F50fLjX1JKVqAS4oM%2bhL1zGfyYSAykDahXqj8EJrxgWy11za2gOrYeBuWGY3GHLZX%2bO0%2ftFZB%2f8TFrJTi1gH2w%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799158006&P2=404&P3=2&P4=F50fLjX1JKVqAS4oM%2bhL1zGfyYSAykDahXqj8EJrxgWy11za2gOrYeBuWGY3GHLZX%2bO0%2ftFZB%2f8TFrJTi1gH2w%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799158894&P2=404&P3=2&P4=HR6VI5g4Z9IHBmzp0%2bdParRQg%2fwZXRqQe50LsFXmcpTCe0uRwN%2berD9b63OrFk%2bI6240f8n1xvPuF8bXr0A93w%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799158894&P2=404&P3=2&P4=HR6VI5g4Z9IHBmzp0%2bdParRQg%2fwZXRqQe50LsFXmcpTCe0uRwN%2berD9b63OrFk%2bI6240f8n1xvPuF8bXr0A93w%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -935,7 +935,7 @@
       "official_site": "https://www.wps.cn/",
       "update_items": [],
       "detected_at": "2026-12-24 17:53",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -1166,8 +1166,8 @@
       "official_site": "https://tracker-software.com/product/pdf-xchange-editor/history",
       "update_items": [],
       "detected_at": "2026-11-10 11:21",
-      "fb_streak": 565,
-      "fb_skip_until": 1798552353
+      "fb_streak": 566,
+      "fb_skip_until": 1798557769
     },
     {
       "name": "PDF-XChange Pro",
@@ -1187,8 +1187,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 640,
-      "fb_skip_until": 1798553268
+      "fb_streak": 641,
+      "fb_skip_until": 1798557769
     },
     {
       "name": "AnyDesk",
@@ -2520,8 +2520,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 594,
-      "fb_skip_until": 1798553268
+      "fb_streak": 595,
+      "fb_skip_until": 1798557769
     },
     {
       "name": "BitComet",
@@ -2692,7 +2692,7 @@
       "official_site": "https://www.ludashi.com/",
       "update_items": [],
       "detected_at": "2026-12-16 21:06",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
