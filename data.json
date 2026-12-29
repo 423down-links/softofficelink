@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:21:24.113989+00:00",
+  "updated_at": "2026-12-29T12:52:33.612246+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798546835710&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798548702442&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.1",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798546836305&n=ldinst_14.1.1_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798548712977&n=ldinst_14.1.1_ld_412570_ld.exe",
       "downloads": [],
       "size": 754399208,
       "size_mb": 719.5,
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799151624&P2=404&P3=2&P4=ms53pO7aIPbGmFhYHRWEbn%2fS0Y%2fbf%2fPEV%2bIxlzp5yDPVwiiIFCWBojQj2yv1enwiH6Uiiy5MZOb4%2b1KoyDL%2f%2bw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799151624&P2=404&P3=2&P4=ms53pO7aIPbGmFhYHRWEbn%2fS0Y%2fbf%2fPEV%2bIxlzp5yDPVwiiIFCWBojQj2yv1enwiH6Uiiy5MZOb4%2b1KoyDL%2f%2bw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799153490&P2=404&P3=2&P4=jt7IOM8FhEwwE1QF9cKo484IYoLfO8yitzD1UBYJ702sJnwE%2bIFlOGlO0WGV%2bhUVU7ZtArOKgfcUHnyjLariqA%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799153490&P2=404&P3=2&P4=jt7IOM8FhEwwE1QF9cKo484IYoLfO8yitzD1UBYJ702sJnwE%2bIFlOGlO0WGV%2bhUVU7ZtArOKgfcUHnyjLariqA%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -334,8 +334,8 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
-      "fb_skip_until": 0
+      "fb_streak": 2,
+      "fb_skip_until": 1798550553
     },
     {
       "name": "360 Safe Browser 17",
@@ -1166,8 +1166,8 @@
       "official_site": "https://tracker-software.com/product/pdf-xchange-editor/history",
       "update_items": [],
       "detected_at": "2026-11-10 11:21",
-      "fb_streak": 564,
-      "fb_skip_until": 1798546947
+      "fb_streak": 565,
+      "fb_skip_until": 1798552353
     },
     {
       "name": "PDF-XChange Pro",
@@ -1491,17 +1491,17 @@
       "icon": "PDF",
       "icon_color": "linear-gradient(135deg, #e74c3c, #c0392b)",
       "category": "办公软件",
-      "version": "13.0.16.4638",
-      "download_url": "https://download.wondershare.com/cbs_down/pdfelement-pro_13.0.16_full5239.exe",
-      "download_url_with_params": "https://download.wondershare.com/cbs_down/pdfelement-pro_13.0.16_full5239.exe",
+      "version": "13.0.17.4643",
+      "download_url": "https://download.wondershare.com/cbs_down/pdfelement-pro_13.0.17_full5239.exe",
+      "download_url_with_params": "https://download.wondershare.com/cbs_down/pdfelement-pro_13.0.17_full5239.exe",
       "downloads": [],
-      "size": 217935856,
-      "size_mb": 207.8,
-      "last_modified": "2026-12-25",
+      "size": 214640824,
+      "size_mb": 204.7,
+      "last_modified": "2026-12-29",
       "md5": "",
       "official_site": "https://pdf.wondershare.com/",
       "update_items": [],
-      "detected_at": "2026-12-25 11:20",
+      "detected_at": "2026-12-29 20:51",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
