@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T02:52:40.591176+00:00",
+  "updated_at": "2026-12-29T03:08:00.746941+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799117494&P2=404&P3=2&P4=mnp4mvn4WmhJCjE5vFqm8mIhNdYjhYodg7D%2b4vT60hUzSozAZdjCJLkXL3Ca75UHyb4PIJ3pKHYUJRoYR4yKOQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799117494&P2=404&P3=2&P4=mnp4mvn4WmhJCjE5vFqm8mIhNdYjhYodg7D%2b4vT60hUzSozAZdjCJLkXL3Ca75UHyb4PIJ3pKHYUJRoYR4yKOQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799118430&P2=404&P3=2&P4=i5ReSUBEkp2ArAACNR0nsTYgvx6VLF4e%2fuH251m6mdC1cVH0SvGJ0O0uBVHjAvG%2fxs362R0SjkZSQgfL3w%2bvqA%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799118430&P2=404&P3=2&P4=i5ReSUBEkp2ArAACNR0nsTYgvx6VLF4e%2fuH251m6mdC1cVH0SvGJ0O0uBVHjAvG%2fxs362R0SjkZSQgfL3w%2bvqA%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -935,7 +935,7 @@
       "official_site": "https://www.wps.cn/",
       "update_items": [],
       "detected_at": "2026-12-24 17:53",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -956,7 +956,7 @@
       "official_site": "https://www.lanzoui.com/b015c0ksh",
       "update_items": [],
       "detected_at": "2026-10-14 08:06",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -1124,7 +1124,7 @@
       "official_site": "https://goldwave.ca/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
