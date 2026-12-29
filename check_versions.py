@@ -3132,11 +3132,38 @@ PRODUCTS = [
         'check_url': 'https://weishi.360.cn/qudongdashi/updateData.json',
         'version_regex': r'"version"\s*:\s*"([\d.]+)"',
         'date_regex': r'"date"\s*:\s*"([\d-]+)"',
+        # ⚠️ 必须配 prefer_scraped_version：不配时抓到的新版被「以配置为准」丢弃，
+        # 版本永远冻结在入库值（QQ音乐 22.6.1 卡死教训）。
+        # API 明示发布日走 date_authority=detector 直通，不被检测日抬高。
+        'prefer_scraped_version': True,
         'prefer_scraped_date': True,
+        'date_authority': 'detector',
         'version': '2.0.0.2200',
         'date': '2026-12-08',
         'download_url': 'https://dl.360safe.com/drvmgr/guanwang__360DrvMgrInstaller_beta.exe',
         'official_site': 'https://dm.weishi.360.cn/home.html',
+    },
+    {
+        'name': 'Xundu PDF',
+        'name_cn': '迅读PDF',
+        'icon': 'PDF',
+        'icon_color': 'linear-gradient(135deg, #2b7cff, #00c6ff)',
+        'category': '办公软件',
+        # 官网下载页 tooltip 明示「版本号/更新日期」（data-tooltip-field 锚点，
+        # 页面仅此一处），自动跟版。⚠️ 必须配 prefer_scraped_version，否则抓到的
+        # 新版被「以配置为准」丢弃（QQ音乐教训）；页面明示「更新日期」是官方发布日
+        # （2026.11.4），date_authority=detector 直通不被检测日抬高（铁律3）。
+        'detect_type': 'scrape',
+        'check_url': 'https://www.pdfxd.com/downloads',
+        'version_regex': r'data-tooltip-field="version">v?(\d+(?:\.\d+)+)',
+        'date_regex': r'data-tooltip-field="date">([\d.]+)',
+        'prefer_scraped_version': True,
+        'prefer_scraped_date': True,
+        'date_authority': 'detector',
+        'version': '3.6.6.7',
+        'date': '2026-11-04',
+        'download_url': 'https://cdl.pdfxd.com/download/pdf/XDInstaller_official.exe',
+        'official_site': 'https://www.pdfxd.com/',
     },
 ]
 

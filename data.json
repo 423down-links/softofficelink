@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:03:57.882282+00:00",
+  "updated_at": "2026-12-29T22:12:57.479510+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -3259,6 +3259,27 @@
       "official_site": "https://dm.weishi.360.cn/home.html",
       "update_items": [],
       "detected_at": "2026-12-27 08:12",
+      "fb_streak": 0,
+      "fb_skip_until": 0
+    },
+    {
+      "name": "Xundu PDF",
+      "name_cn": "迅读PDF",
+      "alias": "",
+      "icon": "PDF",
+      "icon_color": "linear-gradient(135deg, #2b7cff, #00c6ff)",
+      "category": "办公软件",
+      "version": "3.6.6.7",
+      "download_url": "https://cdl.pdfxd.com/download/pdf/XDInstaller_official.exe",
+      "download_url_with_params": "https://cdl.pdfxd.com/download/pdf/XDInstaller_official.exe",
+      "downloads": [],
+      "size": 27192864,
+      "size_mb": 25.9,
+      "last_modified": "2026-11-04",
+      "md5": "5f7105adaeb9b8ab33787b51f0429394",
+      "official_site": "https://www.pdfxd.com/",
+      "update_items": [],
+      "detected_at": "2026-12-30 06:12",
       "fb_streak": 0,
       "fb_skip_until": 0
     }
