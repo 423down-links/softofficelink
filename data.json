@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T10:54:01.628049+00:00",
+  "updated_at": "2026-12-30T11:07:05.736680+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-12-29 15:06",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799232692&P2=404&P3=2&P4=G6qBBBZV%2b5QWebzGqUnpfaQkneepeIYvTZ%2b48Obg7pIBnD88FbYzpU7yKcstUfFhNYkR5mK84IUXos73tA%2fJDA%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799232692&P2=404&P3=2&P4=G6qBBBZV%2b5QWebzGqUnpfaQkneepeIYvTZ%2b48Obg7pIBnD88FbYzpU7yKcstUfFhNYkR5mK84IUXos73tA%2fJDA%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799233594&P2=404&P3=2&P4=eOuQ1IWtsU49d4ZtG8FeLL%2bw0BGwM6MUNb9pxo7T6DblJtWiP4xp9FygFiLOIoj7EXeDvNzsudNSGVe5fZ7htg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799233594&P2=404&P3=2&P4=eOuQ1IWtsU49d4ZtG8FeLL%2bw0BGwM6MUNb9pxo7T6DblJtWiP4xp9FygFiLOIoj7EXeDvNzsudNSGVe5fZ7htg%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -2152,17 +2152,17 @@
       "icon": "YM",
       "icon_color": "linear-gradient(135deg, #16a085, #0e6655)",
       "category": "系统工具",
-      "version": "2.4.7",
+      "version": "2.4.8",
       "download_url": "https://yamicsoft.com/windowsmanager/software/windowsmanager_portable.zip",
       "download_url_with_params": "https://yamicsoft.com/windowsmanager/software/windowsmanager_portable.zip",
       "downloads": [],
       "size": 22757889,
       "size_mb": 21.7,
-      "last_modified": "2026-12-15",
+      "last_modified": "2026-12-30",
       "md5": "",
       "official_site": "https://www.yamicsoft.com/cn/whats-new.php",
       "update_items": [],
-      "detected_at": "2026-12-15 17:51",
+      "detected_at": "2026-12-30 19:06",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
