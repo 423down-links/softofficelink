@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T03:22:33.458472+00:00",
+  "updated_at": "2026-12-30T03:52:37.054119+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798600904204&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798602705236&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.1",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798600905275&n=ldinst_14.1.1_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798602705573&n=ldinst_14.1.1_ld_412570_ld.exe",
       "downloads": [],
       "size": 754399208,
       "size_mb": 719.5,
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-12-29 15:06",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799205694&P2=404&P3=2&P4=TBdnKZYE3Y9OlX32Bz39ednk9Xyrn3ZgFrMmFfCx4CXdrW7etcCVVFNVi5CNoFw7l%2fLYRM96cPjp5FiwvOvBtg%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799205694&P2=404&P3=2&P4=TBdnKZYE3Y9OlX32Bz39ednk9Xyrn3ZgFrMmFfCx4CXdrW7etcCVVFNVi5CNoFw7l%2fLYRM96cPjp5FiwvOvBtg%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799207495&P2=404&P3=2&P4=ncxZmVfhxPL4JtS5pdjYOSN3nv6pLgFwrRM3UA8qlJi6GmMRkQSfhzUgixYgulD6fuZnVDt%2fhryb93xkJbEnoA%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799207495&P2=404&P3=2&P4=ncxZmVfhxPL4JtS5pdjYOSN3nv6pLgFwrRM3UA8qlJi6GmMRkQSfhzUgixYgulD6fuZnVDt%2fhryb93xkJbEnoA%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -334,7 +334,7 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -1166,8 +1166,8 @@
       "official_site": "https://tracker-software.com/product/pdf-xchange-editor/history",
       "update_items": [],
       "detected_at": "2026-11-10 11:21",
-      "fb_streak": 574,
-      "fb_skip_until": 1798600937
+      "fb_streak": 575,
+      "fb_skip_until": 1798606357
     },
     {
       "name": "PDF-XChange Pro",
@@ -1187,8 +1187,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 651,
-      "fb_skip_until": 1798602213
+      "fb_streak": 652,
+      "fb_skip_until": 1798606357
     },
     {
       "name": "AnyDesk",
@@ -2362,17 +2362,17 @@
       "icon": "MB",
       "icon_color": "linear-gradient(135deg, #e74c3c, #c0392b)",
       "category": "影音播放",
-      "version": "1.9.3",
-      "download_url": "https://github.com/Aleksoid1978/MPC-BE/releases/download/1.9.3/MPC-BE.1.9.3.x64-installer.zip",
-      "download_url_with_params": "https://github.com/Aleksoid1978/MPC-BE/releases/download/1.9.3/MPC-BE.1.9.3.x64-installer.zip",
+      "version": "1.9.4",
+      "download_url": "https://github.com/Aleksoid1978/MPC-BE/releases/download/1.9.4/MPC-BE.1.9.4.x64-installer.zip",
+      "download_url_with_params": "https://github.com/Aleksoid1978/MPC-BE/releases/download/1.9.4/MPC-BE.1.9.4.x64-installer.zip",
       "downloads": [],
-      "size": 20202037,
-      "size_mb": 19.3,
-      "last_modified": "2026-11-05",
+      "size": 20762957,
+      "size_mb": 19.8,
+      "last_modified": "2026-12-30",
       "md5": "",
       "official_site": "https://github.com/Aleksoid1978/MPC-BE/releases",
       "update_items": [],
-      "detected_at": "2026-11-05 11:51",
+      "detected_at": "2026-12-30 11:51",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -2520,8 +2520,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 605,
-      "fb_skip_until": 1798602213
+      "fb_streak": 606,
+      "fb_skip_until": 1798606357
     },
     {
       "name": "BitComet",
