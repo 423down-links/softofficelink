@@ -1805,6 +1805,8 @@ PRODUCTS = [
         'pe_version': True,
         'prefer_scraped_version': True,
         'use_newer_scraped': True,
+        # changelog 每版明示「Version x.y.z -- 发布日」，日期直通不被检测日抬高（铁律3）
+        'date_authority': 'detector',
         'winget_id': 'SiberSystems.GoodSync',
         'version': '12.11.11.1',
         'size': 83390048,
@@ -3305,6 +3307,38 @@ def _curl_get_headers(url, referer=None):
         return size, last_modified
     except Exception:
         return 0, ''
+
+
+def _curl_fetch(url, referer=None, timeout=30):
+    """用 curl 抓完整页面（urllib 被掐连接/拦时的兜底），失败返回 b''。
+
+    GoodSync 系服务器对 urllib 直接断连（RemoteDisconnected）或只回半截
+    body（IncompleteRead），curl 的 TLS 指纹放行。"""
+    import subprocess
+    try:
+        cmd = ['curl', '-sL', '--max-time', str(timeout), '-A', UA]
+        if referer:
+            cmd += ['-e', referer]
+        cmd.append(url)
+        r = subprocess.run(cmd, capture_output=True, timeout=timeout + 10)
+        return r.stdout or b''
+    except Exception:
+        return b''
+
+
+def _curl_fetch_range(url, start, end, headers=None, timeout=60):
+    """用 curl Range 读取字节区间 [start, end]（同上兜底），失败返回 b''。"""
+    import subprocess
+    try:
+        cmd = ['curl', '-sL', '--max-time', str(timeout), '-A', UA,
+               '-r', f'{start}-{end}']
+        for k, v in (headers or {}).items():
+            cmd += ['-H', f'{k}: {v}']
+        cmd.append(url)
+        r = subprocess.run(cmd, capture_output=True, timeout=timeout + 10)
+        return r.stdout or b''
+    except Exception:
+        return b''
 
 
 # ===== 浏览器指纹兜底（TLS/JA3 拦截类站点专用） =====
@@ -6021,26 +6055,44 @@ def _get_pe_version_raw(url, referer=None, prefer_product_version=False, pe_sour
 
     def download_range(start, end, workers=8):
         # 用并发分片下载：慢速服务器上大区间（如 .rsrc 段）能快数倍
-        return _range_download(url, headers, start, end, workers=workers, timeout=45)
+        try:
+            return _range_download(url, headers, start, end, workers=workers, timeout=45)
+        except Exception:
+            # urllib 被服务器掐连接（GoodSync 实测 RemoteDisconnected，curl 206 正常）
+            return _curl_fetch_range(url, start, end, headers)
 
     size, lm = 0, ''
     try:
         # 1. 一次取前 64KB：含 DOS 头(0x3C 处 e_lfanew) + PE 签名 + 可选头 + 段表
         #    单独发请求以便读取响应头里的 总大小 / Last-Modified
-        req = urllib.request.Request(url, headers={**headers, 'Range': 'bytes=0-65535'})
-        with urllib.request.urlopen(req, timeout=45) as resp:
-            head = resp.read()
-            lm = resp.headers.get('Last-Modified', '') or ''
-            cr = resp.headers.get('Content-Range', '') or ''
-            if '/' in cr:
-                try:
-                    size = int(cr.rsplit('/', 1)[1])
-                except Exception:
-                    size = 0
-            if not size:
-                size = int(resp.headers.get('Content-Length', 0) or 0)
-            if resp.status == 200 and len(head) > 65536:
-                head = head[:65536]
+        head = b''
+        try:
+            req = urllib.request.Request(url, headers={**headers, 'Range': 'bytes=0-65535'})
+            with urllib.request.urlopen(req, timeout=45) as resp:
+                head = resp.read()
+                lm = resp.headers.get('Last-Modified', '') or ''
+                cr = resp.headers.get('Content-Range', '') or ''
+                if '/' in cr:
+                    try:
+                        size = int(cr.rsplit('/', 1)[1])
+                    except Exception:
+                        size = 0
+                if not size:
+                    size = int(resp.headers.get('Content-Length', 0) or 0)
+                if resp.status == 200 and len(head) > 65536:
+                    head = head[:65536]
+        except Exception:
+            pass
+        if not head:
+            # urllib 被掐连接（GoodSync 实测 RemoteDisconnected / IncompleteRead
+            # 0字节，curl 206 正常）→ curl 兜底取前 64KB + 头信息
+            head = _curl_fetch_range(url, 0, 65535, headers)
+            if head:
+                size, lm = _curl_get_headers(url, referer)
+                if len(head) > 65536:
+                    head = head[:65536]
+        if not head:
+            raise RuntimeError('PE 头部读取失败')
 
         pe_offset = struct.unpack_from('<I', head, 0x3C)[0]
         if pe_offset == 0 or pe_offset + 24 > len(head):
@@ -7575,9 +7627,21 @@ def detect_scrape(product):
             return raw.decode('utf-8', errors='ignore')
 
     try:
-        req = urllib.request.Request(product['check_url'], headers={'User-Agent': UA})
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            html = _decode_page(resp.read())
+        raw_html = b''
+        try:
+            req = urllib.request.Request(product['check_url'], headers={'User-Agent': UA})
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                raw_html = resp.read()
+        except Exception as ie:
+            # IncompleteRead 半截 body 也够用（版本/日期锚点都在前部，
+            # GoodSync 实测半截 309KB 已含全部版本条目，整段丢弃才会停更）
+            raw_html = getattr(ie, 'partial', b'') or b''
+        if not raw_html:
+            # urllib 被掐连接/整体失败 → curl 兜底（TLS 指纹放行）
+            raw_html = _curl_fetch(product['check_url'])
+        if not raw_html:
+            raise RuntimeError('页面抓取为空')
+        html = _decode_page(raw_html)
 
         # 两步抓取：如果配置了 detail_url_regex，从列表页提取详情页URL并访问
         detail_url_regex = product.get('detail_url_regex')
