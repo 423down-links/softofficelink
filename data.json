@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T07:22:56.578030+00:00",
+  "updated_at": "2026-12-30T07:54:04.274391+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798615327554&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798617106597&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.1",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798615329278&n=ldinst_14.1.1_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798617107080&n=ldinst_14.1.1_ld_412570_ld.exe",
       "downloads": [],
       "size": 754399208,
       "size_mb": 719.5,
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-15 21:21",
-      "fb_streak": 3,
-      "fb_skip_until": 1798616340
+      "fb_streak": 4,
+      "fb_skip_until": 1798620844
     },
     {
       "name": "WeChat",
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-12-29 15:06",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799220117&P2=404&P3=2&P4=bgF3WoBn4mI5SxsKPzM7Xv9NNFP3AX38Kl7h57Jvey9gKC8v8KkpnhfEe%2fwcClsELqddnfYoWXt3MHz6SlrF8g%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799220117&P2=404&P3=2&P4=bgF3WoBn4mI5SxsKPzM7Xv9NNFP3AX38Kl7h57Jvey9gKC8v8KkpnhfEe%2fwcClsELqddnfYoWXt3MHz6SlrF8g%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799221895&P2=404&P3=2&P4=ehMVTlfhkPYoVIReAwwb1g9EQ07zHCqW3MbWCY%2b%2bXFOkZ6T0t%2be4ZHj5W6X7Vfz7BICWlq27s7kZBPNqdqz22A%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799221895&P2=404&P3=2&P4=ehMVTlfhkPYoVIReAwwb1g9EQ07zHCqW3MbWCY%2b%2bXFOkZ6T0t%2be4ZHj5W6X7Vfz7BICWlq27s7kZBPNqdqz22A%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -334,8 +334,8 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
-      "fb_skip_until": 0
+      "fb_streak": 2,
+      "fb_skip_until": 1798619044
     },
     {
       "name": "360 Safe Browser 17",
@@ -376,7 +376,7 @@
       "official_site": "https://chromex.360.cn/",
       "update_items": [],
       "detected_at": "2026-12-25 11:05",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -935,7 +935,7 @@
       "official_site": "https://www.wps.cn/",
       "update_items": [],
       "detected_at": "2026-12-24 17:53",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -1124,7 +1124,7 @@
       "official_site": "https://goldwave.ca/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -1187,8 +1187,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 654,
-      "fb_skip_until": 1798615359
+      "fb_streak": 655,
+      "fb_skip_until": 1798620844
     },
     {
       "name": "AnyDesk",
@@ -2520,8 +2520,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 608,
-      "fb_skip_until": 1798615359
+      "fb_streak": 609,
+      "fb_skip_until": 1798620844
     },
     {
       "name": "BitComet",
@@ -2832,8 +2832,8 @@
       "download_url": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "download_url_with_params": "https://www.poikosoft.com/download/ez_cd_audio_converter_setup.exe",
       "downloads": [],
-      "size": 42781900,
-      "size_mb": 40.8,
+      "size": 35613736,
+      "size_mb": 34.0,
       "last_modified": "2026-12-11",
       "md5": "",
       "official_site": "https://download.poikosoft.com/",
@@ -3189,13 +3189,13 @@
       "download_url": "https://www.videoproc.com/download/videoproc.exe",
       "download_url_with_params": "https://www.videoproc.com/download/videoproc.exe",
       "downloads": [],
-      "size": 318293376,
-      "size_mb": 303.5,
-      "last_modified": "2026-12-28",
+      "size": 318346760,
+      "size_mb": 303.6,
+      "last_modified": "2026-12-30",
       "md5": "",
       "official_site": "https://www.videoproc.com/",
       "update_items": [],
-      "detected_at": "2026-12-28 16:51",
+      "detected_at": "2026-12-30 15:51",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
