@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:06:23.593875+00:00",
+  "updated_at": "2026-12-31T21:21:31.059338+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798750238407&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798752040784&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.1",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798750238286&n=ldinst_14.1.1_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798752042946&n=ldinst_14.1.1_ld_412570_ld.exe",
       "downloads": [],
       "size": 754399208,
       "size_mb": 719.5,
@@ -208,7 +208,7 @@
       "official_site": "https://www.x-ways.net/winhex/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799355924&P2=404&P3=2&P4=VMoF%2bYLwtuK22Pc%2fxq%2bxZ%2fQrsp3CM2W6GDlWJgZa%2bJciFq69ynCI3QgwqxC%2fjIL1IfCIQjISa58s%2biEGU1klkg%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799355924&P2=404&P3=2&P4=VMoF%2bYLwtuK22Pc%2fxq%2bxZ%2fQrsp3CM2W6GDlWJgZa%2bJciFq69ynCI3QgwqxC%2fjIL1IfCIQjISa58s%2biEGU1klkg%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799356831&P2=404&P3=2&P4=OS2rNXVawDOdI%2foHCUYU3DQKfP0ZfOr1t54Cm98MK6XOIH7HiprVL0wQp7UhP3jJWCalhcKo5CNP6zIk0kHbHQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799356831&P2=404&P3=2&P4=OS2rNXVawDOdI%2foHCUYU3DQKfP0ZfOr1t54Cm98MK6XOIH7HiprVL0wQp7UhP3jJWCalhcKo5CNP6zIk0kHbHQ%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -334,8 +334,8 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
-      "fb_skip_until": 0
+      "fb_streak": 2,
+      "fb_skip_until": 1798753891
     },
     {
       "name": "360 Safe Browser 17",
