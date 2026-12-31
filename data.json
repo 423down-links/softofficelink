@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T05:51:42.579514+00:00",
+  "updated_at": "2026-12-31T06:07:50.415534+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-12-29 15:06",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799301038&P2=404&P3=2&P4=ilDzxbgCxMxmQ15krQGOWcBNezl3ddERzRuNPEYgQH%2bpqdRQN6bwGXCimI%2be76P3KIq%2bFMvW2XVaL3EOMMlAJw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799301038&P2=404&P3=2&P4=ilDzxbgCxMxmQ15krQGOWcBNezl3ddERzRuNPEYgQH%2bpqdRQN6bwGXCimI%2be76P3KIq%2bFMvW2XVaL3EOMMlAJw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799301932&P2=404&P3=2&P4=EviaBhY3TvazasT1B%2fJy9LrC3WlGnZ6V5GLIoOfTcNpaXlTVqJBS%2fUkq4P%2bN9ar4AHa0EUXiA0tzERVeZIuKmQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799301932&P2=404&P3=2&P4=EviaBhY3TvazasT1B%2fJy9LrC3WlGnZ6V5GLIoOfTcNpaXlTVqJBS%2fUkq4P%2bN9ar4AHa0EUXiA0tzERVeZIuKmQ%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -893,7 +893,7 @@
       "official_site": "https://bbs.wuyou.net/forum.php?mod=viewthread&tid=448767",
       "update_items": [],
       "detected_at": "2026-11-02 16:51",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
