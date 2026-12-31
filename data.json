@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:06:19.479483+00:00",
+  "updated_at": "2026-12-31T22:21:16.384275+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798753839198&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798755644201&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.1",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798753838657&n=ldinst_14.1.1_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798755645296&n=ldinst_14.1.1_ld_412570_ld.exe",
       "downloads": [],
       "size": 754399208,
       "size_mb": 719.5,
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-12-29 15:06",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799359531&P2=404&P3=2&P4=nDtUfFuTXzZ3REYbu2uipUBsrkwcbevlR%2fgeidG%2fkIFmtzyT93%2f35OsgCd3VqY%2fqQ6kEHrD6Uk%2fStLxjnnYR%2bw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799359531&P2=404&P3=2&P4=nDtUfFuTXzZ3REYbu2uipUBsrkwcbevlR%2fgeidG%2fkIFmtzyT93%2f35OsgCd3VqY%2fqQ6kEHrD6Uk%2fStLxjnnYR%2bw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799360433&P2=404&P3=2&P4=YOCoqESjbLpfvEuh5D3uLZqBxhATg0pJ4VmwuUR478wzJyR4CLMr1uFx%2b6p5corULRoeJU0Fdi44fmajAUGxBQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799360433&P2=404&P3=2&P4=YOCoqESjbLpfvEuh5D3uLZqBxhATg0pJ4VmwuUR478wzJyR4CLMr1uFx%2b6p5corULRoeJU0Fdi44fmajAUGxBQ%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -334,8 +334,8 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 2,
-      "fb_skip_until": 1798753891
+      "fb_streak": 0,
+      "fb_skip_until": 0
     },
     {
       "name": "360 Safe Browser 17",
@@ -1166,8 +1166,8 @@
       "official_site": "https://tracker-software.com/product/pdf-xchange-editor/history",
       "update_items": [],
       "detected_at": "2026-11-10 11:21",
-      "fb_streak": 603,
-      "fb_skip_until": 1798753886
+      "fb_streak": 604,
+      "fb_skip_until": 1798759276
     },
     {
       "name": "PDF-XChange Pro",
@@ -1187,8 +1187,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 683,
-      "fb_skip_until": 1798754783
+      "fb_streak": 684,
+      "fb_skip_until": 1798759276
     },
     {
       "name": "AnyDesk",
@@ -2520,8 +2520,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 637,
-      "fb_skip_until": 1798754783
+      "fb_streak": 638,
+      "fb_skip_until": 1798759276
     },
     {
       "name": "BitComet",
