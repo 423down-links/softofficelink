@@ -3167,6 +3167,27 @@ PRODUCTS = [
         'download_url': 'https://cdl.pdfxd.com/download/pdf/XDInstaller_official.exe',
         'official_site': 'https://www.pdfxd.com/',
     },
+    {
+        'name': 'FastStone Capture',
+        'name_cn': 'FastStone Capture',
+        'icon': 'FS',
+        'icon_color': 'linear-gradient(135deg, #2196f3, #0d47a1)',
+        'category': '截图工具',
+        # 官方 zip 直链文件名带「版本去点」号（113=11.3、114=11.4 各自 200，
+        # 缺失版本回 300 非 2xx，按不存在处理），url_pattern 用 {ver_dot} 拼文件名。
+        # ⚠️ 必须配 reject_rename：官方 CDN 把旧号段当别名 301 到真实老包
+        # （120→102、140→104 实测），不拦会把 12.0~16.0 全误判成命中。
+        # faststone.org 历史页 TLS 直接断连（urllib/curl/WebFetch 全不可达），
+        # 检测不依赖它；日期认 CDN Last-Modified（官方上传日）。
+        'detect_type': 'increment',
+        'reject_rename': True,
+        'base_version': '11.4',
+        'url_pattern': 'https://www.faststonesoft.net/DN/FSCapture{ver_dot}.zip',
+        'version': '11.4',
+        'date': '2026-12-31',
+        'download_url': 'https://www.faststonesoft.net/DN/FSCapture114.zip',
+        'official_site': 'https://www.faststone.org/',
+    },
 ]
 
 MAX_INCREMENT = 30  # 最多递增检测30个版本
@@ -3192,9 +3213,14 @@ _http_cache = {}
 _http_cache_lock = threading.Lock()
 
 
-def check_url(url, referer=None, use_cache=True, get_fallback=True, ua=None):
+def check_url(url, referer=None, use_cache=True, get_fallback=True, ua=None, reject_rename=False):
     """检测URL是否存在，返回 (exists, size, last_modified)
     302重定向到CDN签名URL时跟随重定向获取大小
+
+    reject_rename=True：被 301/302 到**另一个文件名**即判"版本不存在"。
+    FastStone 官方 CDN 把旧号段当别名（FSCapture120.zip→102.zip、140→104，
+    实测全部 301 到真实老包），不拦的话逐段递增会把 12.0/13.0/14.0 全误判成
+    命中，一路"追"到 16.0 还超时。只接受同名直出/同名路径的重定向。
 
     带进程内短 TTL 缓存：同一轮检测里多个产品/多级递增常探测同一 URL，
     缓存能显著减少请求数；只缓存"成功"结果，避免把偶发网络失败固化下来。
@@ -3229,6 +3255,11 @@ def check_url(url, referer=None, use_cache=True, get_fallback=True, ua=None):
             final_url = resp.geturl() or ''
             if final_url != url and re.search(r'(^|/)404(/|\.html)', final_url):
                 return False, 0, ''
+            if reject_rename and final_url and final_url != url:
+                _bn1 = url.split('?')[0].rstrip('/').rsplit('/', 1)[-1]
+                _bn2 = final_url.split('?')[0].rstrip('/').rsplit('/', 1)[-1]
+                if _bn1 != _bn2:
+                    return False, 0, ''
             size = resp.headers.get('Content-Length', '0')
             last_modified = resp.headers.get('Last-Modified', '')
             result = (resp.status == 200, int(size) if size and size.isdigit() else 0, last_modified)
@@ -3833,7 +3864,8 @@ def detect_increment(product):
         for pattern in url_patterns:
             test_url = pattern.format(ver=ver_full, ver_dot=ver_nodot, major=major, major_minor=major_minor, major_minor_underscore=major_minor_underscore)
             exists, size, date = check_url(test_url, referer=referer, get_fallback=not fast,
-                                           ua=product.get('ua'))
+                                           ua=product.get('ua'),
+                                           reject_rename=product.get('reject_rename'))
             if exists:
                 return test_url, exists, size, date
         last_url = url_patterns[-1].format(ver=ver_full, ver_dot=ver_nodot, major=major, major_minor=major_minor, major_minor_underscore=major_minor_underscore)
