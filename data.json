@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:05:37.523258+00:00",
+  "updated_at": "2026-12-31T14:23:01.333917+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798725046751&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798726842230&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.1",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798725047351&n=ldinst_14.1.1_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798726844386&n=ldinst_14.1.1_ld_412570_ld.exe",
       "downloads": [],
       "size": 754399208,
       "size_mb": 719.5,
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-15 21:21",
-      "fb_streak": 3,
-      "fb_skip_until": 1798725243
+      "fb_streak": 4,
+      "fb_skip_until": 1798730581
     },
     {
       "name": "WeChat",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799329835&P2=404&P3=2&P4=UcuE2FpXd%2buBV4xts9I0dQF96RVLNwAyckqUJETEIN2tM8GaoMrpUM1qjhU1eArk08iJnQG%2f3YYs1SY18Y7f%2bQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799329835&P2=404&P3=2&P4=UcuE2FpXd%2buBV4xts9I0dQF96RVLNwAyckqUJETEIN2tM8GaoMrpUM1qjhU1eArk08iJnQG%2f3YYs1SY18Y7f%2bQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799331632&P2=404&P3=2&P4=k0bCCfRP0DlSwRfKqjhb52o0y69%2fqeinu8EiAlEzIfuikU5EJlrbf08oNOeFGcdU6D7vbU91QDYZBAaUv6bjpg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799331632&P2=404&P3=2&P4=k0bCCfRP0DlSwRfKqjhb52o0y69%2fqeinu8EiAlEzIfuikU5EJlrbf08oNOeFGcdU6D7vbU91QDYZBAaUv6bjpg%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -334,7 +334,7 @@
       "official_site": "https://browser.360.cn/",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -693,17 +693,17 @@
       "icon": "C+",
       "icon_color": "linear-gradient(135deg, #4285f4, #34a853)",
       "category": "浏览器",
-      "version": "1.21.0",
-      "download_url": "https://github.com/Bush2021/chrome_plus/releases/tag/1.21.0",
-      "download_url_with_params": "https://github.com/Bush2021/chrome_plus/releases/tag/1.21.0",
+      "version": "1.21.1",
+      "download_url": "https://github.com/Bush2021/chrome_plus/releases/tag/1.21.1",
+      "download_url_with_params": "https://github.com/Bush2021/chrome_plus/releases/tag/1.21.1",
       "downloads": [],
-      "size": 483332,
-      "size_mb": 0.5,
-      "last_modified": "2026-12-24",
+      "size": 385801,
+      "size_mb": 0.4,
+      "last_modified": "2026-12-31",
       "md5": "",
       "official_site": "https://github.com/Bush2021/chrome_plus/releases",
       "update_items": [],
-      "detected_at": "2026-12-24 11:50",
+      "detected_at": "2026-12-31 22:20",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -1187,8 +1187,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 677,
-      "fb_skip_until": 1798726143
+      "fb_streak": 678,
+      "fb_skip_until": 1798730581
     },
     {
       "name": "AnyDesk",
@@ -2520,8 +2520,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 631,
-      "fb_skip_until": 1798726143
+      "fb_streak": 632,
+      "fb_skip_until": 1798730581
     },
     {
       "name": "BitComet",
