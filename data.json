@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:06:06.784292+00:00",
+  "updated_at": "2027-01-01T11:22:50.754057+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -19,7 +19,7 @@
       "official_site": "https://www.ldmnq.com/",
       "update_items": [],
       "detected_at": "2026-12-16 22:51",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -40,7 +40,7 @@
       "official_site": "https://www.ldmnq.com/",
       "update_items": [],
       "detected_at": "2026-12-23 17:50",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-15 21:21",
-      "fb_streak": 5,
-      "fb_skip_until": 1798801676
+      "fb_streak": 6,
+      "fb_skip_until": 1798806170
     },
     {
       "name": "WeChat",
@@ -124,7 +124,7 @@
       "official_site": "https://www.yy.com/web/pcyy_download/",
       "update_items": [],
       "detected_at": "2026-11-18 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -145,7 +145,7 @@
       "official_site": "https://y.qq.com/download/download.html",
       "update_items": [],
       "detected_at": "2026-12-24 15:05",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -187,8 +187,8 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-12-29 15:06",
-      "fb_streak": 1,
-      "fb_skip_until": 0
+      "fb_streak": 2,
+      "fb_skip_until": 1798804370
     },
     {
       "name": "WinHex",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799406333&P2=404&P3=2&P4=XyAmVzL2ecD6Zo8RlbIIB0Q1441lFzEhRR7yKck3iWtlv2lz1ZfweBuPDPNbuEjbgyEXMGzL4gk%2fwNboy8MYFg%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799406333&P2=404&P3=2&P4=XyAmVzL2ecD6Zo8RlbIIB0Q1441lFzEhRR7yKck3iWtlv2lz1ZfweBuPDPNbuEjbgyEXMGzL4gk%2fwNboy8MYFg%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799407221&P2=404&P3=2&P4=OYcyrw7jXtRdJAYNtYKtQnZAw71qmGHChEEuLcR0rXjSbO4JDPBbKEqjeypl7a6YTBiULl%2bEKsqSFLk2uSmyeA%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799407221&P2=404&P3=2&P4=OYcyrw7jXtRdJAYNtYKtQnZAw71qmGHChEEuLcR0rXjSbO4JDPBbKEqjeypl7a6YTBiULl%2bEKsqSFLk2uSmyeA%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -313,7 +313,7 @@
       "official_site": "https://music.163.com/#/download",
       "update_items": [],
       "detected_at": "2026-12-25 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -355,7 +355,7 @@
       "official_site": "https://bbs.360.cn/thread-16184433-1-1.html",
       "update_items": [],
       "detected_at": "2026-11-16 14:21",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -893,7 +893,7 @@
       "official_site": "https://bbs.wuyou.net/forum.php?mod=viewthread&tid=448767",
       "update_items": [],
       "detected_at": "2026-11-02 16:51",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -914,7 +914,7 @@
       "official_site": "https://ep.wps.cn/download",
       "update_items": [],
       "detected_at": "2026-12-24 17:53",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -998,7 +998,7 @@
       "official_site": "https://www.cnblogs.com/asionwu",
       "update_items": [],
       "detected_at": "2026-12-28 06:50",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -2562,7 +2562,7 @@
       "official_site": "https://www.hexhub.cn/",
       "update_items": [],
       "detected_at": "2026-12-16 17:06",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -2692,7 +2692,7 @@
       "official_site": "https://www.ludashi.com/",
       "update_items": [],
       "detected_at": "2026-12-31 09:51",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -2797,7 +2797,7 @@
       "official_site": "https://www.wmzhe.com/soft-13163.html",
       "update_items": [],
       "detected_at": "2026-12-04 11:05",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -3238,7 +3238,7 @@
       "official_site": "https://www.123pan.com/",
       "update_items": [],
       "detected_at": "2026-12-26 20:28",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -3259,7 +3259,7 @@
       "official_site": "https://dm.weishi.360.cn/home.html",
       "update_items": [],
       "detected_at": "2026-12-27 08:12",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -3280,7 +3280,7 @@
       "official_site": "https://www.pdfxd.com/",
       "update_items": [],
       "detected_at": "2026-12-30 06:12",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
