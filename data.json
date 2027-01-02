@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T08:06:19.350831+00:00",
+  "updated_at": "2027-01-02T08:21:07.161498+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798876249072&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798878036031&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.1",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798876244249&n=ldinst_14.1.1_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798878037573&n=ldinst_14.1.1_ld_412570_ld.exe",
       "downloads": [],
       "size": 754399208,
       "size_mb": 719.5,
@@ -145,7 +145,7 @@
       "official_site": "https://y.qq.com/download/download.html",
       "update_items": [],
       "detected_at": "2026-12-24 15:05",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799481920&P2=404&P3=2&P4=NDTBHxEnmrjAbDW9FKS7Vv5tcjGSV%2b%2bNl5QjDdlHqO3clD7pDOuJJxflH%2fEEmoIthY3JWso2wB5C3VtQiEGrlA%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799481920&P2=404&P3=2&P4=NDTBHxEnmrjAbDW9FKS7Vv5tcjGSV%2b%2bNl5QjDdlHqO3clD7pDOuJJxflH%2fEEmoIthY3JWso2wB5C3VtQiEGrlA%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799482824&P2=404&P3=2&P4=e%2fCLVVsYOw0gIKIhEU3b1TrYGDI8GtFxihDN%2fC%2bJ%2bON7cQ3cHZSF8p5l%2bcU5I98vwF3xyV5Uh%2boP%2ffP2OD0MgA%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799482824&P2=404&P3=2&P4=e%2fCLVVsYOw0gIKIhEU3b1TrYGDI8GtFxihDN%2fC%2bJ%2bON7cQ3cHZSF8p5l%2bcU5I98vwF3xyV5Uh%2boP%2ffP2OD0MgA%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -1187,8 +1187,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 709,
-      "fb_skip_until": 1798877277
+      "fb_streak": 710,
+      "fb_skip_until": 1798881667
     },
     {
       "name": "AnyDesk",
@@ -2520,8 +2520,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 663,
-      "fb_skip_until": 1798877277
+      "fb_streak": 664,
+      "fb_skip_until": 1798881667
     },
     {
       "name": "BitComet",
