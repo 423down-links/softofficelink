@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T15:52:29.809308+00:00",
+  "updated_at": "2027-01-02T16:06:46.388055+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -187,7 +187,7 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-12-29 15:06",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799509891&P2=404&P3=2&P4=NzMk3akvtzaqi0wMS7L1Nf2VuwpBHB3rKYepYEepjW%2bVQBxL9CdlWLDZwGRwbl%2broL57h0LXqxe8PzJ6w3YtYg%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799509891&P2=404&P3=2&P4=NzMk3akvtzaqi0wMS7L1Nf2VuwpBHB3rKYepYEepjW%2bVQBxL9CdlWLDZwGRwbl%2broL57h0LXqxe8PzJ6w3YtYg%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799510772&P2=404&P3=2&P4=FYN7mcXQGvbiAZiYwenUQp3cB55DgbD1PigOXgpzrG3fHHwZW3jPSkSKTOj3Ti8IcENllGNs1Gs4MuAjaftuwA%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799510772&P2=404&P3=2&P4=FYN7mcXQGvbiAZiYwenUQp3cB55DgbD1PigOXgpzrG3fHHwZW3jPSkSKTOj3Ti8IcENllGNs1Gs4MuAjaftuwA%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -788,8 +788,8 @@
       "official_site": "https://github.com/zbezj/HEU_KMS_Activator/releases",
       "update_items": [],
       "detected_at": "2026-12-27 21:21",
-      "fb_streak": 7,
-      "fb_skip_until": 1798905122
+      "fb_streak": 8,
+      "fb_skip_until": 1798909606
     },
     {
       "name": "qBittorrent EE",
@@ -1187,8 +1187,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 715,
-      "fb_skip_until": 1798905122
+      "fb_streak": 716,
+      "fb_skip_until": 1798909606
     },
     {
       "name": "AnyDesk",
@@ -2299,17 +2299,17 @@
       "icon": "FX",
       "icon_color": "linear-gradient(135deg, #8e2de2, #4a00e0)",
       "category": "影音娱乐",
-      "version": "1.2.17.0",
-      "download_url": "https://github.com/fxsound2/fxsound-app/releases/download/v1.2.17.0/fxsound_setup.exe",
-      "download_url_with_params": "https://github.com/fxsound2/fxsound-app/releases/download/v1.2.17.0/fxsound_setup.exe",
+      "version": "1.2.18.0",
+      "download_url": "https://github.com/fxsound2/fxsound-app/releases/download/v1.2.18.0/fxsound_setup.exe",
+      "download_url_with_params": "https://github.com/fxsound2/fxsound-app/releases/download/v1.2.18.0/fxsound_setup.exe",
       "downloads": [],
-      "size": 79257880,
-      "size_mb": 75.6,
-      "last_modified": "2026-11-17",
+      "size": 78348496,
+      "size_mb": 74.7,
+      "last_modified": "2027-01-03",
       "md5": "",
       "official_site": "https://www.fxsound.com/",
       "update_items": [],
-      "detected_at": "2026-11-17 16:50",
+      "detected_at": "2027-01-03 00:06",
       "fb_streak": 0,
       "fb_skip_until": 0
     },
@@ -2520,8 +2520,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 669,
-      "fb_skip_until": 1798905122
+      "fb_streak": 670,
+      "fb_skip_until": 1798909606
     },
     {
       "name": "BitComet",
