@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T08:21:07.161498+00:00",
+  "updated_at": "2027-01-02T08:53:07.038722+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -10,7 +10,7 @@
       "category": "模拟器",
       "version": "9.5.50",
       "download_url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798878036031&n=ldinst_9.5.50_ld_407594_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe?v=1798879850565&n=ldinst_9.5.50_ld_407594_ld.exe",
       "downloads": [],
       "size": 603591144,
       "size_mb": 575.6,
@@ -31,7 +31,7 @@
       "category": "模拟器",
       "version": "14.1.1",
       "download_url": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe",
-      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798878037573&n=ldinst_14.1.1_ld_412570_ld.exe",
+      "download_url_with_params": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.1.1.exe?v=1798879851249&n=ldinst_14.1.1_ld_412570_ld.exe",
       "downloads": [],
       "size": 754399208,
       "size_mb": 719.5,
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-15 21:21",
-      "fb_streak": 3,
-      "fb_skip_until": 1798879080
+      "fb_streak": 4,
+      "fb_skip_until": 1798883587
     },
     {
       "name": "WeChat",
@@ -124,7 +124,7 @@
       "official_site": "https://www.yy.com/web/pcyy_download/",
       "update_items": [],
       "detected_at": "2026-11-18 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799482824&P2=404&P3=2&P4=e%2fCLVVsYOw0gIKIhEU3b1TrYGDI8GtFxihDN%2fC%2bJ%2bON7cQ3cHZSF8p5l%2bcU5I98vwF3xyV5Uh%2boP%2ffP2OD0MgA%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799482824&P2=404&P3=2&P4=e%2fCLVVsYOw0gIKIhEU3b1TrYGDI8GtFxihDN%2fC%2bJ%2bON7cQ3cHZSF8p5l%2bcU5I98vwF3xyV5Uh%2boP%2ffP2OD0MgA%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799484638&P2=404&P3=2&P4=FlQoYp8%2fWgcYZp7k1sq7ZE9LWYlqj2z4qu%2bVLzWSNe9oKGr1yqkUuvnEG7qClQ90QRCJjntHROhmObq1MTt44w%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799484638&P2=404&P3=2&P4=FlQoYp8%2fWgcYZp7k1sq7ZE9LWYlqj2z4qu%2bVLzWSNe9oKGr1yqkUuvnEG7qClQ90QRCJjntHROhmObq1MTt44w%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -788,7 +788,7 @@
       "official_site": "https://github.com/zbezj/HEU_KMS_Activator/releases",
       "update_items": [],
       "detected_at": "2026-12-27 21:21",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -935,8 +935,8 @@
       "official_site": "https://www.wps.cn/",
       "update_items": [],
       "detected_at": "2026-12-24 17:53",
-      "fb_streak": 2,
-      "fb_skip_until": 1798878180
+      "fb_streak": 0,
+      "fb_skip_until": 0
     },
     {
       "name": "Shandou Downloader",
@@ -1166,8 +1166,8 @@
       "official_site": "https://tracker-software.com/product/pdf-xchange-editor/history",
       "update_items": [],
       "detected_at": "2026-11-10 11:21",
-      "fb_streak": 626,
-      "fb_skip_until": 1798878096
+      "fb_streak": 627,
+      "fb_skip_until": 1798883587
     },
     {
       "name": "PDF-XChange Pro",
