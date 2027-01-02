@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T02:21:08.020464+00:00",
+  "updated_at": "2027-01-02T02:38:38.856786+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -145,7 +145,7 @@
       "official_site": "https://y.qq.com/download/download.html",
       "update_items": [],
       "detected_at": "2026-12-24 15:05",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799461226&P2=404&P3=2&P4=QMpO9N%2fb1O6HG5nEioMD0HOncSTboEUjgTLVBeRNPGK4ttJBYlRK%2bqJ5OKXydghLJ6q5364nglGdVq5%2fWF3ShQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799461226&P2=404&P3=2&P4=QMpO9N%2fb1O6HG5nEioMD0HOncSTboEUjgTLVBeRNPGK4ttJBYlRK%2bqJ5OKXydghLJ6q5364nglGdVq5%2fWF3ShQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799462244&P2=404&P3=2&P4=kzLVjnikUe%2bw8fd1GCAHyfgBDCmU%2b16zFH4SKwObdOZxGMDbNI9Ppop1mmn5frwnV6L85uSWmh8Oix0gn5GUPg%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799462244&P2=404&P3=2&P4=kzLVjnikUe%2bw8fd1GCAHyfgBDCmU%2b16zFH4SKwObdOZxGMDbNI9Ppop1mmn5frwnV6L85uSWmh8Oix0gn5GUPg%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -313,7 +313,7 @@
       "official_site": "https://music.163.com/#/download",
       "update_items": [],
       "detected_at": "2026-12-25 10:20",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -914,7 +914,7 @@
       "official_site": "https://ep.wps.cn/download",
       "update_items": [],
       "detected_at": "2026-12-24 17:53",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
@@ -3280,7 +3280,7 @@
       "official_site": "https://www.pdfxd.com/",
       "update_items": [],
       "detected_at": "2026-12-30 06:12",
-      "fb_streak": 0,
+      "fb_streak": 1,
       "fb_skip_until": 0
     },
     {
