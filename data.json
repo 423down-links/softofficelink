@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T09:21:17.674394+00:00",
+  "updated_at": "2027-01-02T09:38:47.511110+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799486424&P2=404&P3=2&P4=A3L8sqjeIBxO5rImeC%2bio6X%2bKR7L46L%2bvPOuJbFWq8UH1RDgAAOmubYBB68zMEtcjoF1QstsQRrUHMRphFsRnw%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799486424&P2=404&P3=2&P4=A3L8sqjeIBxO5rImeC%2bio6X%2bKR7L46L%2bvPOuJbFWq8UH1RDgAAOmubYBB68zMEtcjoF1QstsQRrUHMRphFsRnw%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799487474&P2=404&P3=2&P4=E5HhC5ql1wYEJyinxs2wF8Tmj36F45nzz95yg4iICPjX7XICM3MmEb%2fEq%2fruyxYiI9i9%2fEngD%2fUByG0cDNVFrQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799487474&P2=404&P3=2&P4=E5HhC5ql1wYEJyinxs2wF8Tmj36F45nzz95yg4iICPjX7XICM3MmEb%2fEq%2fruyxYiI9i9%2fEngD%2fUByG0cDNVFrQ%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -788,8 +788,8 @@
       "official_site": "https://github.com/zbezj/HEU_KMS_Activator/releases",
       "update_items": [],
       "detected_at": "2026-12-27 21:21",
-      "fb_streak": 2,
-      "fb_skip_until": 1798882586
+      "fb_streak": 3,
+      "fb_skip_until": 1798885427
     },
     {
       "name": "qBittorrent EE",
@@ -1187,8 +1187,8 @@
       "official_site": "https://www.pdf-xchange.com/product/pdf-xchange-pro",
       "update_items": [],
       "detected_at": "2026-11-10 11:06",
-      "fb_streak": 710,
-      "fb_skip_until": 1798881667
+      "fb_streak": 711,
+      "fb_skip_until": 1798886327
     },
     {
       "name": "AnyDesk",
@@ -1649,7 +1649,7 @@
       "official_site": "https://cloud.189.cn/web/share?code=ama22maquuYj&pwd=ci8t",
       "update_items": [],
       "detected_at": "2026-10-09 09:56",
-      "fb_streak": 1,
+      "fb_streak": 0,
       "fb_skip_until": 0
     },
     {
@@ -2520,8 +2520,8 @@
       "official_site": "https://www.diskpart.com/download.html?theme_id=10040",
       "update_items": [],
       "detected_at": "2026-11-27 12:05",
-      "fb_streak": 664,
-      "fb_skip_until": 1798881667
+      "fb_streak": 665,
+      "fb_skip_until": 1798886327
     },
     {
       "name": "BitComet",
