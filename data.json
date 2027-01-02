@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T13:51:54.126103+00:00",
+  "updated_at": "2027-01-02T14:08:38.047444+00:00",
   "products": [
     {
       "name": "LDPlayer 9",
@@ -61,8 +61,8 @@
       "official_site": "https://www.xunlei.com/",
       "update_items": [],
       "detected_at": "2026-12-15 21:21",
-      "fb_streak": 7,
-      "fb_skip_until": 1798898013
+      "fb_streak": 8,
+      "fb_skip_until": 1798902518
     },
     {
       "name": "WeChat",
@@ -187,8 +187,8 @@
       "official_site": "https://xmind.cn/",
       "update_items": [],
       "detected_at": "2026-12-29 15:06",
-      "fb_streak": 2,
-      "fb_skip_until": 1798898438
+      "fb_streak": 0,
+      "fb_skip_until": 0
     },
     {
       "name": "WinHex",
@@ -240,8 +240,8 @@
       "icon_color": "linear-gradient(135deg, #0078d4, #00bcf2)",
       "category": "浏览器",
       "version": "159.0.4402.78",
-      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799502663&P2=404&P3=2&P4=ixz2f8GH8iNs%2bJSfmiNCMFfg07szfGBPHMHVJlpAIkPYdjpVyUoV6LOELma5fciBYJ%2flufQ40oJIaoPs%2bs7aPQ%3d%3d",
-      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799502663&P2=404&P3=2&P4=ixz2f8GH8iNs%2bJSfmiNCMFfg07szfGBPHMHVJlpAIkPYdjpVyUoV6LOELma5fciBYJ%2flufQ40oJIaoPs%2bs7aPQ%3d%3d",
+      "download_url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799503568&P2=404&P3=2&P4=g8aBKrxXyU9zxCjMaflCH%2fwC%2bKvt5qUDGykHMblV8vNkoBXZrX%2bq83wwHZ5AEfaYJCtfmp1%2bwx7eIQxJY2YYIQ%3d%3d",
+      "download_url_with_params": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/276a2773-18a2-406a-aa19-21ce6db87453?P1=1799503568&P2=404&P3=2&P4=g8aBKrxXyU9zxCjMaflCH%2fwC%2bKvt5qUDGykHMblV8vNkoBXZrX%2bq83wwHZ5AEfaYJCtfmp1%2bwx7eIQxJY2YYIQ%3d%3d",
       "downloads": [],
       "size": 287353680,
       "size_mb": 274.0,
@@ -956,8 +956,8 @@
       "official_site": "https://www.lanzoui.com/b015c0ksh",
       "update_items": [],
       "detected_at": "2026-10-14 08:06",
-      "fb_streak": 2,
-      "fb_skip_until": 1798897025
+      "fb_streak": 0,
+      "fb_skip_until": 0
     },
     {
       "name": "WinNTSetup",
